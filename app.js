@@ -648,6 +648,8 @@ function programarDescarga() {
 
 // Guarda en la caché los datos y las imágenes que falten, para que todas las unidades funcionen
 // sin conexión aunque no se hayan abierto nunca. Los PDF no: esos se guardan al abrirlos.
+let hayVersionNueva = false;
+
 async function descargarContenido() {
   if (!('caches' in window) || !('serviceWorker' in navigator) || !window.location.protocol.startsWith('http')) return;
   if (navigator.connection && navigator.connection.saveData) return;
@@ -675,10 +677,15 @@ async function descargarContenido() {
   const recibidas = [];
   const trabajar = async () => {
     while (cola.length > 0) {
+      if (hayVersionNueva) {
+        completo = false; // se retoma al recargar, ya con la versión nueva
+        return;
+      }
       const url = cola.pop();
       try {
         if (await window.caches.match(url)) continue;
         const respuesta = await fetch(url);
+        await respuesta.arrayBuffer(); // sin leerla entera, la petición queda abierta y retrasa el cambio de versión
         // Una imagen que no existe no impide el uso sin conexión; un fallo de red, sí.
         if (respuesta.ok) recibidas.push(url);
         else if (respuesta.status !== 404) completo = false;
@@ -712,7 +719,17 @@ async function estaGuardada(url) {
 
 function registrarServiceWorker() {
   if (!('serviceWorker' in navigator) || !window.location.protocol.startsWith('http')) return;
-  navigator.serviceWorker.register('sw.js').catch((error) => console.warn('[sw] No se ha podido registrar:', error));
+  navigator.serviceWorker
+    .register('sw.js')
+    .then((registro) => {
+      // El navegador no cambia de versión mientras la antigua tenga descargas en marcha: se paran.
+      const mirar = () => {
+        if (registro.active && (registro.installing || registro.waiting)) hayVersionNueva = true;
+      };
+      registro.addEventListener('updatefound', mirar);
+      mirar();
+    })
+    .catch((error) => console.warn('[sw] No se ha podido registrar:', error));
   // El service worker avisa cuando ha encontrado datos nuevos al revalidar.
   navigator.serviceWorker.addEventListener('message', (evento) => {
     if (!evento.data || evento.data.tipo !== 'datos-actualizados') return;

@@ -11,7 +11,7 @@
 // Todo lo que esté en ARMAZON tiene que existir: si falta un fichero, el service worker no se instala
 // (construir_sitio.py lo comprueba).
 
-const VERSION = 'v6';
+const VERSION = 'v7';
 
 const CACHE_ARMAZON = `tcae-armazon-${VERSION}`;
 const CACHE_DATOS = 'tcae-datos';
@@ -26,11 +26,11 @@ const ARMAZON = [
   'sesion.js',
   'repaso.js',
   'manifest.webmanifest',
-  'iconos/icono.svg',
-  'iconos/icono-192.png',
-  'iconos/icono-512.png',
-  'iconos/icono-maskable-512.png',
-  'iconos/apple-touch-icon.png',
+  'iconos/tcae.svg',
+  'iconos/tcae-192.png',
+  'iconos/tcae-512.png',
+  'iconos/tcae-maskable-512.png',
+  'iconos/tcae-apple-180.png',
   'identidad/marca.svg',
   'identidad/emblema_hig.svg',
   'identidad/emblema_tbe.svg',
@@ -56,15 +56,25 @@ self.addEventListener('activate', (evento) => {
   evento.waitUntil(
     (async () => {
       const nombres = await caches.keys();
-      await Promise.all(
-        nombres
-          .filter((nombre) => nombre.startsWith('tcae-armazon-') && nombre !== CACHE_ARMAZON)
-          .map((nombre) => caches.delete(nombre)),
-      );
+      const viejas = nombres.filter((nombre) => nombre.startsWith('tcae-armazon-') && nombre !== CACHE_ARMAZON);
+      await Promise.all(viejas.map((nombre) => caches.delete(nombre)));
       await self.clients.claim();
+      if (viejas.length) recargarAbiertas();
     })(),
   );
 });
+
+// Al cambiar de versión, las pantallas abiertas siguen pintadas con la anterior: se recargan solas.
+// Sin esperar a navigate(): su petición no se atiende hasta que acaba «activate», y se bloquearían entre sí.
+// Se navega a la raíz sin «#»: con la misma dirección y otro «#» el navegador no recarga.
+async function recargarAbiertas() {
+  const raiz = self.registration.scope;
+  const abiertas = await self.clients.matchAll({ type: 'window' });
+  for (const ventana of abiertas) {
+    const sitio = ventana.url.split(/[?#]/)[0];
+    if (sitio === raiz || sitio === `${raiz}index.html`) ventana.navigate(raiz).catch(() => {});
+  }
+}
 
 self.addEventListener('fetch', (evento) => {
   const peticion = evento.request;
