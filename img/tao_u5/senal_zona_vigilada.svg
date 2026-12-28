@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<defs>
+<filter id="senal_zona_vigilada_1" filterUnits="userSpaceOnUse" x="-150" y="-150" width="1100" height="900"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="senal_zona_vigilada_2" gradientUnits="userSpaceOnUse" x1="236.0" y1="46.0" x2="564.0" y2="546.0"><stop offset="0" stop-color="#33383D"/><stop offset="0.35" stop-color="#1B1E21"/><stop offset="1" stop-color="#101214"/></linearGradient>
+<linearGradient id="senal_zona_vigilada_3" gradientUnits="userSpaceOnUse" x1="236.0" y1="46.0" x2="564.0" y2="546.0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#F7F8F8"/><stop offset="1" stop-color="#E9ECED"/></linearGradient>
+<linearGradient id="senal_zona_vigilada_4" gradientUnits="userSpaceOnUse" x1="301.0" y1="193.0" x2="499.0" y2="391.0"><stop offset="0" stop-color="#2A2E32"/><stop offset="1" stop-color="#0E1012"/></linearGradient>
+<clipPath id="senal_zona_vigilada_5"><path d="M248,46H552Q564,46 564,58V534Q564,546 552,546H248Q236,546 236,534V58Q236,46 248,46z" clip-rule="evenodd"/></clipPath>
+</defs>
+<path d="M257,57H561Q573,57 573,69V545Q573,557 561,557H257Q245,557 245,545V69Q245,57 257,57z" fill="#1D242B" opacity="0.34" filter="url(#senal_zona_vigilada_1)"/>
+<path d="M251,50H555Q567,50 567,62V538Q567,550 555,550H251Q239,550 239,538V62Q239,50 251,50z" fill="#0A0C0E" opacity="1"/>
+<path d="M248,46H552Q564,46 564,58V534Q564,546 552,546H248Q236,546 236,534V58Q236,46 248,46z" fill="url(#senal_zona_vigilada_2)" stroke="#000000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M269,76H531Q534,76 534,79V513Q534,516 531,516H269Q266,516 266,513V79Q266,76 269,76z" fill="url(#senal_zona_vigilada_3)" stroke="#000000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M428.7,292.0L499.0,292.0A99,99 0 0,0 449.5,206.3L414.4,267.1A28.7,28.7 0 0,1 428.7,292.0z" fill="url(#senal_zona_vigilada_4)"/>
+<path d="M507.9,289.2L522.7,288.8" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M506.7,275.8L521.4,273.6" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M503.9,262.7L518.2,258.7" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M499.4,250.1L513.1,244.3" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M493.5,238.0L506.3,230.6" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M486.0,226.9L497.9,217.9" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M477.3,216.7L487.9,206.3" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M467.4,207.7L476.6,196.1" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M456.4,200.0L464.1,187.3" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M385.6,267.1L350.5,206.3A99,99 0 0,0 301.0,292.0L371.3,292.0A28.7,28.7 0 0,1 385.6,267.1z" fill="url(#senal_zona_vigilada_4)"/>
+<path d="M343.6,200.0L335.9,187.3" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M332.6,207.7L323.4,196.1" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M322.7,216.7L312.1,206.3" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M314.0,226.9L302.1,217.9" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M306.5,238.0L293.7,230.6" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M300.6,250.1L286.9,244.3" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M296.1,262.7L281.8,258.7" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M293.3,275.8L278.6,273.6" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M292.1,289.2L277.3,288.8" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M385.6,316.9L350.5,377.7A99,99 0 0,0 449.5,377.7L414.4,316.9A28.7,28.7 0 0,1 385.6,316.9z" fill="url(#senal_zona_vigilada_4)"/>
+<path d="M348.5,386.8L341.4,399.9" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M360.7,392.5L355.3,406.3" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M373.4,396.6L369.8,411.0" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M386.6,399.1L384.8,413.8" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M400.0,399.9L400.0,414.8" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M413.4,399.1L415.2,413.8" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M426.6,396.6L430.2,411.0" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M439.3,392.5L444.7,406.3" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M451.5,386.8L458.6,399.9" fill="none" stroke="#15181A" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M380.7,292.0a19.3,19.3 0 1,0 38.6,0a19.3,19.3 0 1,0 -38.6,0Z" fill="url(#senal_zona_vigilada_4)"/>
+<g clip-path="url(#senal_zona_vigilada_5)">
+<path d="M236,46H426L236,376z" fill="#FFFFFF" opacity="0.07"/>
+</g>
+<path d="M248,47.5H552" fill="none" opacity="0.35" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

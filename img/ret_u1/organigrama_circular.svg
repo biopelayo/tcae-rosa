@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="#24323A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- anillo de fuera: menor rango -->
+  <circle cx="200" cy="150" r="132" fill="#D8F3DC"/>
+  <!-- anillo intermedio -->
+  <circle cx="200" cy="150" r="90" fill="#95D5B2"/>
+  <!-- centro: mayor autoridad -->
+  <circle cx="200" cy="150" r="48" fill="#E76F51"/>
+</svg>

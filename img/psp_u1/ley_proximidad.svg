@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<!-- Puntos iguales; solo cambia la distancia -->
+<defs>
+
+</defs>
+<circle cx="91.0" cy="75.0" r="33" fill="#56489B"/>
+<circle cx="91.0" cy="165.0" r="33" fill="#56489B"/>
+<circle cx="91.0" cy="255.0" r="33" fill="#56489B"/>
+<circle cx="91.0" cy="345.0" r="33" fill="#56489B"/>
+<circle cx="91.0" cy="435.0" r="33" fill="#56489B"/>
+<circle cx="91.0" cy="525.0" r="33" fill="#56489B"/>
+<circle cx="181.0" cy="75.0" r="33" fill="#56489B"/>
+<circle cx="181.0" cy="165.0" r="33" fill="#56489B"/>
+<circle cx="181.0" cy="255.0" r="33" fill="#56489B"/>
+<circle cx="181.0" cy="345.0" r="33" fill="#56489B"/>
+<circle cx="181.0" cy="435.0" r="33" fill="#56489B"/>
+<circle cx="181.0" cy="525.0" r="33" fill="#56489B"/>
+<circle cx="355.0" cy="75.0" r="33" fill="#56489B"/>
+<circle cx="355.0" cy="165.0" r="33" fill="#56489B"/>
+<circle cx="355.0" cy="255.0" r="33" fill="#56489B"/>
+<circle cx="355.0" cy="345.0" r="33" fill="#56489B"/>
+<circle cx="355.0" cy="435.0" r="33" fill="#56489B"/>
+<circle cx="355.0" cy="525.0" r="33" fill="#56489B"/>
+<circle cx="445.0" cy="75.0" r="33" fill="#56489B"/>
+<circle cx="445.0" cy="165.0" r="33" fill="#56489B"/>
+<circle cx="445.0" cy="255.0" r="33" fill="#56489B"/>
+<circle cx="445.0" cy="345.0" r="33" fill="#56489B"/>
+<circle cx="445.0" cy="435.0" r="33" fill="#56489B"/>
+<circle cx="445.0" cy="525.0" r="33" fill="#56489B"/>
+<circle cx="619.0" cy="75.0" r="33" fill="#56489B"/>
+<circle cx="619.0" cy="165.0" r="33" fill="#56489B"/>
+<circle cx="619.0" cy="255.0" r="33" fill="#56489B"/>
+<circle cx="619.0" cy="345.0" r="33" fill="#56489B"/>
+<circle cx="619.0" cy="435.0" r="33" fill="#56489B"/>
+<circle cx="619.0" cy="525.0" r="33" fill="#56489B"/>
+<circle cx="709.0" cy="75.0" r="33" fill="#56489B"/>
+<circle cx="709.0" cy="165.0" r="33" fill="#56489B"/>
+<circle cx="709.0" cy="255.0" r="33" fill="#56489B"/>
+<circle cx="709.0" cy="345.0" r="33" fill="#56489B"/>
+<circle cx="709.0" cy="435.0" r="33" fill="#56489B"/>
+<circle cx="709.0" cy="525.0" r="33" fill="#56489B"/>
+</svg>

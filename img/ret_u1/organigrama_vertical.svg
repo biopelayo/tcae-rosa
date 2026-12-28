@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="#24323A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- líneas: del puesto de arriba baja una que se abre en tres, y de cada mando baja otra -->
+  <path d="M200 92 V116 M80 116 H320 M80 116 V138 M200 116 V138 M320 116 V138"/>
+  <path d="M80 186 V216 M200 186 V216 M320 186 V216"/>
+  <!-- mayor categoría, arriba -->
+  <rect x="146" y="42" width="108" height="50" rx="11" fill="#E76F51"/>
+  <!-- segundo nivel: tres mandos -->
+  <rect x="30" y="138" width="100" height="48" rx="9" fill="#95D5B2"/>
+  <rect x="150" y="138" width="100" height="48" rx="9" fill="#95D5B2"/>
+  <rect x="270" y="138" width="100" height="48" rx="9" fill="#95D5B2"/>
+  <!-- tercer nivel: un operario debajo de cada mando -->
+  <rect x="41" y="216" width="78" height="40" rx="9" fill="#D8F3DC"/>
+  <rect x="161" y="216" width="78" height="40" rx="9" fill="#D8F3DC"/>
+  <rect x="281" y="216" width="78" height="40" rx="9" fill="#D8F3DC"/>
+</svg>

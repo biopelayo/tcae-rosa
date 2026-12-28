@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<!-- Una recta y una curva de puntos iguales que se cruzan en el centro -->
+<defs>
+
+</defs>
+<circle cx="443.5" cy="267.9" r="19" fill="#56489B"/>
+<circle cx="486.9" cy="235.9" r="19" fill="#56489B"/>
+<circle cx="530.4" cy="203.8" r="19" fill="#56489B"/>
+<circle cx="573.8" cy="171.8" r="19" fill="#56489B"/>
+<circle cx="617.3" cy="139.7" r="19" fill="#56489B"/>
+<circle cx="660.8" cy="107.7" r="19" fill="#56489B"/>
+<circle cx="704.2" cy="75.6" r="19" fill="#56489B"/>
+<circle cx="356.5" cy="332.1" r="19" fill="#56489B"/>
+<circle cx="313.1" cy="364.1" r="19" fill="#56489B"/>
+<circle cx="269.6" cy="396.2" r="19" fill="#56489B"/>
+<circle cx="226.2" cy="428.2" r="19" fill="#56489B"/>
+<circle cx="182.7" cy="460.3" r="19" fill="#56489B"/>
+<circle cx="139.2" cy="492.3" r="19" fill="#56489B"/>
+<circle cx="95.8" cy="524.4" r="19" fill="#56489B"/>
+<circle cx="439.3" cy="337.1" r="19" fill="#56489B"/>
+<circle cx="479.4" cy="373.2" r="19" fill="#56489B"/>
+<circle cx="521.5" cy="407.0" r="19" fill="#56489B"/>
+<circle cx="567.0" cy="436.1" r="19" fill="#56489B"/>
+<circle cx="617.4" cy="454.7" r="19" fill="#56489B"/>
+<circle cx="670.7" cy="451.4" r="19" fill="#56489B"/>
+<circle cx="715.3" cy="421.9" r="19" fill="#56489B"/>
+<circle cx="360.7" cy="262.9" r="19" fill="#56489B"/>
+<circle cx="320.6" cy="226.8" r="19" fill="#56489B"/>
+<circle cx="278.5" cy="193.0" r="19" fill="#56489B"/>
+<circle cx="233.0" cy="163.9" r="19" fill="#56489B"/>
+<circle cx="182.6" cy="145.3" r="19" fill="#56489B"/>
+<circle cx="129.3" cy="148.6" r="19" fill="#56489B"/>
+<circle cx="84.7" cy="178.1" r="19" fill="#56489B"/>
+<circle cx="400.0" cy="300.0" r="19" fill="#56489B"/>
+</svg>

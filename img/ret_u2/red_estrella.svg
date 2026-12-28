@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<!-- Una caja central y seis alrededor; seis flechas del centro hacia fuera -->
+<defs>
+<filter id="red_estrella_1" filterUnits="userSpaceOnUse" x="0" y="0" width="400" height="300"><feGaussianBlur stdDeviation="2.6"/></filter>
+<linearGradient id="red_estrella_2" gradientUnits="userSpaceOnUse" x1="148.0" y1="13.0" x2="152.2" y2="59.0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.45" stop-color="#FEFBF3"/><stop offset="1" stop-color="#F8EDD2"/></linearGradient>
+<linearGradient id="red_estrella_3" gradientUnits="userSpaceOnUse" x1="148.0" y1="241.0" x2="152.2" y2="287.0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.45" stop-color="#FEFBF3"/><stop offset="1" stop-color="#F8EDD2"/></linearGradient>
+<linearGradient id="red_estrella_4" gradientUnits="userSpaceOnUse" x1="14.0" y1="65.0" x2="18.2" y2="111.0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.45" stop-color="#FEFBF3"/><stop offset="1" stop-color="#F8EDD2"/></linearGradient>
+<linearGradient id="red_estrella_5" gradientUnits="userSpaceOnUse" x1="14.0" y1="189.0" x2="18.2" y2="235.0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.45" stop-color="#FEFBF3"/><stop offset="1" stop-color="#F8EDD2"/></linearGradient>
+<linearGradient id="red_estrella_6" gradientUnits="userSpaceOnUse" x1="282.0" y1="65.0" x2="286.2" y2="111.0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.45" stop-color="#FEFBF3"/><stop offset="1" stop-color="#F8EDD2"/></linearGradient>
+<linearGradient id="red_estrella_7" gradientUnits="userSpaceOnUse" x1="282.0" y1="189.0" x2="286.2" y2="235.0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.45" stop-color="#FEFBF3"/><stop offset="1" stop-color="#F8EDD2"/></linearGradient>
+<linearGradient id="red_estrella_8" gradientUnits="userSpaceOnUse" x1="146.0" y1="123.0" x2="150.3" y2="177.0"><stop offset="0" stop-color="#EBC06A"/><stop offset="0.5" stop-color="#DBA643"/><stop offset="1" stop-color="#C48B25"/></linearGradient>
+</defs>
+<rect x="149.5" y="16.5" width="104" height="46" rx="11" fill="#3A2C10" opacity=".28" filter="url(#red_estrella_1)"/>
+<rect x="148.0" y="13.0" width="104" height="46" rx="11" fill="url(#red_estrella_2)" stroke="#8F5F00" stroke-width="1.8"/>
+<path d="M159.0,15.6 H241.0" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/>
+<rect x="149.5" y="244.5" width="104" height="46" rx="11" fill="#3A2C10" opacity=".28" filter="url(#red_estrella_1)"/>
+<rect x="148.0" y="241.0" width="104" height="46" rx="11" fill="url(#red_estrella_3)" stroke="#8F5F00" stroke-width="1.8"/>
+<path d="M159.0,243.6 H241.0" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/>
+<rect x="15.5" y="68.5" width="104" height="46" rx="11" fill="#3A2C10" opacity=".28" filter="url(#red_estrella_1)"/>
+<rect x="14.0" y="65.0" width="104" height="46" rx="11" fill="url(#red_estrella_4)" stroke="#8F5F00" stroke-width="1.8"/>
+<path d="M25.0,67.6 H107.0" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/>
+<rect x="15.5" y="192.5" width="104" height="46" rx="11" fill="#3A2C10" opacity=".28" filter="url(#red_estrella_1)"/>
+<rect x="14.0" y="189.0" width="104" height="46" rx="11" fill="url(#red_estrella_5)" stroke="#8F5F00" stroke-width="1.8"/>
+<path d="M25.0,191.6 H107.0" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/>
+<rect x="283.5" y="68.5" width="104" height="46" rx="11" fill="#3A2C10" opacity=".28" filter="url(#red_estrella_1)"/>
+<rect x="282.0" y="65.0" width="104" height="46" rx="11" fill="url(#red_estrella_6)" stroke="#8F5F00" stroke-width="1.8"/>
+<path d="M293.0,67.6 H375.0" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/>
+<rect x="283.5" y="192.5" width="104" height="46" rx="11" fill="#3A2C10" opacity=".28" filter="url(#red_estrella_1)"/>
+<rect x="282.0" y="189.0" width="104" height="46" rx="11" fill="url(#red_estrella_7)" stroke="#8F5F00" stroke-width="1.8"/>
+<path d="M293.0,191.6 H375.0" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/>
+<path d="M200.0,122.0 L200.0,73.1" fill="none" stroke="#4A3410" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M200.0,62.0 L206.5,77.0 L200.0,73.1 L193.5,77.0 Z" fill="#4A3410" stroke="#4A3410" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200.0,178.0 L200.0,226.9" fill="none" stroke="#4A3410" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M200.0,238.0 L193.5,223.0 L200.0,226.9 L206.5,223.0 Z" fill="#4A3410" stroke="#4A3410" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M152.0,128.0 L128.4,107.3" fill="none" stroke="#4A3410" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M120.0,100.0 L135.6,105.0 L128.4,107.3 L127.0,114.8 Z" fill="#4A3410" stroke="#4A3410" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M152.0,172.0 L128.4,192.7" fill="none" stroke="#4A3410" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M120.0,200.0 L127.0,185.2 L128.4,192.7 L135.6,195.0 Z" fill="#4A3410" stroke="#4A3410" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M248.0,128.0 L271.6,107.3" fill="none" stroke="#4A3410" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M280.0,100.0 L273.0,114.8 L271.6,107.3 L264.4,105.0 Z" fill="#4A3410" stroke="#4A3410" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M248.0,172.0 L271.6,192.7" fill="none" stroke="#4A3410" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M280.0,200.0 L264.4,195.0 L271.6,192.7 L273.0,185.2 Z" fill="#4A3410" stroke="#4A3410" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="147.5" y="126.5" width="108" height="54" rx="13" fill="#3A2C10" opacity=".28" filter="url(#red_estrella_1)"/>
+<rect x="146.0" y="123.0" width="108" height="54" rx="13" fill="url(#red_estrella_8)" stroke="#6B4700" stroke-width="2.6"/>
+<path d="M159.0,125.6 H241.0" fill="none" stroke="#FBE7BC" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/>
+</svg>

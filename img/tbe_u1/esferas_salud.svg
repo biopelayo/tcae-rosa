@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="#24323A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- tres círculos iguales, cada uno de su color: dos arriba, a los lados, y uno abajo en el centro -->
+  <circle cx="72" cy="96" r="46" fill="#45B8A9"/>
+  <circle cx="328" cy="96" r="46" fill="#97CF6A"/>
+  <circle cx="200" cy="234" r="46" fill="#AE82B0"/>
+  <!-- paciente encamado con gotero, en el centro -->
+  <g transform="translate(126.6 49.9) scale(0.72)" stroke-width="4.167">
+    <!-- gotero: pie, palo, dos ganchos y bolsa -->
+    <path d="M6 119 H30 M18 119 V10"/>
+    <path d="M6 17 V13 Q6 8 11 8 H25 Q30 8 30 13 V17"/>
+    <rect x="23" y="17" width="14" height="24" rx="4" fill="#CFE3F5"/>
+    <!-- cama: cabecero, piecero, bastidor y ruedas -->
+    <rect x="44" y="28" width="8" height="79" rx="3" fill="#EEF2F1"/>
+    <rect x="188" y="62" width="8" height="45" rx="3" fill="#EEF2F1"/>
+    <rect x="52" y="92" width="136" height="9" fill="#C9D3D0"/>
+    <circle cx="48" cy="113" r="6" fill="#EEF2F1"/>
+    <circle cx="192" cy="113" r="6" fill="#EEF2F1"/>
+    <!-- colchón con el respaldo levantado -->
+    <path d="M57 45 L104 92 H188 V78 H109.8 L66.9 35.1 Z" fill="#D8F3DC"/>
+    <!-- paciente: cuerpo tapado y cabeza -->
+    <path d="M91.7 50 L112.7 71 H178" stroke-width="22.333"/>
+    <path d="M91.7 50 L112.7 71 H178" stroke="#52B788" stroke-width="14.000"/>
+    <circle cx="84" cy="38" r="10" fill="#FFFFFF"/>
+    <!-- brazo sobre la cama y tubo del gotero, que llega al brazo -->
+    <path d="M96 57 L103 74 L126 77" stroke-width="14.333"/>
+    <path d="M96 57 L103 74 L126 77" stroke="#FFFFFF" stroke-width="6"/>
+    <path d="M30 41 V56 C30 74 58 82 74 80 C86 79 94 78 104 75" stroke-width="2.778"/>
+    <circle cx="104" cy="75" r="4.444" fill="#24323A" stroke="none"/>
+  </g>
+</svg>

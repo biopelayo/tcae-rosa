@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="#24323A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- líneas: del puesto de la izquierda sale una que se abre hacia la derecha -->
+  <path d="M118 182 H140 M140 82 V254 M140 82 H160 M140 182 H160 M140 254 H160"/>
+  <path d="M256 82 H276 M276 38 V126 M276 38 H296 M276 82 H296 M276 126 H296 M256 182 H296 M256 254 H296"/>
+  <!-- mayor autoridad, a la izquierda -->
+  <rect x="22" y="157" width="96" height="50" rx="11" fill="#E76F51"/>
+  <!-- segundo nivel: tres mandos en columna -->
+  <rect x="160" y="60" width="96" height="44" rx="9" fill="#95D5B2"/>
+  <rect x="160" y="160" width="96" height="44" rx="9" fill="#95D5B2"/>
+  <rect x="160" y="232" width="96" height="44" rx="9" fill="#95D5B2"/>
+  <!-- tercer nivel, a la derecha: tres operarios con el primer mando y uno con cada uno de los otros -->
+  <rect x="296" y="23" width="82" height="30" rx="8" fill="#D8F3DC"/>
+  <rect x="296" y="67" width="82" height="30" rx="8" fill="#D8F3DC"/>
+  <rect x="296" y="111" width="82" height="30" rx="8" fill="#D8F3DC"/>
+  <rect x="296" y="167" width="82" height="30" rx="8" fill="#D8F3DC"/>
+  <rect x="296" y="239" width="82" height="30" rx="8" fill="#D8F3DC"/>
+</svg>

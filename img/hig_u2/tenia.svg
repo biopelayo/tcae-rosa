@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<!-- tenia: cabeza ancha con ventosas y corona de ganchos, y cuerpo en anillos -->
+<defs><radialGradient id="tenia_fondo" cx="0.42" cy="0.38" r="0.8"><stop offset="0" stop-color="#f7f5ec"/><stop offset="0.6" stop-color="#eeebdf"/><stop offset="1" stop-color="#ddd8c8"/></radialGradient><radialGradient id="tenia_cab" cx="0.42" cy="0.36" r="0.72"><stop offset="0" stop-color="#d9a3c4"/><stop offset="0.45" stop-color="#b06f9f"/><stop offset="0.85" stop-color="#83417b"/><stop offset="1" stop-color="#5e2a5e"/></radialGradient><radialGradient id="tenia_ven" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#5b2358" stop-opacity="0.85"/><stop offset="0.55" stop-color="#7a3a75" stop-opacity="0.55"/><stop offset="1" stop-color="#a4659a" stop-opacity="0"/></radialGradient><linearGradient id="tenia_an" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6b3277"/><stop offset="0.28" stop-color="#a765a8"/><stop offset="0.55" stop-color="#8f4d98"/><stop offset="1" stop-color="#532565"/></linearGradient><linearGradient id="tenia_an2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f2468"/><stop offset="0.28" stop-color="#8a529c"/><stop offset="0.55" stop-color="#6f3c88"/><stop offset="1" stop-color="#3c1a55"/></linearGradient><filter id="tenia_v" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter><clipPath id="tenia_marco"><rect width="800" height="600" rx="26"/></clipPath></defs>
+<g clip-path="url(#tenia_marco)">
+<rect width="800" height="600" fill="url(#tenia_fondo)"/>
+<g transform="rotate(9 400 300)">
+<path d="M330 260H510V680H350Z" fill="#8d8570" opacity=".35" filter="url(#tenia_v)" transform="translate(16 12)"/>
+<path d="M332 572C318 590 318 616 332 639H468C482 616 482 590 468 572Z" fill="url(#tenia_an2)" stroke="#43194f" stroke-width="2.5"/>
+<path d="M332 636Q400 649 468 636" fill="none" stroke="#43194f" stroke-width="3" opacity=".5"/>
+<path d="M346 584Q400 596 428 584" fill="none" stroke="#e3b9dc" stroke-width="3" opacity=".3"/>
+<path d="M333 510C319 528 319 554 333 577H467C481 554 481 528 467 510Z" fill="url(#tenia_an2)" stroke="#43194f" stroke-width="2.5"/>
+<path d="M333 574Q400 587 467 574" fill="none" stroke="#43194f" stroke-width="3" opacity=".5"/>
+<path d="M347 522Q400 534 427 522" fill="none" stroke="#e3b9dc" stroke-width="3" opacity=".3"/>
+<path d="M331 448C317 466 317 492 331 515H469C483 492 483 466 469 448Z" fill="url(#tenia_an2)" stroke="#43194f" stroke-width="2.5"/>
+<path d="M331 512Q400 525 469 512" fill="none" stroke="#43194f" stroke-width="3" opacity=".5"/>
+<path d="M345 460Q400 472 429 460" fill="none" stroke="#e3b9dc" stroke-width="3" opacity=".3"/>
+<path d="M327 386C313 404 313 430 327 453H473C487 430 487 404 473 386Z" fill="url(#tenia_an)" stroke="#43194f" stroke-width="2.5"/>
+<path d="M327 450Q400 463 473 450" fill="none" stroke="#43194f" stroke-width="3" opacity=".5"/>
+<path d="M341 398Q400 410 433 398" fill="none" stroke="#e3b9dc" stroke-width="3" opacity=".3"/>
+<path d="M322 324C308 342 308 368 322 391H478C492 368 492 342 478 324Z" fill="url(#tenia_an)" stroke="#43194f" stroke-width="2.5"/>
+<path d="M322 388Q400 401 478 388" fill="none" stroke="#43194f" stroke-width="3" opacity=".5"/>
+<path d="M336 336Q400 348 438 336" fill="none" stroke="#e3b9dc" stroke-width="3" opacity=".3"/>
+<path d="M318 262C304 280 304 306 318 329H482C496 306 496 280 482 262Z" fill="url(#tenia_an)" stroke="#43194f" stroke-width="2.5"/>
+<path d="M318 326Q400 339 482 326" fill="none" stroke="#43194f" stroke-width="3" opacity=".5"/>
+<path d="M332 274Q400 286 442 274" fill="none" stroke="#e3b9dc" stroke-width="3" opacity=".3"/>
+<path d="M400 92C452 92 482 112 512 128C574 142 584 224 548 262C520 290 470 286 400 286S280 290 252 262C216 224 226 142 288 128C318 112 348 92 400 92Z" fill="url(#tenia_cab)" stroke="#54235a" stroke-width="3"/>
+<ellipse cx="298" cy="202" rx="52" ry="46" fill="url(#tenia_ven)"/><ellipse cx="298" cy="202" rx="40" ry="34" fill="none" stroke="#5e2a5e" stroke-width="3" opacity=".45"/>
+<ellipse cx="502" cy="202" rx="52" ry="46" fill="url(#tenia_ven)"/><ellipse cx="502" cy="202" rx="40" ry="34" fill="none" stroke="#5e2a5e" stroke-width="3" opacity=".45"/>
+<path d="M282 146C312 126 336 112 366 106" stroke="#f6dcec" stroke-width="9" fill="none" stroke-linecap="round" opacity=".5"/>
+<ellipse cx="400" cy="108" rx="56" ry="21" fill="#9a5a90" stroke="#5a2458" stroke-width="2.5"/>
+<path d="M346.5 105.6C342.7 94.6 338.6 85.8 326.7 83.6C333.9 92.4 347.4 99 354.5 105.6Z" fill="#3a1238" stroke="#2a0b29" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M348.9 102.3C345.4 91 341.6 82 330.3 79.8C337.1 88.8 350.2 95.5 356.9 102.3Z" fill="#3a1238" stroke="#2a0b29" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M353.3 99.1C350.2 87.5 347.1 78.3 336.9 76C343 85.2 355.2 92.2 361.3 99.1Z" fill="#3a1238" stroke="#2a0b29" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M359.5 96.4C357 84.3 354.8 74.6 346 72.2C351.3 81.9 362.3 89.1 367.5 96.4Z" fill="#3a1238" stroke="#2a0b29" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M367.2 94.1C365.5 81.4 364.3 71.2 357.4 68.7C361.5 78.9 371.1 86.5 375.2 94.1Z" fill="#3a1238" stroke="#2a0b29" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M376.1 92.4C375.2 79 375.3 68.3 370.6 65.6C373.4 76.3 381.3 84.4 384.1 92.4Z" fill="#3a1238" stroke="#2a0b29" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M385.8 91.4C385.9 77.2 387.4 65.8 385 63C386.4 74.3 392.4 82.8 393.8 91.4Z" fill="#3a1238" stroke="#2a0b29" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M396 91C397 76 400 64 400 61C400 73 404 82 404 91Z" fill="#3a1238" stroke="#2a0b29" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M406.2 91.4C408.1 77.2 412.6 65.8 415 63C413.6 74.3 415.6 82.8 414.2 91.4Z" fill="#3a1238" stroke="#2a0b29" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M415.9 92.4C418.8 79 424.7 68.3 429.4 65.6C426.6 76.3 426.7 84.4 423.9 92.4Z" fill="#3a1238" stroke="#2a0b29" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M424.8 94.1C428.5 81.4 435.7 71.2 442.6 68.7C438.5 78.9 436.9 86.5 432.8 94.1Z" fill="#3a1238" stroke="#2a0b29" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M432.5 96.4C437 84.3 445.2 74.6 454 72.2C448.7 81.9 445.7 89.1 440.5 96.4Z" fill="#3a1238" stroke="#2a0b29" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M438.7 99.1C443.8 87.5 452.9 78.3 463.1 76C457 85.2 452.8 92.2 446.7 99.1Z" fill="#3a1238" stroke="#2a0b29" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M443.1 102.3C448.6 91 458.4 82 469.7 79.8C462.9 88.8 457.8 95.5 451.1 102.3Z" fill="#3a1238" stroke="#2a0b29" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M445.5 105.6C451.3 94.6 461.4 85.8 473.3 83.6C466.1 92.4 460.6 99 453.5 105.6Z" fill="#3a1238" stroke="#2a0b29" stroke-width="1.5" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>

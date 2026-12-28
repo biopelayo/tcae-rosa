@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<!-- diplococos: parejas pequeñas entre núcleos grandes y rosas; la lupa enseña las parejas de cerca -->
+<defs><radialGradient id="bacteria_diplococos_fondo" cx="0.42" cy="0.38" r="0.8"><stop offset="0" stop-color="#fbd9c4"/><stop offset="0.6" stop-color="#f7c6b0"/><stop offset="1" stop-color="#eba58f"/></radialGradient><radialGradient id="bacteria_diplococos_nuc" cx="0.36" cy="0.32" r="0.72"><stop offset="0" stop-color="#ee86ae"/><stop offset="0.6" stop-color="#d95a8e"/><stop offset="1" stop-color="#b63a72"/></radialGradient><radialGradient id="bacteria_diplococos_cel" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f6b3c0" stop-opacity="0.9"/><stop offset="0.8" stop-color="#f3a3b4" stop-opacity="0.75"/><stop offset="1" stop-color="#e98aa0" stop-opacity="0.55"/></radialGradient><radialGradient id="bacteria_diplococos_d" cx="0.36" cy="0.32" r="0.72"><stop offset="0" stop-color="#c06aa0"/><stop offset="0.5" stop-color="#8a2766"/><stop offset="1" stop-color="#5a1244"/></radialGradient><clipPath id="bacteria_diplococos_lupa"><circle cx="585" cy="330" r="178"/></clipPath><clipPath id="bacteria_diplococos_marco"><rect width="800" height="600" rx="26"/></clipPath></defs>
+<g clip-path="url(#bacteria_diplococos_marco)">
+<rect width="800" height="600" fill="url(#bacteria_diplococos_fondo)"/>
+<circle cx="120" cy="110" r="63" fill="url(#bacteria_diplococos_cel)"/>
+<ellipse cx="121.8" cy="85.1" rx="27.7" ry="21" fill="url(#bacteria_diplococos_nuc)" transform="rotate(135 121.8 85.1)"/>
+<ellipse cx="144.1" cy="116.8" rx="25.3" ry="21.8" fill="url(#bacteria_diplococos_nuc)" transform="rotate(166 144.1 116.8)"/>
+<ellipse cx="101.9" cy="127.3" rx="23.8" ry="19.5" fill="url(#bacteria_diplococos_nuc)" transform="rotate(63 101.9 127.3)"/>
+<circle cx="300" cy="70" r="61" fill="url(#bacteria_diplococos_cel)"/>
+<ellipse cx="321.5" cy="82.8" rx="26.7" ry="19.6" fill="url(#bacteria_diplococos_nuc)" transform="rotate(46 321.5 82.8)"/>
+<ellipse cx="275.7" cy="75.7" rx="26.8" ry="18.6" fill="url(#bacteria_diplococos_nuc)" transform="rotate(18 275.7 75.7)"/>
+<ellipse cx="299.1" cy="45" rx="26.1" ry="18.5" fill="url(#bacteria_diplococos_nuc)" transform="rotate(0 299.1 45)"/>
+<circle cx="90" cy="300" r="65.8" fill="url(#bacteria_diplococos_cel)"/>
+<ellipse cx="114.7" cy="303.7" rx="27.8" ry="18.7" fill="url(#bacteria_diplococos_nuc)" transform="rotate(42 114.7 303.7)"/>
+<ellipse cx="78.7" cy="322.3" rx="27.8" ry="20.2" fill="url(#bacteria_diplococos_nuc)" transform="rotate(173 78.7 322.3)"/>
+<ellipse cx="79.4" cy="277.4" rx="23.9" ry="21.9" fill="url(#bacteria_diplococos_nuc)" transform="rotate(50 79.4 277.4)"/>
+<circle cx="262" cy="236" r="65.7" fill="url(#bacteria_diplococos_cel)"/>
+<ellipse cx="288.3" cy="211.4" rx="24.8" ry="18.7" fill="url(#bacteria_diplococos_nuc)" transform="rotate(37 288.3 211.4)"/>
+<ellipse cx="296.2" cy="247.2" rx="24.7" ry="21.3" fill="url(#bacteria_diplococos_nuc)" transform="rotate(150 296.2 247.2)"/>
+<circle cx="110" cy="500" r="58" fill="url(#bacteria_diplococos_cel)"/>
+<ellipse cx="97.6" cy="478.3" rx="24.5" ry="21.3" fill="url(#bacteria_diplococos_nuc)" transform="rotate(123 97.6 478.3)"/>
+<ellipse cx="134.7" cy="503.8" rx="23.9" ry="19.9" fill="url(#bacteria_diplococos_nuc)" transform="rotate(45 134.7 503.8)"/>
+<ellipse cx="100.1" cy="522.9" rx="27.9" ry="18.1" fill="url(#bacteria_diplococos_nuc)" transform="rotate(91 100.1 522.9)"/>
+<circle cx="300" cy="470" r="64.8" fill="url(#bacteria_diplococos_cel)"/>
+<ellipse cx="335" cy="478.3" rx="24.8" ry="20.3" fill="url(#bacteria_diplococos_nuc)" transform="rotate(2 335 478.3)"/>
+<ellipse cx="313.9" cy="503.2" rx="26.5" ry="20.5" fill="url(#bacteria_diplococos_nuc)" transform="rotate(50 313.9 503.2)"/>
+<circle cx="430" cy="150" r="59" fill="url(#bacteria_diplococos_cel)"/>
+<ellipse cx="427.3" cy="174.9" rx="25.3" ry="20" fill="url(#bacteria_diplococos_nuc)" transform="rotate(134 427.3 174.9)"/>
+<ellipse cx="406.9" cy="140.4" rx="25.3" ry="20.4" fill="url(#bacteria_diplococos_nuc)" transform="rotate(94 406.9 140.4)"/>
+<ellipse cx="453.1" cy="140.3" rx="23.2" ry="21.8" fill="url(#bacteria_diplococos_nuc)" transform="rotate(23 453.1 140.3)"/>
+<circle cx="440" cy="552" r="59.7" fill="url(#bacteria_diplococos_cel)"/>
+<ellipse cx="415" cy="551.4" rx="23.7" ry="19.1" fill="url(#bacteria_diplococos_nuc)" transform="rotate(179 415 551.4)"/>
+<ellipse cx="454.6" cy="531.7" rx="24.6" ry="19.3" fill="url(#bacteria_diplococos_nuc)" transform="rotate(45 454.6 531.7)"/>
+<ellipse cx="447.8" cy="575.8" rx="26.1" ry="20.9" fill="url(#bacteria_diplococos_nuc)" transform="rotate(79 447.8 575.8)"/>
+<circle cx="600" cy="60" r="66" fill="url(#bacteria_diplococos_cel)"/>
+<ellipse cx="616.9" cy="78.4" rx="27.9" ry="20.1" fill="url(#bacteria_diplococos_nuc)" transform="rotate(103 616.9 78.4)"/>
+<ellipse cx="575.6" cy="65.7" rx="26.7" ry="19.4" fill="url(#bacteria_diplococos_nuc)" transform="rotate(64 575.6 65.7)"/>
+<ellipse cx="611.4" cy="37.7" rx="25.1" ry="18.2" fill="url(#bacteria_diplococos_nuc)" transform="rotate(163 611.4 37.7)"/>
+<circle cx="742" cy="110" r="58.3" fill="url(#bacteria_diplococos_cel)"/>
+<ellipse cx="717.1" cy="107.5" rx="23.7" ry="20.9" fill="url(#bacteria_diplococos_nuc)" transform="rotate(33 717.1 107.5)"/>
+<ellipse cx="754.8" cy="88.5" rx="26.9" ry="18.4" fill="url(#bacteria_diplococos_nuc)" transform="rotate(111 754.8 88.5)"/>
+<ellipse cx="756.5" cy="130.4" rx="23.3" ry="19.7" fill="url(#bacteria_diplococos_nuc)" transform="rotate(36 756.5 130.4)"/>
+<ellipse cx="269.8" cy="284.6" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(24 269.8 284.6)"/><ellipse cx="275.9" cy="287.3" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(24 275.9 287.3)"/>
+<ellipse cx="299.1" cy="281.2" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(75 299.1 281.2)"/><ellipse cx="300.8" cy="287.6" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(75 300.8 287.6)"/>
+<ellipse cx="275.4" cy="249" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(139 275.4 249)"/><ellipse cx="270.3" cy="253.4" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(139 270.3 253.4)"/>
+<ellipse cx="293.8" cy="248.1" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(131 293.8 248.1)"/><ellipse cx="289.4" cy="253.1" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(131 289.4 253.1)"/>
+<ellipse cx="251.7" cy="240.3" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(86 251.7 240.3)"/><ellipse cx="252.2" cy="247" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(86 252.2 247)"/>
+<ellipse cx="267.8" cy="222.3" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(148 267.8 222.3)"/><ellipse cx="262.2" cy="225.8" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(148 262.2 225.8)"/>
+<ellipse cx="259.7" cy="268" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(75 259.7 268)"/><ellipse cx="261.4" cy="274.4" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(75 261.4 274.4)"/>
+<ellipse cx="306.3" cy="258.8" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(90 306.3 258.8)"/><ellipse cx="306.3" cy="265.5" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(90 306.3 265.5)"/>
+<ellipse cx="278.7" cy="217" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(33 278.7 217)"/><ellipse cx="284.3" cy="220.6" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(33 284.3 220.6)"/>
+<ellipse cx="286.8" cy="265" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(107 286.8 265)"/><ellipse cx="284.8" cy="271.4" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(107 284.8 271.4)"/>
+<ellipse cx="304.2" cy="214.8" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(104 304.2 214.8)"/><ellipse cx="302.6" cy="221.3" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(104 302.6 221.3)"/>
+<ellipse cx="247.1" cy="257.8" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(144 247.1 257.8)"/><ellipse cx="241.8" cy="261.7" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(144 241.8 261.7)"/>
+<ellipse cx="323.6" cy="475.5" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(139 323.6 475.5)"/><ellipse cx="318.6" cy="479.8" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(139 318.6 479.8)"/>
+<ellipse cx="286.9" cy="489.7" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(48 286.9 489.7)"/><ellipse cx="291.3" cy="494.6" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(48 291.3 494.6)"/>
+<ellipse cx="312.8" cy="515.1" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(3 312.8 515.1)"/><ellipse cx="319.4" cy="515.4" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(3 319.4 515.4)"/>
+<ellipse cx="343" cy="489.8" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(109 343 489.8)"/><ellipse cx="340.9" cy="496.1" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(109 340.9 496.1)"/>
+<ellipse cx="281.1" cy="457.8" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(109 281.1 457.8)"/><ellipse cx="279" cy="464.1" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(109 279 464.1)"/>
+<ellipse cx="301.6" cy="514.7" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(152 301.6 514.7)"/><ellipse cx="295.7" cy="517.8" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(152 295.7 517.8)"/>
+<ellipse cx="313.3" cy="460" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(147 313.3 460)"/><ellipse cx="307.7" cy="463.6" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(147 307.7 463.6)"/>
+<ellipse cx="336.2" cy="454.6" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(176 336.2 454.6)"/><ellipse cx="329.6" cy="455.1" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(176 329.6 455.1)"/>
+<ellipse cx="298.9" cy="470" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(161 298.9 470)"/><ellipse cx="292.6" cy="472.2" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(161 292.6 472.2)"/>
+<ellipse cx="313.6" cy="494.5" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(166 313.6 494.5)"/><ellipse cx="307.1" cy="496.1" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(166 307.1 496.1)"/>
+<ellipse cx="340.5" cy="508" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(123 340.5 508)"/><ellipse cx="336.8" cy="513.6" rx="3.3" ry="4.1" fill="url(#bacteria_diplococos_d)" transform="rotate(123 336.8 513.6)"/>
+<path d="M314 238L457 206M314 270L417 388" stroke="#8d4a55" stroke-width="2.5" fill="none"/>
+<circle cx="290" cy="254" r="29" fill="none" stroke="#8d4a55" stroke-width="3"/>
+<circle cx="585" cy="330" r="178" fill="#f8b9c3"/>
+<g clip-path="url(#bacteria_diplococos_lupa)"><ellipse cx="455" cy="190" rx="105" ry="70" fill="url(#bacteria_diplococos_nuc)" transform="rotate(-30 455 190)"/>
+<ellipse cx="542.9" cy="254" rx="18.5" ry="23.5" fill="url(#bacteria_diplococos_d)" stroke="#4a0d38" stroke-width="1.2" transform="rotate(25 542.9 254)"/><ellipse cx="577.1" cy="270" rx="18.5" ry="23.5" fill="url(#bacteria_diplococos_d)" stroke="#4a0d38" stroke-width="1.2" transform="rotate(25 577.1 270)"/>
+<ellipse cx="659.9" cy="264.5" rx="18.5" ry="23.5" fill="url(#bacteria_diplococos_d)" stroke="#4a0d38" stroke-width="1.2" transform="rotate(-50 659.9 264.5)"/><ellipse cx="684.1" cy="235.5" rx="18.5" ry="23.5" fill="url(#bacteria_diplococos_d)" stroke="#4a0d38" stroke-width="1.2" transform="rotate(-50 684.1 235.5)"/>
+<ellipse cx="496.7" cy="333.4" rx="18.5" ry="23.5" fill="url(#bacteria_diplococos_d)" stroke="#4a0d38" stroke-width="1.2" transform="rotate(80 496.7 333.4)"/><ellipse cx="503.3" cy="370.6" rx="18.5" ry="23.5" fill="url(#bacteria_diplococos_d)" stroke="#4a0d38" stroke-width="1.2" transform="rotate(80 503.3 370.6)"/>
+<ellipse cx="591.5" cy="365.9" rx="18.5" ry="23.5" fill="url(#bacteria_diplococos_d)" stroke="#4a0d38" stroke-width="1.2" transform="rotate(-12 591.5 365.9)"/><ellipse cx="628.5" cy="358.1" rx="18.5" ry="23.5" fill="url(#bacteria_diplococos_d)" stroke="#4a0d38" stroke-width="1.2" transform="rotate(-12 628.5 358.1)"/>
+<ellipse cx="698.5" cy="335.6" rx="18.5" ry="23.5" fill="url(#bacteria_diplococos_d)" stroke="#4a0d38" stroke-width="1.2" transform="rotate(60 698.5 335.6)"/><ellipse cx="717.5" cy="368.4" rx="18.5" ry="23.5" fill="url(#bacteria_diplococos_d)" stroke="#4a0d38" stroke-width="1.2" transform="rotate(60 717.5 368.4)"/>
+<ellipse cx="561.4" cy="442.6" rx="18.5" ry="23.5" fill="url(#bacteria_diplococos_d)" stroke="#4a0d38" stroke-width="1.2" transform="rotate(150 561.4 442.6)"/><ellipse cx="528.6" cy="461.4" rx="18.5" ry="23.5" fill="url(#bacteria_diplococos_d)" stroke="#4a0d38" stroke-width="1.2" transform="rotate(150 528.6 461.4)"/>
+<ellipse cx="642.5" cy="445.2" rx="18.5" ry="23.5" fill="url(#bacteria_diplococos_d)" stroke="#4a0d38" stroke-width="1.2" transform="rotate(35 642.5 445.2)"/><ellipse cx="673.5" cy="466.8" rx="18.5" ry="23.5" fill="url(#bacteria_diplococos_d)" stroke="#4a0d38" stroke-width="1.2" transform="rotate(35 673.5 466.8)"/>
+</g><circle cx="585" cy="330" r="178" fill="none" stroke="#8d4a55" stroke-width="5"/>
+</g>
+</svg>

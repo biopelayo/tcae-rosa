@@ -1,0 +1,776 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<defs>
+<filter id="medula_osea_1" filterUnits="userSpaceOnUse" x="-200" y="-200" width="8400" height="6400"><feGaussianBlur stdDeviation="50"/></filter>
+<path id="medula_osea_3" d="M1814 1157l-62-31-69-27-109-28-69-9-32-1-54 5-54 11-51 17-70 35-41 29-40 36-37 41-31 44-22 46-11 48 0 51 8 54 16 54 30 77 29 45 117 125 28 49 11 29 11 63 9 172 8 68 33 170 30 100 28 63 65 100 52 65 29 30 59 55 63 42 30 16 65 25 35 9 70 13 34 4 66 1 57-8 25-9 47-25 92-55 50-18 57-10 59-6 93 3 67 8 90 21 120 42 128 56 418 200 248 123 869 456 211 117 239 142 152 95 141 97 85 69 103 95 91 100 55 69 50 70 39 67 32 69 75 174 104 210 39 68 44 62 51 53 59 48 65 44 68 36 34 15 68 20 32 6 68 4 35-1 69-9 67-16 31-10 30-13 57-30 28-19 53-42 48-48 21-25 34-52 22-53 14-57 10-91-1-60-6-58-19-59-50-116-16-53-2-24 4-45 12-40 19-37 27-39 38-37 45-32 33-17 49-13 148-8 57-9 53-22 52-31 74-58 43-45 34-49 15-28 25-63 10-34 14-70 5-70-4-67-14-66-24-68-32-65-19-32-41-56-47-48-56-40-30-18-65-32-101-36-70-17-37-5-75-5-78 0-241 7-255 15-87 0-246-11-100-10-102-15-105-21-164-46-167-58-244-92-294-125-304-139-327-159-339-174-415-220-272-151-132-81-183-132-92-55-61-27-63-23-215-65-144-33-52-18-24-12-20-13-29-31-21-37-28-61-22-40-71-89-43-48-48-45-51-40z"/><clipPath id="medula_osea_2"><use href="#medula_osea_3"/></clipPath>
+<filter id="medula_osea_4" x="-6%" y="-6%" width="112%" height="112%"><feGaussianBlur stdDeviation="24"/></filter>
+<path id="medula_osea_6" d="M1784 1141l-101-42-109-28-69-9-32-1-54 5-79 18-50 20-46 25-61 46-57 60-31 44-12 23-17 47-4 24 0 51 15 81 28 79 24 48 34 43 81 83 18 21 20 33 51-86 31-43 91-101 51-52 53-46 28-20 28-18 28-13 31-9 161-26 57-18 25-14 22-18 44-42-43-47-48-45-51-40z"/><clipPath id="medula_osea_5"><use href="#medula_osea_6"/></clipPath>
+<filter id="medula_osea_7" x="-6%" y="-6%" width="112%" height="112%"><feGaussianBlur stdDeviation="10"/></filter>
+<path id="medula_osea_9" d="M6063 5292l82 39 68 20 66 9 34 1 70-4 34-6 67-16 61-23 57-30 28-19 53-42 48-48 21-25 34-52 22-53 8-28 11-59 5-91-3-59-4-29-19-59-59-143-7-26-2-24 2-30 5-29 9-26 19-37 27-39 38-37 45-32 33-17 49-13 177-11 28-6 53-22 78-49 48-40 43-45 34-49 15-28 25-63 10-34 14-70 5-70-1-34-8-66-9-33-24-68-32-65-19-32-41-56-23-25-24-23-56-40-62-35-38-17-52 155-18 44-43 74-71 103-103 134-88 104-191 179-69 75-29 39-24 42-17 41-13 44-15 92-22 234-55 242-37 113-34 73-25 37-32 38-38 37z"/><clipPath id="medula_osea_8"><use href="#medula_osea_9"/></clipPath>
+<filter id="medula_osea_10" x="-6%" y="-6%" width="112%" height="112%"><feGaussianBlur stdDeviation="17"/></filter>
+<path id="medula_osea_12" d="M3134 2246l64 16 75 26 84 33 189 85 607 290 648 325 200 94 272 109 110 39 108 33 107 27 106 20 102 11 103 5 152 1 147-3 326-34 89-2 76 3 113 11 72 12 69 18 62 22 86 39 79 49 44 37 20 21 31 43 37 75 16 52 10 51 1 65-7 41-12 39-17 37-21 33-29 29-35 25-60 32-87 35-50 11-130 21-24 6-42 18-56 34-50 39-41 41-33 47-23 51-11 41-4 44 1 47 5 50 11 46 43 124 13 50 9 71 4 73-3 46-10 43-19 38-28 34-55 46-63 36-66 26-50 11-78 8-51-2-52-11-55-20-56-27-53-34-49-39-46-45-40-55-36-61-231-438-71-104-87-106-98-103-107-100-128-103-91-65-150-98-111-69-180-105-204-109-433-224-300-159-500-251-87-48-78-47-64-45-50-44-32-37-24-35-16-35-16-52-9-49-1-47 7-45 10-27 16-24 32-33 40-27 43-19 49-11 35-2 41 2z"/><clipPath id="medula_osea_11"><use href="#medula_osea_12"/></clipPath>
+<path id="medula_osea_14" d="M5242 3373l31-4 33 1 35 6 196 55 83 17 216 26 170 14 111 5 99 0 90-8 175-22 84-7 150 4 106 10 98 20 52 19 46 20 43 24 39 26 32 30 13 17 21 33 22 56 8 39 2 37-6 31-11 28-17 27-21 24-36 30-35 16-41 10-89 13-43 12-87 35-63 31-75 48-65 50-29 28-25 29-27 43-23 61-17 85-6 82 2 63 6 43 12 50 60 154 6 23 3 40-4 50-12 46-22 37-22 21-45 24-67 19-52 5-55-4-56-13-53-21-54-31-51-40-47-47-51-68-119-221-87-182-35-61-49-68-66-78-73-78-188-182-64-54-134-98-54-48-21-25-15-27-8-20-6-21-7-44 1-44 7-42 7-19 7-17 22-33 46-44 57-33z"/><clipPath id="medula_osea_13"><use href="#medula_osea_14"/></clipPath>
+<filter id="medula_osea_15" x="-6%" y="-6%" width="112%" height="112%"><feGaussianBlur stdDeviation="22"/></filter>
+<path id="medula_osea_17" d="M5909 4398l-10-9-7-11 1-15 6-14 11-10 14-6 22 6 6 5 6 15 0 17-3 7-19 17-14 1z"/><clipPath id="medula_osea_16"><use href="#medula_osea_17"/></clipPath>
+<filter id="medula_osea_18" x="-6%" y="-6%" width="112%" height="112%"><feGaussianBlur stdDeviation="8"/></filter>
+<path id="medula_osea_20" d="M6232 4872l-22-4-5-4-4-16 6-42 9-9 15-2 6 1 9 11 15 45-1 8-5 5z"/><clipPath id="medula_osea_19"><use href="#medula_osea_20"/></clipPath>
+<path id="medula_osea_22" d="M6398 4691l-4 8-8 6-15 1-17-8-3-11 2-8 7-7 14-4 16 6 6 8z"/><clipPath id="medula_osea_21"><use href="#medula_osea_22"/></clipPath>
+<path id="medula_osea_24" d="M5876 4017l5 2 11 10 8 21-4 31-7 11-4 1-11 0-9-7-7-27 2-21 7-13z"/><clipPath id="medula_osea_23"><use href="#medula_osea_24"/></clipPath>
+<path id="medula_osea_26" d="M6046 4803l4-6 14-10 7-1 8 3 45 45 2 8-5 13-10 10-8 2-29-8-13-12-10-15-6-15z"/><clipPath id="medula_osea_25"><use href="#medula_osea_26"/></clipPath>
+<path id="medula_osea_28" d="M6449 4901l3 7-1 14-8 16-15 4-18-6-3-8 1-6 9-17 17-10 9 1z"/><clipPath id="medula_osea_27"><use href="#medula_osea_28"/></clipPath>
+<path id="medula_osea_30" d="M6767 3549l13-1 14 4 25 18 4 8 1 9-4 21-5 7-13 7-17 0-16-5-14-9-8-18-1-20 8-12z"/><clipPath id="medula_osea_29"><use href="#medula_osea_30"/></clipPath>
+<path id="medula_osea_32" d="M6239 3959l11 13 1 5-3 13-9 12-11 7-11 3-10-3-9-13-1-13 4-12 15-16 12 0z"/><clipPath id="medula_osea_31"><use href="#medula_osea_32"/></clipPath>
+<path id="medula_osea_34" d="M6412 4185l-9 18-15 13-22 4-20-4-11-15-9-30-2-22 2-8 8-9 23-13 11-1 11 3 10 7 16 19 7 19z"/><clipPath id="medula_osea_33"><use href="#medula_osea_34"/></clipPath>
+<path id="medula_osea_36" d="M6498 3757l15 18 2 7-3 8-14 16-15 12-16 8-12-1-11-9-6-14-1-17 8-17 16-16 8-4 15 2z"/><clipPath id="medula_osea_35"><use href="#medula_osea_36"/></clipPath>
+<path id="medula_osea_38" d="M6401 3912l-38 5-12-4-9-12-5-15 6-13 11-12 22-7 14 3 12 12 8 24-3 16z"/><clipPath id="medula_osea_37"><use href="#medula_osea_38"/></clipPath>
+<path id="medula_osea_40" d="M6001 4225l-10 11-12 6-17-6-14-13-6-16-1-16 13-21 6-3 7 0 16 8 12 10 10 17 0 12z"/><clipPath id="medula_osea_39"><use href="#medula_osea_40"/></clipPath>
+<path id="medula_osea_42" d="M6364 4490l8 38-5 18-9 7-14 6-29 4-14-2-26-11-7-7-1-9 9-20 16-27 13-13 25-4 23 6z"/><clipPath id="medula_osea_41"><use href="#medula_osea_42"/></clipPath>
+<path id="medula_osea_44" d="M6297 3634l28-7 20 7 10 9 16 22 11 28 2 14-1 11-7 6-22 8-23 1-25-7-20-17-15-29-1-13 9-19z"/><clipPath id="medula_osea_43"><use href="#medula_osea_44"/></clipPath>
+<path id="medula_osea_46" d="M6138 4265l13-13 11-2 24 15 10 18-13 11-17 9-10 2-13-6-9-11 0-11z"/><clipPath id="medula_osea_45"><use href="#medula_osea_46"/></clipPath>
+<path id="medula_osea_48" d="M6084 4699l-2-14 5-17 20-20 14-6 14-1 11 4 7 8 2 10-2 7-14 18-32 12-18 2z"/><clipPath id="medula_osea_47"><use href="#medula_osea_48"/></clipPath>
+<path id="medula_osea_50" d="M6225 4053l41-9 19 3 9 8 13 28 2 13-8 22-14 17-17 7-17 1-22-8-17-15-6-13-3-31 4-12z"/><clipPath id="medula_osea_49"><use href="#medula_osea_50"/></clipPath>
+<path id="medula_osea_52" d="M5980 3881l-3-13 2-16 7-19 12-14 24-3 24 10 5 11-5 18-19 24-9 6-17 4-15-4z"/><clipPath id="medula_osea_51"><use href="#medula_osea_52"/></clipPath>
+<path id="medula_osea_54" d="M6494 4008l5-12 9-9 8-4 23-2 10 1 22 10 13 14 0 6-6 15-12 12-26 11-24-4-19-11-4-13z"/><clipPath id="medula_osea_53"><use href="#medula_osea_54"/></clipPath>
+<path id="medula_osea_56" d="M6083 4720l0 15-7 15-20 15-15 0-18-15-3-13 2-13 5-11 8-9 13-5 14 0 12 9z"/><clipPath id="medula_osea_55"><use href="#medula_osea_56"/></clipPath>
+<path id="medula_osea_58" d="M5996 3976l0-12 12-24 24-34 10-10 10-5 12 2 12 6 12 9 15 18 6 32-5 26-12 22-12 6-32 4-14-2-24-16-9-11z"/><clipPath id="medula_osea_57"><use href="#medula_osea_58"/></clipPath>
+<path id="medula_osea_60" d="M6131 4459l14 18 2 7-4 14-8 12-12 9-14 3-6-2-16-14-4-13 2-13 7-12 10-8 15-3z"/><clipPath id="medula_osea_59"><use href="#medula_osea_60"/></clipPath>
+<path id="medula_osea_62" d="M6959 3825l14 9 11 15 6 20 0 21-7 17-12 14-23 8-7-2-7-5-12-20-5-24 1-14 7-25 6-6 19-8z"/><clipPath id="medula_osea_61"><use href="#medula_osea_62"/></clipPath>
+<path id="medula_osea_64" d="M6115 4392l-2-11 3-8 23-16 10-3 5 7 2 11-7 19-9 6-11 2z"/><clipPath id="medula_osea_63"><use href="#medula_osea_64"/></clipPath>
+<path id="medula_osea_66" d="M6334 4913l2-13 9-10 28-14 7 3 1 18-14 18-18 9-9-4z"/><clipPath id="medula_osea_65"><use href="#medula_osea_66"/></clipPath>
+<path id="medula_osea_68" d="M6409 4763l13 14 5 9 2 9-3 10-7 11-18 18-20 11-20 2-11-12-6-18-3-17 3-17 13-15 17-10 18-1z"/><clipPath id="medula_osea_67"><use href="#medula_osea_68"/></clipPath>
+<path id="medula_osea_70" d="M6546 4165l-15 10-21-2-27-19-7-11 1-5 11-13 14-8 15-3 10 4 19 15 5 8 0 13z"/><clipPath id="medula_osea_69"><use href="#medula_osea_70"/></clipPath>
+<path id="medula_osea_72" d="M7135 3640l6 3 11 13 4 7 1 18-5 17-4 6-15 10-7 2-12-4-11-9-10-12-4-13 3-6 31-26z"/><clipPath id="medula_osea_71"><use href="#medula_osea_72"/></clipPath>
+<path id="medula_osea_74" d="M5790 4167l10-22 6-5 10-1 24 7 38 16 10 7 6 7-6 16-15 14-18 6-20 1-22-5-18-12-6-14z"/><clipPath id="medula_osea_73"><use href="#medula_osea_74"/></clipPath>
+<path id="medula_osea_76" d="M5942 3737l-9 1-10-3-8-8-5-11 0-12 5-10 14-10 8 3 14 26 0 14z"/><clipPath id="medula_osea_75"><use href="#medula_osea_76"/></clipPath>
+<path id="medula_osea_78" d="M6589 3606l-7-29 2-8 7-6 23-7 24-3 25 1 7 5 4 17-5 22-7 18-12 13-19 3-20-3-13-10z"/><clipPath id="medula_osea_77"><use href="#medula_osea_78"/></clipPath>
+<path id="medula_osea_80" d="M5998 3631l9-15 18-12 27-6 14-1 11 3 13 14 10 25 2 13-7 14-9 6-20 8-11-1-23-11-18-13-14-16z"/><clipPath id="medula_osea_79"><use href="#medula_osea_80"/></clipPath>
+<path id="medula_osea_82" d="M5629 4063l-12-1-10-4-5-11-1-13 5-10 9-9 13-6 13-2 14 17 2 12-9 17z"/><clipPath id="medula_osea_81"><use href="#medula_osea_82"/></clipPath>
+<path id="medula_osea_84" d="M5935 4668l-10-17-3-20 6-21 6-11 8-7 21-7 22 2 8 5 13 16 6 19-2 20-9 19-19 16-10 3-20-5z"/><clipPath id="medula_osea_83"><use href="#medula_osea_84"/></clipPath>
+<path id="medula_osea_86" d="M6664 3848l21-18 9-2 9 2 21 13 25 24 8 16-2 7-20 16-17 5-19 0-27-9-12-8-7-8 1-19z"/><clipPath id="medula_osea_85"><use href="#medula_osea_86"/></clipPath>
+<path id="medula_osea_88" d="M6680 3647l16 4 17 13 6 9 8 24 1 11-4 18-10 13-12 6-12 1-7-4-12-14-7-17-2-20 3-20 9-19z"/><clipPath id="medula_osea_87"><use href="#medula_osea_88"/></clipPath>
+<path id="medula_osea_90" d="M6231 3704l14 5 4 9-7 34-7 10-5 1-16-7-5-11-1-13 8-20z"/><clipPath id="medula_osea_89"><use href="#medula_osea_90"/></clipPath>
+<path id="medula_osea_92" d="M5980 4064l11-11 17-6 28 5 8 4 11 15 4 17-2 7-9 13-14 9-17 6-8-1-11-12-16-32z"/><clipPath id="medula_osea_91"><use href="#medula_osea_92"/></clipPath>
+<path id="medula_osea_94" d="M5659 4140l-13 13-16 10-11 4-21-5-5-3-4-11 2-11 4-5 19-8 29 6z"/><clipPath id="medula_osea_93"><use href="#medula_osea_94"/></clipPath>
+<path id="medula_osea_96" d="M6257 5026l-11-9-7-13-2-22 7-12 13-10 7-2 12 6 11 11 9 11 4 11-5 14-10 10-14 5z"/><clipPath id="medula_osea_95"><use href="#medula_osea_96"/></clipPath>
+<path id="medula_osea_98" d="M6374 4062l-10-2-10-6-10-10-5-12 8-18 9-7 12-3 10 3 10 9 6 20-5 17z"/><clipPath id="medula_osea_97"><use href="#medula_osea_98"/></clipPath>
+<path id="medula_osea_100" d="M7043 3697l8 19 1 17-7 7-23 10-20 4-26-4-19-10-13-13 3-9 17-20 21-17 23-14 11-1 7 4z"/><clipPath id="medula_osea_99"><use href="#medula_osea_100"/></clipPath>
+<path id="medula_osea_102" d="M5884 4533l3-10 6-7 10-5 11 0 13 15 6 10 1 11-15 10-18 1-11-4-3-5z"/><clipPath id="medula_osea_101"><use href="#medula_osea_102"/></clipPath>
+<path id="medula_osea_104" d="M5873 4286l5 19-8 18-16 12-19 1-6-8-4-11-2-11 3-11 10-9 12-5 14 0z"/><clipPath id="medula_osea_103"><use href="#medula_osea_104"/></clipPath>
+<path id="medula_osea_106" d="M5848 4459l2-10 8-11 22-12 8-1 16 3 12 9 2 5-1 12-6 11-16 13-14-1-14-4-12-6z"/><clipPath id="medula_osea_105"><use href="#medula_osea_106"/></clipPath>
+<path id="medula_osea_108" d="M5981 3974l3 11-3 13-8 12-12 8-22-4-10-5-7-6 10-16 20-17 19-2z"/><clipPath id="medula_osea_107"><use href="#medula_osea_108"/></clipPath>
+<path id="medula_osea_110" d="M6372 5022l-14-1-12-5-10-23 1-17 7-15 5-6 14-5 15 2 4 5 18 48-1 7-4 4z"/><clipPath id="medula_osea_109"><use href="#medula_osea_110"/></clipPath>
+<path id="medula_osea_112" d="M6899 3774l-8 5-23 1-11-3-19-17-15-24-11-26-3-13 2-11 6-6 9-6 20-4 21 8 18 15 12 19 6 21 2 23z"/><clipPath id="medula_osea_111"><use href="#medula_osea_112"/></clipPath>
+<path id="medula_osea_114" d="M6351 3493l12 8 9 14 2 19-4 20-7 21-13 16-8 2-18-1-8-4-7-20-1-24 4-23 4-10 12-13 16-5z"/><clipPath id="medula_osea_113"><use href="#medula_osea_114"/></clipPath>
+<path id="medula_osea_116" d="M6927 3569l-8-8-5-10 6-23 10-10 13-7 7-1 12 5 8 8 2 6-4 22-9 11-11 7-11 2z"/><clipPath id="medula_osea_115"><use href="#medula_osea_116"/></clipPath>
+<path id="medula_osea_118" d="M6169 4507l22-4 23 3 24 14 10 9 5 10 0 12-12 25-16 19-20 13-10 3-25-5-22-15-6-10-7-28 1-12 13-20z"/><clipPath id="medula_osea_117"><use href="#medula_osea_118"/></clipPath>
+<path id="medula_osea_120" d="M6468 4591l7 12 2 19-5 14-10 6-11-8-5-12 8-19z"/><clipPath id="medula_osea_119"><use href="#medula_osea_120"/></clipPath>
+<path id="medula_osea_122" d="M7016 3823l-3-18 6-14 15-8 11 0 6 9 3 11 1 11-3 9-9 6-10 1z"/><clipPath id="medula_osea_121"><use href="#medula_osea_122"/></clipPath>
+<path id="medula_osea_124" d="M6161 3894l-11-3-18-14-14-17 5-20 19-19 5-1 5 3 17 28 2 13-1 14z"/><clipPath id="medula_osea_123"><use href="#medula_osea_124"/></clipPath>
+<path id="medula_osea_126" d="M5806 3632l-7-13-2-15 13-21 13-8 15-4 14 3 12 9 3 5 0 6-26 43-13 4z"/><clipPath id="medula_osea_125"><use href="#medula_osea_126"/></clipPath>
+<path id="medula_osea_128" d="M6526 3863l18 12 11 16 1 8-7 19-15 26-14 11-9 1-22-6-8-5-9-17-2-21 4-22 11-17 9-4 11-2z"/><clipPath id="medula_osea_127"><use href="#medula_osea_128"/></clipPath>
+<path id="medula_osea_130" d="M6676 3509l0-12 3-11 15-14 6-2 12 3 12 12 4 15-1 14-6 12-6 3-18 4-7-2-9-9z"/><clipPath id="medula_osea_129"><use href="#medula_osea_130"/></clipPath>
+<path id="medula_osea_132" d="M6247 4722l-8 2-22-1-16-9-11-18-4-19 2-22 4-7 17-7 19 1 15 6 11 11 4 13 1 15-3 19z"/><clipPath id="medula_osea_131"><use href="#medula_osea_132"/></clipPath>
+<path id="medula_osea_134" d="M5927 3511l15 11 2 5 0 15-6 15-8 10-10 6-4 0-9-4-8-8-5-16 4-13 8-11 10-7z"/><clipPath id="medula_osea_133"><use href="#medula_osea_134"/></clipPath>
+<path id="medula_osea_136" d="M6855 3873l-11-1-12-5-12-7-7-9 2-17 14-16 5-1 9 4 22 24 1 12z"/><clipPath id="medula_osea_135"><use href="#medula_osea_136"/></clipPath>
+<path id="medula_osea_138" d="M6237 4298l11-16 8-7 9-4 11 2 72 41 6 8 0 8-8 18-7 7-9 3-25-1-26-5-27-9-9-7-7-18z"/><clipPath id="medula_osea_137"><use href="#medula_osea_138"/></clipPath>
+<path id="medula_osea_140" d="M7133 3856l-1 15-8 18-17 16-8-1-5-9-2-9 8-18 12-10 12-3z"/><clipPath id="medula_osea_139"><use href="#medula_osea_140"/></clipPath>
+<path id="medula_osea_142" d="M5775 4395l-10-37 1-6 13-10 18-5 9 1 17 6 6 5 4 14-2 17-6 15-10 11-16 3-16-4z"/><clipPath id="medula_osea_141"><use href="#medula_osea_142"/></clipPath>
+<path id="medula_osea_144" d="M6088 4115l8-10 8-2 24 14 6 8 0 4-5 9-8 6-16 4-11-6-8-9z"/><clipPath id="medula_osea_143"><use href="#medula_osea_144"/></clipPath>
+<path id="medula_osea_146" d="M6635 3822l-5 14-11 12-24 2-13-5-11-10-6-12 0-16 2-5 12-6 27 0 17 8 10 12z"/><clipPath id="medula_osea_145"><use href="#medula_osea_146"/></clipPath>
+<path id="medula_osea_148" d="M6601 3737l-27 23-6-2-13-13-5-18 4-23 5-8 5 0 14 8 23 23z"/><clipPath id="medula_osea_147"><use href="#medula_osea_148"/></clipPath>
+<path id="medula_osea_150" d="M6613 4126l-14 4-8-7-8-20 4-11 15-4 13 7 6 10 1 10z"/><clipPath id="medula_osea_149"><use href="#medula_osea_150"/></clipPath>
+<path id="medula_osea_152" d="M6193 4479l-23-9-5-5 0-7 5-16 10-20 9-8 13-1 13 4 11 10 6 13 0 7-13 21-12 8z"/><clipPath id="medula_osea_151"><use href="#medula_osea_152"/></clipPath>
+<path id="medula_osea_154" d="M6224 3573l12 22 2 23-14 22-22 15-11 2-26-7-22-13-18-20-4-11 6-25 16-22 10-5 12-2 23 0 20 8z"/><clipPath id="medula_osea_153"><use href="#medula_osea_154"/></clipPath>
+<path id="medula_osea_156" d="M6864 3544l-17-2-11-11-4-12 0-14 4-13 5-2 15-1 14 3 12 7 9 12 3 17-2 7-12 7z"/><clipPath id="medula_osea_155"><use href="#medula_osea_156"/></clipPath>
+<path id="medula_osea_158" d="M5678 4061l0-13 6-12 22-10 14 2 10 12 5 11 0 11-3 12-14 15-13-2-13-8-9-8z"/><clipPath id="medula_osea_157"><use href="#medula_osea_158"/></clipPath>
+<path id="medula_osea_160" d="M6247 3801l1-13 5-10 14-3 21 4 11 5 6 8 1 10-7 16-11 8-8 1-23-5-7-9z"/><clipPath id="medula_osea_159"><use href="#medula_osea_160"/></clipPath>
+<path id="medula_osea_162" d="M6047 4542l-14 8-22 6-18-4-9-11 1-8 6-8 16-7 13 2 13 6 9 8z"/><clipPath id="medula_osea_161"><use href="#medula_osea_162"/></clipPath>
+<path id="medula_osea_164" d="M6465 4375l-11 17-7 7-8 4-11-1-25-12-29-23-10-18 1-8 9-17 7-5 8-3 57 12 18 11 3 8z"/><clipPath id="medula_osea_163"><use href="#medula_osea_164"/></clipPath>
+<path id="medula_osea_166" d="M7067 3741l5-8 7-5 18 5 19 16 3 10-1 8-11 4-19-3-14-11z"/><clipPath id="medula_osea_165"><use href="#medula_osea_166"/></clipPath>
+<path id="medula_osea_168" d="M6012 4367l13 0 14 7 18 19 2 7-3 13-9 12-8 5-16 1-16-10-2-12 2-30z"/><clipPath id="medula_osea_167"><use href="#medula_osea_168"/></clipPath>
+<path id="medula_osea_170" d="M5794 3532l-17-6-10-17 7-19 8-8 10-4 13 14 6 24-4 9z"/><clipPath id="medula_osea_169"><use href="#medula_osea_170"/></clipPath>
+<path id="medula_osea_172" d="M6028 4320l-12 12-13 2-45-20-4-5 1-4 11-14 12-3 14 2 23 10 9 9z"/><clipPath id="medula_osea_171"><use href="#medula_osea_172"/></clipPath>
+<path id="medula_osea_174" d="M6711 4019l-22 12-8 0-7-4-20-25-5-19 3-16 11-7 16-3 15 0 15 5 12 14 6 18-5 14z"/><clipPath id="medula_osea_173"><use href="#medula_osea_174"/></clipPath>
+<path id="medula_osea_176" d="M6610 3463l8 11 3 13-7 18-19 14-10 1-11-5-9-15 0-13 2-6 16-15 14-4z"/><clipPath id="medula_osea_175"><use href="#medula_osea_176"/></clipPath>
+<path id="medula_osea_178" d="M6457 3547l16 0 16 6 26 20 6 8 6 27 0 14-4 10-7 5-22 4-21-3-21-11-7-7-6-22 1-23 6-16z"/><clipPath id="medula_osea_177"><use href="#medula_osea_178"/></clipPath>
+<path id="medula_osea_180" d="M6457 4475l6 7 3 8-2 15-6 13-17 9-14-2-7-6 0-5 8-24 12-13 9-3z"/><clipPath id="medula_osea_179"><use href="#medula_osea_180"/></clipPath>
+<path id="medula_osea_182" d="M6240 3539l-10-9 0-8 18-16 13-5 11 18 2 15-8 6-12 3z"/><clipPath id="medula_osea_181"><use href="#medula_osea_182"/></clipPath>
+<path id="medula_osea_184" d="M5750 4222l-9 3-10-2-11-14-2-22 4-8 8-5 16 1 10 6 2 5 1 19z"/><clipPath id="medula_osea_183"><use href="#medula_osea_184"/></clipPath>
+<path id="medula_osea_186" d="M6105 3705l9 1 19 10 15 17 6 13 5 26-2 12-10 25-7 7-17-3-34-20-11-13-4-10-1-26 3-11 12-18z"/><clipPath id="medula_osea_185"><use href="#medula_osea_186"/></clipPath>
+<path id="medula_osea_188" d="M6516 4773l-9 5-11 1-16-10-7-20 1-13 4-5 19-8 13 2 11 8 5 12 0 12z"/><clipPath id="medula_osea_187"><use href="#medula_osea_188"/></clipPath>
+<path id="medula_osea_190" d="M6500 4905l15 5 19 16 2 5 0 12-8 13-13 3-9-5-7-8-5-20 2-12z"/><clipPath id="medula_osea_189"><use href="#medula_osea_190"/></clipPath>
+<path id="medula_osea_192" d="M6466 3511l-17 3-18-4-11-11 1-12 5-5 3-1 30 11 6 6z"/><clipPath id="medula_osea_191"><use href="#medula_osea_192"/></clipPath>
+<path id="medula_osea_194" d="M6792 3956l5-9 8-7 20-4 16 2 19 6 5 5 1 5-8 20-22 7-23-1-12-5-6-9z"/><clipPath id="medula_osea_193"><use href="#medula_osea_194"/></clipPath>
+<path id="medula_osea_196" d="M5760 4326l-12 1-17-8-9-13-1-9 13-5 16 3 10 16z"/><clipPath id="medula_osea_195"><use href="#medula_osea_196"/></clipPath>
+<path id="medula_osea_198" d="M5486 4052l3-13 11-10 15-2 14 8 0 9-5 15-7 12-11 1-11-2-6-8z"/><clipPath id="medula_osea_197"><use href="#medula_osea_198"/></clipPath>
+<path id="medula_osea_200" d="M7097 3639l-9 3-12-2-16-13-7-12-3-14 1-6 6-8 10-5 5 1 22 19 9 17-1 11z"/><clipPath id="medula_osea_199"><use href="#medula_osea_200"/></clipPath>
+<path id="medula_osea_202" d="M6087 4034l17-7 26 0 10 6 9 18-6 9-9 7-11 8-11 3-12-14-11-19z"/><clipPath id="medula_osea_201"><use href="#medula_osea_202"/></clipPath>
+<path id="medula_osea_204" d="M6020 3716l13 8 6 18-7 18-11 4-11-7-5-15 5-16z"/><clipPath id="medula_osea_203"><use href="#medula_osea_204"/></clipPath>
+<path id="medula_osea_206" d="M6146 4935l12-6 8 3 16 35-3 7-10 3-10-1-17-12-8-16z"/><clipPath id="medula_osea_205"><use href="#medula_osea_206"/></clipPath>
+<path id="medula_osea_208" d="M6409 4241l3-9 7-9 18-6 11 1 9 7 5 8 2 9-1 4-8 6-16 4-19-5z"/><clipPath id="medula_osea_207"><use href="#medula_osea_208"/></clipPath>
+<path id="medula_osea_210" d="M5699 3490l11 7-3 16-11 12-11 1-7-12 2-15 5-8z"/><clipPath id="medula_osea_209"><use href="#medula_osea_210"/></clipPath>
+<path id="medula_osea_212" d="M6225 4171l7 10 3 11-2 15-6 13-18 8-26-3-4-3 0-14 16-41 5-5 6 0z"/><clipPath id="medula_osea_211"><use href="#medula_osea_212"/></clipPath>
+<path id="medula_osea_214" d="M6046 4250l-7-21 1-22 14-19 18-11 19 3 19 11 17 12 10 16 1 10-8 22-7 9-20 11-22 2-10-3-19-12z"/><clipPath id="medula_osea_213"><use href="#medula_osea_214"/></clipPath>
+<path id="medula_osea_216" d="M6401 3974l-5-8-1-10 14-17 20-7 12 2 3 3 4 9 1 11-7 16-11 5-13 2z"/><clipPath id="medula_osea_215"><use href="#medula_osea_216"/></clipPath>
+<path id="medula_osea_218" d="M6489 4859l13-26 10-8 14-2 15 3 13 11 8 14 1 8-6 17-4 6-16 6-17 0-19-5-13-10z"/><clipPath id="medula_osea_217"><use href="#medula_osea_218"/></clipPath>
+<path id="medula_osea_220" d="M6904 3636l-5-12 0-12 9-11 13-6 12 2 11 7 11 9 7 9-7 10-29 20-10-1z"/><clipPath id="medula_osea_219"><use href="#medula_osea_220"/></clipPath>
+<path id="medula_osea_222" d="M5559 3989l5 13-9 15-14 6-8-1-5-3-4-6 1-8 12-16 8-5z"/><clipPath id="medula_osea_221"><use href="#medula_osea_222"/></clipPath>
+<path id="medula_osea_224" d="M7153 3825l-9-10 2-9 6-9 15-7 14 3 0 14-7 15-7 6z"/><clipPath id="medula_osea_223"><use href="#medula_osea_224"/></clipPath>
+<path id="medula_osea_226" d="M6032 3528l3-11 6-8 13-1 27 7 10 6 5 10 1 11-11 8-23 3-19-9-8-7z"/><clipPath id="medula_osea_225"><use href="#medula_osea_226"/></clipPath>
+<path id="medula_osea_228" d="M6314 4635l-8-5-7-7-3-18 7-16 13-7 10 2 9 5 8 16-3 13-7 11-9 5z"/><clipPath id="medula_osea_227"><use href="#medula_osea_228"/></clipPath>
+<path id="medula_osea_230" d="M6529 3506l-11-4-8-9-2-13 5-10 13 0 11 14 2 15z"/><clipPath id="medula_osea_229"><use href="#medula_osea_230"/></clipPath>
+<path id="medula_osea_232" d="M5825 4052l-9 13-16 4-13-7-8-15 13-7 18-2 11 7z"/><clipPath id="medula_osea_231"><use href="#medula_osea_232"/></clipPath>
+<path id="medula_osea_234" d="M6215 3838l14 0 14 11 8 18-3 18-8 3-9-1-14-12-8-20 1-10z"/><clipPath id="medula_osea_233"><use href="#medula_osea_234"/></clipPath>
+<path id="medula_osea_236" d="M6377 3796l-9 0-17-5-14-8 2-10 8-16 11-14 12 3 13 14 0 22z"/><clipPath id="medula_osea_235"><use href="#medula_osea_236"/></clipPath>
+<path id="medula_osea_238" d="M6279 3968l-8-6-6-10-3-22 5-10 9-7 17-2 5 1 7 11 1 18-13 19z"/><clipPath id="medula_osea_237"><use href="#medula_osea_238"/></clipPath>
+<path id="medula_osea_240" d="M5933 3633l-18 21-9 1-20-17-10-16 8-8 17-6 20 3 15 12z"/><clipPath id="medula_osea_239"><use href="#medula_osea_240"/></clipPath>
+<path id="medula_osea_242" d="M6309 4776l-15 6-9-3-13-27 0-21 10-4 12 0 14 1 11 5 7 15 0 15z"/><clipPath id="medula_osea_241"><use href="#medula_osea_242"/></clipPath>
+<path id="medula_osea_244" d="M5434 3975l18-11 11 2 19 24 2 10-2 5-8 9-11 6-18 2-8-17-4-19z"/><clipPath id="medula_osea_243"><use href="#medula_osea_244"/></clipPath>
+<path id="medula_osea_246" d="M5685 4247l-8-2-14-11-9-17 0-9 7-3 10 0 13 9 6 15-1 10z"/><clipPath id="medula_osea_245"><use href="#medula_osea_246"/></clipPath>
+<path id="medula_osea_248" d="M6441 3723l-9-15 1-11 22-28 9-6 7 5 5 10 1 10-3 16-10 18-12 3z"/><clipPath id="medula_osea_247"><use href="#medula_osea_248"/></clipPath>
+<path id="medula_osea_250" d="M6413 4605l-17-6-16-20-2-23 7-8 16-2 11 8 8 11 5 13 0 14-5 8z"/><clipPath id="medula_osea_249"><use href="#medula_osea_250"/></clipPath>
+<path id="medula_osea_252" d="M6032 4613l0-10 4-10 13-10 15-5 9 5 17 14 4 7-7 8-35 18-11-2z"/><clipPath id="medula_osea_251"><use href="#medula_osea_252"/></clipPath>
+<path id="medula_osea_254" d="M5931 4103l15 4 8 12 4 23-5 6-16 0-15-13-4-11 0-11 5-6z"/><clipPath id="medula_osea_253"><use href="#medula_osea_254"/></clipPath>
+<path id="medula_osea_256" d="M5985 4493l-21 7-6-1-9-10-6-20 3-13 8-9 12-5 13 0 18 7 6 13 1 14-8 10z"/><clipPath id="medula_osea_255"><use href="#medula_osea_256"/></clipPath>
+<path id="medula_osea_258" d="M6633 3887l8 10 2 13-9 19-5 4-12 1-11-4-12-8-3-8 1-11 13-19 11-4z"/><clipPath id="medula_osea_257"><use href="#medula_osea_258"/></clipPath>
+<path id="medula_osea_260" d="M5540 4081l9-4 13 0 22 5 11 19-2 11-16 13-13 2-12-4-8-8-5-11-2-13z"/><clipPath id="medula_osea_259"><use href="#medula_osea_260"/></clipPath>
+<path id="medula_osea_262" d="M5978 4813l-3-19 8-15 22-13 12 0 5 4 9 18-2 12-6 10-10 7-11 2-13-1z"/><clipPath id="medula_osea_261"><use href="#medula_osea_262"/></clipPath>
+<path id="medula_osea_264" d="M6144 4791l-10-12-2-16 13-32 5-3 5 0 18 11 5 12 0 14-3 14-8 10-11 4z"/><clipPath id="medula_osea_263"><use href="#medula_osea_264"/></clipPath>
+<path id="medula_osea_266" d="M6754 3804l-10-7-6-9-1-12 3-11 9-7 11-5 14-1 12 3 6 20-1 15-5 15-4 5-6 1z"/><clipPath id="medula_osea_265"><use href="#medula_osea_266"/></clipPath>
+<path id="medula_osea_268" d="M5946 4741l0-9 4-8 10-6 12-2 11 4 8 7 4 15-4 8-21 6-13-3z"/><clipPath id="medula_osea_267"><use href="#medula_osea_268"/></clipPath>
+<path id="medula_osea_270" d="M7068 3894l12 11-2 12-6 11-8 9-14 3-8-5-4-8 5-21 9-14z"/><clipPath id="medula_osea_269"><use href="#medula_osea_270"/></clipPath>
+<path id="medula_osea_272" d="M6046 4339l-3-13 3-16 5-11 8-9 12-4 12 0 14 7 10 10-3 22-15 16-21 5-17-3z"/><clipPath id="medula_osea_271"><use href="#medula_osea_272"/></clipPath>
+<path id="medula_osea_274" d="M6458 4102l-11 10-17-1-12-7-8-9-3-14 6-7 7-4 22 2 16 10 2 10z"/><clipPath id="medula_osea_273"><use href="#medula_osea_274"/></clipPath>
+<path id="medula_osea_276" d="M6220 3822l-10 3-11-1-13-13-3-9 1-10 5-14 6-6 11 2 12 12 5 21z"/><clipPath id="medula_osea_275"><use href="#medula_osea_276"/></clipPath>
+<path id="medula_osea_278" d="M5708 4168l-8-8-7-13-4-11 0-12 7-8 10-7 11-3 12 1 13 17 0 12-18 22z"/><clipPath id="medula_osea_277"><use href="#medula_osea_278"/></clipPath>
+<path id="medula_osea_280" d="M6133 3498l17 4 8 13-2 20-9 9-14-1-14-11 2-18 5-9z"/><clipPath id="medula_osea_279"><use href="#medula_osea_280"/></clipPath>
+<path id="medula_osea_282" d="M5939 3763l7-5 11-3 14 2 11 6 4 22 0 12-3 9-12-1-19-9-11-18z"/><clipPath id="medula_osea_281"><use href="#medula_osea_282"/></clipPath>
+<path id="medula_osea_284" d="M6436 4671l38 21 3 5 0 6-8 15-10 10-13 7-12 0-12-8-5-10 7-34 7-11z"/><clipPath id="medula_osea_283"><use href="#medula_osea_284"/></clipPath>
+<path id="medula_osea_286" d="M7018 3615l4 15-17 10-14 0-17-7-5-5 10-14 25-12 8 2z"/><clipPath id="medula_osea_285"><use href="#medula_osea_286"/></clipPath>
+<path id="medula_osea_288" d="M6243 4912l0-20 9-8 17-1 24 4 11 6 3 6-2 18-10 8-14 4-13 2-12-2-8-7z"/><clipPath id="medula_osea_287"><use href="#medula_osea_288"/></clipPath>
+<path id="medula_osea_290" d="M6639 4040l14-1 12 10 10 29 0 5-7 6-10 3-4-2-16-17-4-16 1-9z"/><clipPath id="medula_osea_289"><use href="#medula_osea_290"/></clipPath>
+<path id="medula_osea_292" d="M6785 3468l11 8 3 8-9 27-9 3-9-4-6-12 13-25z"/><clipPath id="medula_osea_291"><use href="#medula_osea_292"/></clipPath>
+<path id="medula_osea_294" d="M5770 4281l-5-14 8-6 26-10 7 1 7 6 1 3-5 8-24 22-8 0z"/><clipPath id="medula_osea_293"><use href="#medula_osea_294"/></clipPath>
+<path id="medula_osea_296" d="M5975 3936l-13-9-6-17 4-14 11-6 11 4 5 14-3 16z"/><clipPath id="medula_osea_295"><use href="#medula_osea_296"/></clipPath>
+<path id="medula_osea_298" d="M5901 4239l15-2 7 6 3 34-3 10-3 2-9 1-10-2-14-10-1-13 4-13z"/><clipPath id="medula_osea_297"><use href="#medula_osea_298"/></clipPath>
+<path id="medula_osea_300" d="M5398 3962l-15-6-4-8-1-9 12-13 9-5 10 0 12 12 1 10-8 15z"/><clipPath id="medula_osea_299"><use href="#medula_osea_300"/></clipPath>
+<path id="medula_osea_302" d="M5985 3562l8 11 6 24-1 5-8 7-14 4-13-9-4-14 10-19 8-7z"/><clipPath id="medula_osea_301"><use href="#medula_osea_302"/></clipPath>
+<path id="medula_osea_304" d="M6330 4394l15 10 6 18-2 11-5 9-14 6-5-1-8-8-4-12-2-12 6-15z"/><clipPath id="medula_osea_303"><use href="#medula_osea_304"/></clipPath>
+<path id="medula_osea_306" d="M3180 2361l55 16 66 24 75 31 170 77 668 322 743 373 146 68 350 143 84 43 62 36 86 54 76 58 62 59 67 80 36 61 13 39 3 30-2 32-6 30-12 26-15 22-11 8-41 19-34 6-37 2-70-4-69-15-76-26-201-83-143-69-369-204-1023-548-543-274-149-84-58-38-45-35-47-50-22-35-13-35-9-43 1-33 8-28 18-23 26-20 30-15 33-9 25-2 41 4z"/><clipPath id="medula_osea_305"><use href="#medula_osea_306"/></clipPath>
+<filter id="medula_osea_307" x="-6%" y="-6%" width="112%" height="112%"><feGaussianBlur stdDeviation="19"/></filter>
+<path id="medula_osea_309" d="M3137 2365l598 275 340 162 747 374 448 220 172 91 171 103 244 154 38 29 24 41 7 47-12 46-29 38-40 24-47 7-46-12-274-91-94-34-97-40-118-55-121-62-380-204-823-427-831-436-43-33-28-48-7-53 14-53 33-43 48-27 53-7z"/><clipPath id="medula_osea_308"><use href="#medula_osea_309"/></clipPath>
+<filter id="medula_osea_310" x="-6%" y="-6%" width="112%" height="112%"><feGaussianBlur stdDeviation="17"/></filter>
+<filter id="medula_osea_311" filterUnits="userSpaceOnUse" x="-200" y="-200" width="8400" height="6400"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="medula_osea_312" filterUnits="userSpaceOnUse" x="-200" y="-200" width="8400" height="6400"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<g transform="translate(5,8) scale(.1)"><path d="M1539 1065l-93-2-81 14-75 27-67 38-79 72-49 65-29 70-4 75 15 81 39 104 29 45 117 125 39 78 28 303 41 204 35 98 105 164 115 117 63 42 95 41 105 22 100 5 82-17 139-80 50-18 116-16 93 3 157 29 248 98 666 323 869 456 450 259 293 192 188 164 146 169 89 137 107 243 143 278 95 115 124 92 102 51 68 20 100 10 104-10 98-26 87-43 81-61 69-73 56-105 24-148-7-118-85-228 2-69 31-77 65-76 78-49 49-13 205-17 105-53 117-103 34-49 40-91 24-104 5-70-18-133-24-68-51-97-64-81-51-44-157-82-175-45-153-5-583 22-246-11-202-25-269-67-411-150-598-264-666-333-687-371-407-268-124-50-359-98-76-30-49-44-84-157-101-118-73-66-53-36-96-45z" fill="#2A2118" fill-rule="evenodd" fill-opacity="0.26" filter="url(#medula_osea_1)"/></g>
+<g transform="scale(.1)" fill-rule="evenodd" stroke-linejoin="round">
+<use href="#medula_osea_3" fill="#756142"/><g clip-path="url(#medula_osea_2)">
+<g filter="url(#medula_osea_4)"><path fill="#806B4B" d="M1002 1172l186-170 609 0 197 150 118 126 90 149 38 35 332 97 190 70 451 289 671 364 591 296 629 280 453 164 289 66 392 28 670-25 130 20 160 53 120 70 94 77 146 212 0 251-56 48-93 206-101 100-136 72-263 38-86 54-56 66-35 83 0 76 20 30 60 22 37 33 35 76 9 70-93 280-90 124-128 97-160 61-140 17-174-20-86 26-60-10-130-76-104-115-159-300-141-306-216-274-270-251-440-276-122-57-228-136-141-60-123-77-124-53-186-111-132-59-235-140-123-46-261-148-204-96-155-37-140-3-109 26-197 96-114 9-166-11-84 18-66-12-90-56-143-160-94-174-64-286-34-350-165-150z"/><path fill="#8B7654" d="M1002 1187l203-185 571 0 192 146 130 134 88 146 46 43 520 165 448 286 681 370 581 290 627 280 467 170 290 66 392 27 664-24 126 17 134 42 136 76 95 76 54 70 56 110 19 90-34 80-14 120-40 140-70 110-116 94-106 46-244 40-86 52-64 74-36 80-7 84 23 71 80 119-2 190-42 150-99 116-147 95-174 49-116 6-336-45-90-59-80-97-302-619-290-400-156-126-430-260-1309-684-612-286-165-37-160-1-110 27-160 83-116 17-234-30-80 6-96-44-90-88-73-97-79-180-60-336-6-194 39-100-51-47-90-11-90-62z"/><path fill="#96805D" d="M1002 1198l215-196 543 0 18 25 128 81 172 170 92 150 52 47 520 165 451 288 681 370 591 294 628 280 453 166 286 65 400 30 670-25 120 17 136 41 199 132 50 54 36 70 14 60-12 70 13 180-36 150-70 112-114 94-100 45-176 28-80 25-90 58-63 74-39 90-7 90 18 64 79 160 7 130-39 143-106 113-169 110-181 47-210 3-154-64-80-12-76-55-70-99-134-269-215-491-70-90-152-140-129-96-446-270-1310-684-614-287-174-41-179-2-111 25-180 88-140 13-140-25-110-41-60-4-86-56-74-81-66-98-70-227-32-194-5-186 13-49 48-51-2-34-122-110-70-8-70-30z"/><path fill="#A18B66" d="M1002 1208l225-206 518 0 17 29 139 91 86 126 85 47 67 117 71 66 532 170 359 234 767 420 591 296 628 280 453 164 298 68 394 29 670-25 116 16 130 39 152 99 80 90-4 84 61 220-3 86-22 69-54 80-20 3-30-33-20-1-126 86-305 136-96 80-86 170-27 114 13 86 99 210-1 84-27 71-24 6-56-56-54 30-56-105-40-30-170 246-10 28 11 60-77 76-24 54-94 42-86-7-174-100-80-26-66-67-174-344-52-148-24-144-104-150-82-90-157-140-131-96-446-270-1314-687-606-283-184-45-200-5-116 26-180 87-140 13-144-33-160-99-86-33-80-84-50-86-73-291-13-270 13-34 49-47 4-53-34-50-156-141-90-20zM7132 3882l-14-7-35 13-70 50 35 12 44-6 29-26z"/><path fill="#AC956F" d="M1002 1217l26-11 100-108 94-70 14-26 494 0 18 34 118 86 15 80 64 96 115 24 12 80 20 25 146 71 224 59 275 95 345 229 786 429 590 294 620 277 460 167 294 67 400 29 670-24 120 17 140 45 84 60 61 76 9 60 85 204 9 76-12 60-30 26-120-120-66-11-74-34-56 3-36 16-168 137-280 107-360 169-166 53-134 1-20-17 56-76 20-60-2-60-21-50-63-61-288-163-257-130-101-33-94 10-110 88-30 2-1888-1053-62-17-50 27-16 36 3 44 59 66 1130 594 824 414 160 152 234 171 277 273 76 96 297 566 96 96 122 78 1 24-49 55-30 77-60 29-64-7-146-87-180-152-150-285-28-104-5-96-36-80-201-254-160-143-130-96-450-274-1314-689-606-284-194-48-230-8-116 23-180 90-144 10-146-46-200-162-70-35-44-54-36-77-68-323 2-170 62-80 4-83-26-41-116-106-78-103-70-16z"/><path fill="#B49E78" d="M1002 1228l30-15 101-111 99-73 14-27 459 0 77 130 140 180 90 36 43 80 43 43 350 88 273 93 107 60 230 163 390 221 840 434 564 264 626 242 334 82 420 32 666-25 208 43 68 30 52 50 7 80 74 90 41 84 10 99-30 9-103-82-73-36-110 51-160-39-174-18-180 3-306 28-174-1-386-37-316-81-168-26-1991-970-129-31-50 17-48 40-32 90 24 127 50 67 119 96 1437 733 600 335 4-14 197 126 289 279 110 155 188 386 95 160 11 64 122 130-1 30-25 26-40 13-46-7-154-94-108-118-151-280-127-310-204-254-160-145-136-99-450-274-1300-684-630-291-204-48-290-13-86 21-144 88-110 19-116-20-104-60-166-166-74-49-40-65-60-222-19-132 9-126 62-84 7-126-25-35-124-107-90-137-66-17zM4881 3658l147 55 104 125-110-68z"/><path fill="#BCA781" d="M1002 1243l33-15 100-116 107-79 15-31 357 0 30 80 154 106 63 74 7 44-57 52 1 17 56 7 73-34 37 1 134 154 86 2 200 47 306 100 108 60 216 158 410 230 840 434 590 275 614 236 330 80 410 31 570-26 126 2 116 20 106 36 48 34 14 30-4 69 77 101 13 56-26 15-114-33-110 53-156-37-180-18-180 3-304 29-170-2-380-37-306-76-154-24-1930-945-190-71-80 6-86 42-40 52-11 73 11 80 36 76 170 181-470-194-440-79-126 16-140 97-60 26-80 8-84-16-80-42-86-74-210-262-60-193-13-134 12-80 53-66 48-230-200-138-84-129-66-24zM4340 3488l187 80 448 254 232 156 215 178 169 172 100 124 271 525 70 89 111 96 1 36-52 16-71-26-103-66-75-74-169-306-145-330-122-164-119-129-270-219z"/><path fill="#C4B08A" d="M1057 1248l66-106 129-100 22-40 38 0 146 0 21 56 219 94 74 56 21 40-41 50-154 71-160 59-110 13-106-11-74-29-30-34zM1257 1962l55-79 18-131 29-74 83-110 110-115 96-48 220 4 100-43 150 157 104-1 145 30 326 106 104 60 185 146 646 350 680 346 770 346 440 159 314 70 390 27 560-26 224 16 113 36 47 30 28 174-46 46-106 33-340-38-644 29-330-29-176-33-304-88-126-52-1710-842-182-80-142-39-76 0-64 20-60 43-30 51-11 69 11 89 80 182-316-119-325-76-34-40 54-80 3-26-12-11-63 27-47 76-176 55-170 113-74 19-80-7-76-31-74-59-137-166-149-317-13-73zM5358 4144l144 125 157 179 283 533 158 181 4 20-54-4-92-45-120-113-152-282-140-320z"/><path fill="#CBB894" d="M1148 1292l7-50 32-50 61-59 64-30 96-10 64 8 90 27 44 34-9 26-54 34-235 94-110 11-36-12zM1270 2008l58-120 11-120 24-70 76-100 119-120 60-37 60-18 100 4 40 21-176 120-124 120-82 110 2 30 34-13 260-231 210-155 36-9 160 126 94-8 112 20 330 104 100 66 121 130 123 74 74 22 1210 621 540 249 380 152 326 109 304 61 370 24 556-27 200 12 127 37 40 26 25 154-32 54-66 24-167-38-193-14-480 29-260 0-240-22-200-40-304-104-320-135-1286-638-341-156-189-53-74-1-69 20-57 35-40 49-20 116 42 180-6 21-236-84-280-75-15-42 65-150-4-22-152 72-98 78-162 66-164 100-64 17-70-5-66-25-64-46-127-145-40-80-63-202-53-78zM5542 4356l66 56 74 103 321 603-95-45-90-107-130-252z"/><path fill="#D3C19D" d="M1738 1448l-7 24-122 90-227 236-20 6-4-48 24-64 153-174 107-71 50-9zM1321 1958l41-95 56 16 34-14 290-265 200-132 60-16 156 116 100-6 81 10 305 100 316 250 634 346 617 310 607 275 380 142 280 94 350 67 390 24 554-28 190 10 158 60 37 96 2 44-30 56-51 19-156-40-190-21-724 33-266-20-220-44-300-104-310-131-1276-632-356-160-172-51-140 8-60 29-50 45-38 103 14 186-12 13-184-62-203-51-47-36 1-40 24-54 159-210 10-37-454 294-340 156-116 6-130-71-120-145-113-343zM5622 4482l40 36 60 102 170 342 20 67-60-44-164-305z"/><path fill="#DBCAA6" d="M1676 1468l-254 243-24 9 44-78 111-120 69-48zM1336 1948l26-49 66 1 34-19 212-209 94-73 180-113 64-16 151 112 185 33 304 106 359 247 777 420 1018 490 387 154 292 100 293 51 424 16 556-32 170 5 77 26 103 62 36 48 4 54-26 48-40 16-174-44-186-20-720 34-270-21-214-44-290-101-310-130-1277-632-356-160-173-51-140 4-110 64-50 93-10 165-10 14-312-89-42-40 6-40 34-60 183-220 8-40-21-20-60 25-300 228-150 84-350 142-66 13-60-6-130-69-104-123-98-310z"/><path fill="#E0D0AD" d="M1343 1962l25-43 64-4 36-19 214-216 90-71 180-110 66-15 154 112 240 59 246 84 350 238 776 421 498 250 528 244 386 156 306 104 314 66 396 22 526-39 174 9 196 69 29 33 3 46-22 44-36 15-170-44-194-22-716 35-270-21-214-44-290-101-310-131-1266-627-354-160-180-55-130-1-107 46-71 86-37 144-35 5-196-62-36-37 32-80 157-200 6-56-33-32-66 22-300 235-110 64-344 130-106 21-80-6-130-65-94-97-96-282z"/><path fill="#E3D5B5" d="M1350 1972l22-38 100-25 217-221 89-70 174-105 66-16 160 110 234 59 246 84 344 235 786 425 490 246 524 243 400 161 317 108 322 64 381 24 526-27 184 4 170 55 28 30 2 34-20 41-30 14-174-44-216-22-700 36-270-23-230-49-274-99-310-132-1226-609-460-201-140-33-110 6-64 23-63 42-93 126-104-29-34-27 0-34 99-156 20-60-12-60-39-27-74 26-300 238-100 63-300 107-126 18-90-7-133-62-111-93-91-217-13-70z"/><path fill="#E7D9BC" d="M1356 1982l22-35 104-29 216-225 84-67 170-100 70-15 156 105 234 60 246 85 340 234 784 424 490 245 520 241 410 164 326 110 319 63 375 24 536-26 174 5 166 51 24 26 1 30-15 32-26 12-174-42-220-22-706 36-264-23-235-53-579-230-1206-601-426-192-150-44-94-10-80 11-130 52-30 0-28-40 11-106-8-60-27-44-38-21-70 24-416 317-140 36-144 58-96 9-84-10-86-36-230-169-68-134z"/><path fill="#EADEC3" d="M1363 1992l23-34 102-29 213-227 81-65 166-95 74-18 156 102 240 61 228 81 312 223 820 439 480 241 530 243 414 166 296 100 304 66 420 29 680-24 180 50 26 18 4 29-14 28-20 8-176-39-220-22-460 33-244 3-256-22-240-55-574-230-650-333-920-439-206-70-195-32-75-52-81-118-59-38-70 19-424 340-60 22-100 10-106 50-74 12-89-11-67-30-43-40-71-107-126-15-60-29-60-93zM1986 1948l182 119 50-15 34-50-4-24-21-16-131-34-68-4z"/><path fill="#EEE3CB" d="M2718 1848l1 34-51 43-83 107-337 270-76 34-110-5-134 66-105-15-73-54-21-86 37-84 72-49 94-18 80 17 96 62 60-9 85-59 95-100 42-74-12-49-220-81-60-2-66 17-151 85-229 236-110 50-64-3-50-24-37-45-21-64 12-72 116-38 240-255 137-91 123-54 44 9 140 92 213 53 216 76 61 34zM4466 2798l716 287 276 95 180 46 174 30 266 24 824-19 152 41 34 19 8 21-28 24-186-34-234-19-640 38-361-39-190-50-356-140-231-104z"/><path fill="#F1E8D2" d="M2534 1782l-42 10-284-68-60-1-140 59-121 70-254 246-65 47-60 14-56-12-44-36-26-53-3-46 13-27 116-34 234-259 102-70 144-65 50 4 134 95 231 62zM2588 1877l19 35 1 40-15 46-32 40-339 264-60 17-47-21-11-26 12-24 202-166 174-204 50-23zM1892 2157l50-2 46 15 54 72-1 30-29 46-74 51-46 1-50-19-34-29-18-40 2-40 20-38zM5176 3118l352 97 294 54 406 25 644-23 95 17 60 34-35 8-334-31-456 37-376-8-316-66-264-104z"/><path fill="#F4EDDA" d="M2080 1628l14 40-22 34-230 153-275 257-85 21-71-45-20-50 11-40 122-30 113-150 164-156 187-85 44 7zM2563 1932l13 50-32 50-282 220-61 36-33-6 9-30 311-313 40-19zM1898 2218l45 4 28 36-5 44-34 29-50-8-28-35 5-40z"/><path fill="#F7F1E1" d="M2019 1628l10 44-30 40-343 260-34 12-24-6-2-50 49-86 121-134 72-50 104-45 46-4zM2538 1974l2 24-18 23-100 58 73-97 23-13zM1411 2022l17-17 130 13 8 20-28 54-56 14-54-30z"/></g>
+</g>
+<use href="#medula_osea_3" fill="none" stroke="#7A6546" stroke-width="13"/>
+<use href="#medula_osea_6" fill="#5D8AA1"/><g clip-path="url(#medula_osea_5)">
+<g filter="url(#medula_osea_7)"><path fill="#6C98AF" d="M1002 1627l0-415 96-108 60-49 78-53 514 0 158 87 54 43 86 79 0 179-70 30-126 3-26-5 56-22 30-31-60 15-180 20-74 28-81 60-145 156-24 35-25 53 5 3 57-47-6 54 14 60-34 76-155 0-41-56-95-102-29-38-27-48z"/><path fill="#7BA7BD" d="M1002 1620l0-403 96-108 60-50 76-47 7-10 503 0 8 11 120 58 90 66 76 75 10 4 0 158-97-6-5-6 18-34-6-4-96 41-174 19-56 12-64 32-64 50-93 94-53 65-30 45-27 56-8 44 9 10 20-1 35 57-7 30-139 0-43-62-110-119-43-69z"/><path fill="#8AB3C8" d="M1002 1613l0-393 10-5 51-67 35-36 64-53 77-47 6-10 494 0 9 11 120 59 39 26 55 44 70 71 16 8 0 103-56 6-13-18-11-2-106 44-204 21-60 20-66 39-114 108-83 100-50 96-9 30 2 31-6 6-30-20-14 9-43-46-33-26-84-32-20-21-29-47zM1157 1668l0 10 15 22 66 72 10 3 6-13-12-20-59-60zM1202 1822l26-17 45 73-51 0-24-46z"/><path fill="#98BFD1" d="M1002 1589l0-365 12-6 53-70 35-36 61-50 79-49 6-11 487 0 13 15 123 61 87 65 74 77 16 7 0 46-50 21-30 6-106 40-220 23-50 17-50 27-70 55-93 96-60 74-57 89-10 0-20-13-110-97-7 1 0 30-7 4-54-24z"/><path fill="#A6CADA" d="M1002 1499l0-272 16-8 50-68 34-35 66-54 74-45 9-15 479 0 12 17 120 59 38 24 80 70 41 50-3 13-40 34-15 19-40 20-71 16-200 16-60 18-54 27-56 38-65 59-72 76-77 96-26 19-20-2-24-13-59-50-61-109-7 9 1 51z"/><path fill="#B4D5E3" d="M1002 1415l0-183 16-8 53-72 34-34 61-50 81-50 8-16 468 0 15 21 116 59 29 20 19 20 52 86-1 20-15 24-1 30-13 10-62 9-204 13-70 18-66 30-92 66-172 170-40 22-40-5-40-33-47-90-29-85-5 5-9 48z"/><path fill="#BFDCE9" d="M1002 1319l0-79 20-12 50-71 34-35 67-54 75-46 12-20 379 0 8 10 155 100 32 30-6 3-126-44-22-3 142 75 43 39 42 50-5 9-240 9-60 12-60 20-60 30-62 40-182 153-30 17-26 6-20-1-20-11-34-48-26-65-14-81-10 5-16 21-4-2z"/><path fill="#CAE3ED" d="M1053 1292l1-40 10-40 18-36 31-38 95-80 60-34 51-22 124 0 20 10 134 36 11 10-50 1-60-6-46 3-13 6 149 22 84 27 133 67 24 20 16 24-7 10-136 5-70 7-114 31-116 58-174 126-30 15-30 7-26-2-20-9-14-17-16-33-10-68 20-80-4-2-36 37-5 1z"/><path fill="#D4E9F2" d="M1361 1058l-69 27-140 90 50-53 50-34 62-26zM1754 1178l-12 7-150 22-110 35-91 46-149 97-50 25-34 5-30-6-20-14-10-22-3-31 9-40 43-74 91-83 100-50 104-17 60 2 76 12 104 36 52 30z"/><path fill="#DFF0F6" d="M1614 1128l-2 10-210 104-190 114-30 9-24 0-26-9-14-15-3-23 6-26 39-64 82-75 75-41 83-20 62-4 115 20z"/><path fill="#EBF6FA" d="M1483 1122l-1 26-24 24-210 131-60 23-22-4-16-14-2-30 20-40 54-56 49-34 61-30 56-11 60-2 24 7z"/><path fill="#F6FCFE" d="M1401 1148l1 14-17 20-94 66-69 34-20 2-12-6-3-20 12-26 31-34 38-31 40-20 34-11 36 0z"/></g>
+</g>
+<use href="#medula_osea_6" fill="none" stroke="#5F8DA5" stroke-width="10"/>
+<use href="#medula_osea_9" fill="#5B879F"/><g clip-path="url(#medula_osea_8)">
+<g filter="url(#medula_osea_10)"><path fill="#6793AA" d="M7306 3222l128 116 124 189 0 396-100 131-16 5-10-31-98 100-106 73-100 33-202 18-81 50-51 56-12 34 36-10 0 80 87 220 20 90-3 132-20 98-24 57-47 59-59 50-11 0 8-36-7-2-100 90-90 59-104 46-146 37 45 20-91 46-203 0-71-41 0-204 164-145 45-70 36-96 58-260 36-314 23-76 34-70 74-100 240-229 186-231 74-125 87-245z"/><path fill="#729EB5" d="M7299 3222l131 120 59 86 53 103 16 11 0 237-40 52-26-24-36 121-42 84-43 56-73 67-80 52-60 24-200 21-50 14-87 56-53 66-26 60-4 62 4 5 30-13 60 62 50 105 25 83 1 85-46 137-14 14-10-22-10-1-39 103-47 70-92 90-102 67-146 53-174 24 7 30-62 30-11 16-73 0-14-16-73-31 0-193 170-146 53-74 40-100 64-290 27-286 52-133 74-101 238-226 189-234 69-121 86-255z"/><path fill="#7EA9BF" d="M7294 3222l133 126 60 90 51 106 20 16 0 77-36 75-10 4-20-14-7 60-26 116-51 119-86 98-110 78-90 33-160 14-54 14-87 54-59 66-34 84-2 80 12 18 30-6 70 51 40 86 11 71-27 82-10 7-20-9-27 144-26 76-34 54-53 59-114 92-130 61-146 31-120 6-2 31-72 41-106-37 0-183 146-115 74-76 70-28 11 24 9 0 40-91 58-235 18-110 15-244-5-16-16 11-9-5-4-56 10-54 29-61 40-56 84-83 200-168 188-232 14-30 3-56 48-174 43-116z"/><path fill="#89B3C8" d="M7289 3222l139 135 54 89 31 82-7 100-8 8-20-8-5 130-16 84-55 138-80 95-113 83-91 34-160 17-56 15-90 56-58 68-35 84-2 90 35 70 26-15 47 41 21 44 5 50-9 29-27 1-10 166-23 91-34 68-60 70-110 91-132 64-158 36-136 2-6 32-54 32-90-23 0-175 200-154 56-7 40 13 31-20 20-36 46-130 55-234 24-310 14-60 26-56 60-80 267-254 211-279 3-37-33-25-18-59 22-120 46-126zM7168 3742l-20 2-164 178-7 20 41 9 60-7 62-42 32-43 13-37-1-44zM6528 4773l-12 9-80 210 6 20 70-18 39-52 8-100-11-42z"/><path fill="#94BBCF" d="M7285 3222l11 20 116 106 45 74 17 56 0 70-6 8-20-4-4 10 18 106 0 100-24 100-40 89-76 94-114 87-86 35-170 23-60 18-90 59-58 69-33 80-6 80 17 61 69 149 11 126-10 80-24 83-36 60-50 57-118 100-130 64-152 37-150 2-14 36-46 25-70-16 0-166 150-109 30-10 50 1 20 20 86-54 130 8 8 6-55 80 11 12 36 1 116-47 44-34 30-38 21-84-21-121-20-22-26 33-10-3-88-181-19-60-6-166 27-174 30-60 42-53 90-76 64-39 136-37 110-2 14 7-7 14-110 80 27 8 120-7 141-45 65-38 42-42 22-41 16-59 1-56-11-46-10-13-16-2-34 37-16 5-60-119-90-83-10-43 10-53-32-7-28-41-4-25 17-94 40-106z"/><path fill="#9FC4D6" d="M7281 3222l9 20 100 90 32 60 10 80-4 8-26-4 38 126 13 90-2 66-19 74-30 74-40 63-140 129-99 50-175 31-66 22-84 57-64 74-33 80-6 90 19 66 67 150 11 104-10 76-20 68-30 53-34 29 2-116-18-120-81-270-3-104 17-80 55-96 108-88 90-38 184-21 120-39 86-44 47-54 26-66 11-84-9-70-25-69-56-72-20-4-30 31-14 2-86-67-14-31 18-50-3-30-45-15-26-25-7-26 15-80 38-100zM6810 4052l-12 20-150 140-100 127-16 8-2-39 12-56 49-80 135-100 55-20zM6592 5152l-70 66-120 60-134 33-150 2-20 33-36 21-60-6 0-158 140-99 20-2 36 13 21 33 13 2 26-13 59-59 31-6 21 16-37 70 19 20 117 2 114-32z"/><path fill="#AACDDD" d="M7081 3222l195 0 8 20 70 66 25 34 9 66-26 10-2 10 59 134 22 126-19 108-24 56-20 21-10-11-32-144-58-109-35-37-31-14-24 1-30 26-26-9-16-24 8-50-12-45-10-11-34-8-32-30 2-66zM6822 4189l5 9-65 63-41 57-26 54-14 60 7 96 74 170 16 64-10 113-16 43-20 18-14-32-34-152-58-170-8-150 20-77 40-66 74-67zM6002 5353l0-146 130-91 20-1 30 15 30 34 56-1 64 31 113 24-28 30-85 34-94 21-130 3-60 46z"/><path fill="#B5D5E4" d="M7084 3222l187 0 7 20 57 66 14 60-22 24 71 141 23 95-3 84-26 59-20-12-52-107-52-75-40-34-70-33-48-72-32-13-36-31 4-66zM6648 4475l105 243 4 64-19 50-20-28-72-206-8-70zM6002 5339l0-128 120-84 46 13 34 32 66 10 91 50-20 26-61 24-76 15-110 4-40 25z"/><path fill="#BDDBE8" d="M7088 3222l177 0 43 106-19 34 58 90 44 106 7 76-18 54-22-10-94-120-106-68-46-65-30-14-30-29 0-60zM6002 5306l0-91 116-78 34 11 40 32 76 15 41 37-19 26-67 24z"/><path fill="#C5E0EC" d="M7092 3222l162 0 17 86-19 30 66 83 30 61 16 70-12 56-20-2-76-68-94-56-45-70-56-44-3-46zM6002 5268l0-46 20-7 56-53 34-14 69 40 66 10 29 30-5 14-23 18-86 24-74 1z"/><path fill="#CDE5EF" d="M7098 3222l130 0 10 66-15 30 90 124 11 60-12 40-20 0-104-53-46-39-20-61-30-15-23-42 3-38zM6027 5228l41-49 34-17 66 35 64 5 20 26-14 19-30 15-86 18-39-8z"/><path fill="#D5EAF3" d="M7113 3222l52 0 28 46 1 34 78 100 14 56-14 47-24 0-50-19-53-44-10-90-27-10-13-40zM6066 5202l26-15 56 25 64-4 17 20-39 30-72 13-20-9-6-27z"/><path fill="#DEEFF6" d="M7165 3312l33 13 48 67 11 60-15 33-54-12-40-41 3-90zM6200 5228l-22 20-42 4 30-24z"/><path fill="#E7F4F9" d="M7172 3327l29 15 28 50 8 56-15 22-40-9-28-33 4-70z"/><path fill="#F0F9FC" d="M7178 3344l20 12 17 42 4 40-11 18-29-8-17-26 4-54z"/></g>
+</g>
+<use href="#medula_osea_9" fill="none" stroke="#5F8DA5" stroke-width="10"/>
+<use href="#medula_osea_12" fill="#C8A277"/><g clip-path="url(#medula_osea_11)">
+<g filter="url(#medula_osea_4)"><path fill="#CEAA80" d="M2752 2254l70-52 19-30 475 0 27 26 455 206 1129 558 323 136 312 104 180 32 240 16 706-39 200 26 140 39 110 48 110 68 160 187 0 388-184 141-136 55-226 53-70 43-58 63-28 70-3 80 71 260 13 176-28 120-67 91-150 104-21 35-410 0-14-26-157-104-78-79-360-630-214-241-190-164-200-137-356-211-930-491-535-267-225-152-100-95zM5081 3498l-24 84 13 66 62 69 108 65 208 88 334 109 80-11 55-56 6-80-45-65-300-194-218-121-90-34-88-4-53 24z"/><path fill="#D3B188" d="M2752 2258l75-56 18-30 465 0 25 26 457 207 1127 557 322 136 311 105 192 35 238 16 706-39 200 25 140 39 114 52 106 66 160 188 0 371-30 12-103 94-99 56-344 99-104 95-28 70-4 80 72 266 13 174-23 110-66 92-172 118-27 36-372 0-13-26-140-89-100-96-76-113-212-406-76-116-215-240-187-161-204-141-360-214-920-486-538-268-228-153-100-94zM5048 3478l-28 104 37 76 111 105 214 127 420 139 90-22 67-69 12-100-45-86-384-247-176-77-134-29-119 9z"/><path fill="#D9B991" d="M2752 2262l79-60 18-30 455 0 28 28 466 211 1120 555 324 136 316 105 184 34 240 16 706-39 200 26 134 37 116 51 104 66 79 80 62 100 25 14 0 350-36 14-111 92-103 54-336 98-102 98-29 80-1 84 72 266 13 154-17 107-50 80-115 89-197 100-261 0-17-30-141-86-109-103-358-627-218-244-194-169-200-138-380-225-900-475-542-269-223-150-73-80-28-12zM2992 2475l6 73 67 60 1953 1028 130 125 244 181 281 286 112 154 247 466 107 104 109 55 90 14 84-9 76-37 34-53 6-113-68-187-16-140 22-170 62-130 94-88 126-79 124-54 206-50 44-39 30-53 0-81-44-95-65-55-111-56-260-41-155 1-315 33-214-5-356-34-313-84-187-23-1010-501-930-436-130-33-50 23z"/><path fill="#DEC19A" d="M2752 2266l84-64 17-30 446 0 30 30 463 210 1126 558 320 134 314 105 190 35 236 16 710-39 200 26 129 35 114 50 111 70 77 80 63 104 26 13 0 313-256 153-303 87-105 66-51 70-17 104 14 116 73 264 2 140-27 91-40 44-176 104-250 85-94 12-174-96-126-110-80-119-213-405-75-116-218-244-200-174-310-205-310-179-854-451-542-267-218-143-76-81-30-14zM2976 2468l5 84 70 66 1981 1046 120 113 230 175 286 290 107 150 247 465 107 105 106 56 93 16 94-8 83-38 37-55 10-119-71-202-13-134 22-166 62-124 96-88 120-75 114-50 213-53 47-41 32-53 2-90-48-104-73-62-113-54-264-41-156 2-304 32-190-2-366-34-308-77-186-26-1028-510-942-440-80-28-56-2-52 26z"/><path fill="#E4C9A3" d="M2752 2269l86-64 19-33 437 0 28 31 472 215 1118 553 330 138 316 105 184 33 240 16 700-39 191 24 119 30 122 50 123 74 80 86 61 101 30 17 0 248-226 178-114 48-242 62-76 46-82 88-19 46 0 50 93 324 13 86-3 129-30 69-150 124-130 61-260 30-114-23-110-64-90-88-353-622-217-247-206-182-330-220-400-231-820-429-494-237-160-100-106-102-30-12zM2963 2468l-5 44 14 48 74 68 1992 1051 114 109 226 172 282 288 110 154 242 458 114 112 108 56 98 16 100-10 80-40 40-56 10-126-70-200-14-134 23-166 59-120 98-87 114-71 116-50 210-52 54-47 33-57 0-96-46-100-66-60-121-61-270-43-164 1-300 32-190-2-366-34-304-76-176-23-1046-518-944-440-80-27-60 0-55 31z"/><path fill="#E9D1AC" d="M2752 2273l88-65 20-36 428 0 30 33 478 217 1116 553 320 134 316 106 190 35 240 16 704-39 299 51 205 94 113 100 73 122 36 22 0 176-56 33-66 107-84 75-134 62-246 63-83 50-84 90-32 76-4 64 103 245 20 161-20 77-57 103-47 54-126 82-140 38-130-2-190-42-90-51-74-70-342-609-128-161-280-287-196-148-530-320-180-82-672-362-343-166-205-80-120-64-89-86-31-11zM2953 2462l-5 50 14 50 76 72 2000 1056 114 108 220 169 281 285 107 150 247 466 111 110 114 58 100 17 100-10 86-42 41-59 12-130-71-200-13-134 23-166 57-114 101-89 110-68 110-48 214-53 56-48 34-60 3-94-47-108-70-65-126-63-270-43-164 2-306 32-184-2-366-35-300-74-170-22-1044-518-956-445-84-28-60 2-60 35z"/><path fill="#EFD8B5" d="M2752 2277l92-69 20-36 419 0 35 38 469 212 1125 557 326 136 314 105 190 34 236 16 704-40 286 47 158 65 126 86 60 72 60 112 36 22 0 64-56 58-70 162-64 66-146 73-190 42-74 30-86 55-83 94-36 94-1 91 20 57 66 83 29 115-42 224-44 80-82 70-107 50-130 22-120-15-274-119-46-37-74-113-278-522-192-260-178-170-353-236-395-224-1448-750-102-25-64-58-36-12zM2944 2458l-6 54 13 50 31 44 50 37 2006 1058 114 107 214 164 282 287 105 149 248 464 117 115 114 58 106 17 100-11 84-42 45-61 13-136-72-204-13-130 23-162 56-114 103-90 107-64 108-47 216-54 56-49 36-60 3-100-47-110-68-66-130-67-276-44-164 1-300 32-186-2-370-34-294-73-166-21-1054-523-960-446-86-26-60 3-60 36z"/><path fill="#F1DCBC" d="M2752 2281l96-72 20-37 410 0 34 40 476 216 1114 552 326 136 324 108 186 33 240 16 704-39 187 24 118 30 213 104 108 116 42 120-51 224-41 77-73 63-119 56-188 42-76 30-90 60-85 98-36 90-5 94 17 86 57 134 9 160-11 105-40 72-83 69-100 44-127 20-120-19-120-55-226-168-180-317-30-78-12-77-41-86-142-180-266-250-219-151-440-260-1385-713-215-132-160-55zM2935 2452l-8 56 15 60 30 44 50 38 2016 1064 114 106 210 162 280 286 106 149 248 465 116 113 116 59 110 18 104-12 90-46 43-62 16-64-2-76-71-204-14-126 23-164 55-111 111-95 103-60 106-44 210-52 61-54 37-64 3-100-49-116-72-68-134-69-276-43-164 1-306 32-189-3-361-33-294-73-156-20-1064-526-956-444-90-27-64 4-66 39z"/><path fill="#F3E0C2" d="M2752 2285l30-12 70-64 20-37 400 0 36 43 478 217 1116 553 326 136 314 105 196 35 234 16 710-39 291 50 209 100 56 44 46 60 14 40-18 60 19 160-17 92-37 74-67 60-116 54-190 44-80 33-94 66-84 97-38 96-6 100 14 90 54 160 11 134-11 96-36 61-84 69-92 40-118 18-114-18-116-56-136-114-192-316-88-194-59-96-155-188-260-240-310-210-356-209-824-435-559-278-281-186-106-12zM2921 2452l-7 60 16 66 32 48 50 39 2026 1066 104 98 207 159 283 287 106 149 246 464 118 116 120 62 110 19 110-9 96-45 47-63 19-76 0-74-75-216-12-120 21-156 54-111 117-97 190-96 219-52 61-52 42-70 5-110-51-120-73-71-140-72-280-45-164 1-300 32-186-2-366-33-294-73-154-20-1060-525-960-446-96-27-70 4-70 43z"/><path fill="#F4E3C8" d="M2752 2290l30-11 73-67 21-40 389 0 9 26 34 23 918 431 662 334 344 143 286 96 274 46 260 9 590-39 277 37 172 64 131 90 28 50-23 66-5 62-190-129-200-57-270-17-350 32-240-4-366-37-378-89-1430-694-626-279-114-16-90 36-59 72-27 118-64-24-66-4z"/><path fill="#F6E7CE" d="M2752 2296l30-10 79-74 20-40 375 0 11 30 31 24 925 436 649 329 550 214 266 60 270 21 244-6 336-33 194 5 160 26 135 44 121 70 30 46-16 25-24 6-200-66-230-33-706 35-270-19-194-36-310-104-306-127-1110-550-500-222-170-47-110-2-103 44-91 102-86 7z"/><path fill="#F8EAD4" d="M2752 2396l0-92 36-13 76-73 23-46 355 0 13 40 56 56-29 18-174-18-95 10-84 34-101 83zM5218 3172l34-3 290 81 306 39 344-2 340-34 166 3 226 42 74 34 22 26-22 14-270-25-150 0-360 32-356-2-320-55-296-114z"/><path fill="#FAEEDA" d="M2767 2328l113-116 15-40 232 0-41 60-128 43-110 67zM6729 3292l-51 27-450 37-180 3-106-18-54 5-47-28 691-53 146 4z"/></g>
+</g>
+<use href="#medula_osea_12" fill="none" stroke="#8E6A45" stroke-width="12"/>
+<use href="#medula_osea_14" fill="#CD9D79"/><g clip-path="url(#medula_osea_13)">
+<g filter="url(#medula_osea_15)"><path fill="#D3A682" d="M5138 3302l375 0 38 26 117 23 400 37 144 0 320-34 250 9 150 27 106 37 114 70 106 100 0 328-144 97-206 48-136 60-110 79-51 69-31 104-4 136 15 74 61 170 8 120-32 111-93 115-405 0-14-26-103-74-115-137-224-429-95-134-261-269-207-161-119-112 0-67 96-11 347 150 347 114 70-10 46-52-3-58-41-50-281-180-217-120-154-58-44 7-70 37-48-10 18-40 70-82z"/><path fill="#D9AF8C" d="M5147 3302l361 0 34 26 120 25 400 38 150-1 320-33 260 10 140 26 109 39 108 66 109 103 0 318-148 99-198 42-140 60-114 82-53 70-30 110-3 136 16 80 60 159 8 121-34 113-94 117-392 0-14-26-109-80-115-138-217-416-97-140-261-270-217-170-114-118 0-13 86-29 30 2 332 142 352 115 69-15 48-54-1-70-45-56-375-234-304-146-36-42z"/><path fill="#E0B895" d="M5161 3302l342 0 29 26 120 26 410 40 150-1 326-34 272 13 132 26 112 44 96 60 82 91 26 13 0 306-146 96-214 43-126 49-110 76-58 72-34 120-4 144 18 86 58 156 9 124-33 109-88 91-13 30-373 0-17-30-112-80-117-141-218-419-90-130-262-273-270-225-22-52 48-30 28-2 327 136 359 115 80-23 44-66-8-70-46-55-359-225-293-146-45-54z"/><path fill="#E6C29E" d="M5181 3302l318 0 29 27 104 25 430 42 150-1 326-33 165 0 122 16 139 30 102 44 85 56 81 92 26 11 0 287-168 94-72 11-140-7-102 36-152 100-52 66-17 220 5 104 72 215 15 91-19 117-60 83-130 80-282 0-16-30-116-80-82-85-90-143-172-342-86-126-262-271-218-173-54-70 42-41 30 0 316 128 360 112 60-16 47-43 18-56-12-60-53-60-274-174-365-190z"/><path fill="#EBCAA7" d="M5200 3302l294 0 24 27 100 26 444 44 150-1 326-33 170 1 130 16 131 30 99 46 83 54 81 95 26 10 0 228-80 14-106 73-194 40-130 56-144 100-72 85-29 85-2 64 137 438-10 94-30 53-46 11-130 68-174 14-70 22-117-50-113-103-90-142-174-345-87-130-265-276-194-158-24-36 28-44 26 0 294 112 350 106 60-16 52-48 18-60-11-60-59-67-264-169-363-188z"/><path fill="#EDCEAD" d="M5219 3302l270 0 23 29 90 24 456 47 154-1 330-33 166 1 140 19 125 30 104 50 72 50 79 94 30 15 0 132-60 21-93 112-57 29-186 41-130 59-136 97-77 90-44 134-3 176 20 51 46 17 30 39 40 90 11 67-11 40-40 30-33 76-35 40-103 44-141 0-88-25-90-45-66-1-74-64-140-240-196-399-241-290-114-110 41 0 460 157 70 13 64-20 52-50 19-66-13-64-62-71-270-173-354-182z"/><path fill="#EFD3B4" d="M5238 3302l246 0 24 31 94 26 456 47 154-1 316-33 224 6 152 24 95 30 115 66 64 61 38 83-44 41-19 105-45 66-60 38-186 48-150 70-140 105-78 103-39 124-9 166 18 94 62 126 9 84-17 81-40 55-70 34-70 11-86-7-82-28-150-110-72-80-61-100-65-45-54-115 14-66-69-150-55-80-299-320 403 125 70 7 70-28 49-54 18-70-15-70-66-76-270-171-347-173z"/><path fill="#F1D7BA" d="M5261 3302l216 0 25 35 80 24 476 49 154-1 320-33 223 6 148 26 93 30 116 70 40 56-40 47-30 11-167-54-197-31-186-3-404 27-446-32-120-31-269-116-17-14z"/><path fill="#F4DBC0" d="M5293 3302l175 0 24 39 76 24 484 50 160-1 316-33 180 2 220 39 70 30 30 30-20 33-20 7-266-32-194 1-340 33-460-32-160-26-230-78-26-20z"/><path fill="#F6E0C6" d="M6778 3418l-82 44-574 39-400-43-96-56 436 24 576-35 85 7z"/></g>
+</g>
+<use href="#medula_osea_14" fill="none" stroke="#A06B4A" stroke-width="8"/>
+<use href="#medula_osea_17" fill="#9F2324"/><g clip-path="url(#medula_osea_16)">
+<g filter="url(#medula_osea_18)"><path fill="#B12B2B" d="M5832 4272l186 0 0 126-70 28-45 26-14 16-57 0zM5961 4378l-3-5-40 19-5 10 9 9 20-1 17-18z"/><path fill="#BB3B38" d="M5832 4417l0-145 186 0 0 52z"/><path fill="#C54B46" d="M5832 4344l0-72 132 0-10 16-30 24 17 26-23 21-25 3-5-29z"/></g>
+</g>
+<use href="#medula_osea_17" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_20" fill="#A12424"/><g clip-path="url(#medula_osea_19)">
+<g filter="url(#medula_osea_18)"><path fill="#B12B2B" d="M6142 4732l175 0 11 16 0 124-70 26-42 24-13 16-61 0zM6259 4852l-40 16 2 10 11 5 16-4 13-17z"/><path fill="#BA3A38" d="M6142 4891l0-159 171 0 5 13 10 6 0 44-56 30-20-1-25 24z"/><path fill="#C44A45" d="M6142 4820l0-88 141 0-44 46 1 24-22 28-16 5-14-27z"/></g>
+</g>
+<use href="#medula_osea_20" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_22" fill="#AB2828"/><g clip-path="url(#medula_osea_21)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M6292 4602l166 0 0 96-107 50-25 20-34 0zM6402 4691l-10-2-23 9-7 10 16 13 20-5 7-14z"/><path fill="#C24642" d="M6292 4675l0-73 136 0-13 16-58 34 21 3 7 7 2 10-9 9-20 6-10-2 0-28z"/></g>
+</g>
+<use href="#medula_osea_22" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_24" fill="#A52526"/><g clip-path="url(#medula_osea_23)">
+<g filter="url(#medula_osea_18)"><path fill="#B22D2D" d="M5792 3952l176 0 0 137-66 30-45 29-7 10-58 0zM5901 4068l-9 0-19 20 5 12 10 0 11-8 5-14z"/><path fill="#BA3A38" d="M5792 4106l0-154 176 0 0 72-50 23-20-2-30 28z"/><path fill="#C24743" d="M5792 4041l0-89 144 0-11 16-44 34 8 20-21 31-14-1-6-29z"/></g>
+</g>
+<use href="#medula_osea_24" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_26" fill="#A12425"/><g clip-path="url(#medula_osea_25)">
+<g filter="url(#medula_osea_18)"><path fill="#B12C2B" d="M5982 4722l179 0 8 20 19 8 0 119-80 20-51 23-18 16-37 0-5-10-15-9zM6078 4858l4 11 26 13 14-7 7-17-7-10z"/><path fill="#BB3B38" d="M5982 4872l0-150 176 0 10 25 20 9 0 27-56 30-20 19-20 4-37-4-15 20z"/><path fill="#C44A45" d="M5982 4799l0-77 154 0-10 16-44 34 6 26-10 11-32 3-14-20z"/></g>
+</g>
+<use href="#medula_osea_26" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_28" fill="#AA2728"/><g clip-path="url(#medula_osea_27)">
+<g filter="url(#medula_osea_18)"><path fill="#B73534" d="M6342 4832l176 0 0 106-80 34-44 26-8 10-44 0zM6453 4922l-11 1-23 15 0 10 13 6 16-7 9-15z"/><path fill="#C24642" d="M6342 4916l0-84 158 0-12 16-46 30 5 24-25 19-17 1-3-21-4-2z"/></g>
+</g>
+<use href="#medula_osea_28" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_30" fill="#9D2223"/><g clip-path="url(#medula_osea_29)">
+<g filter="url(#medula_osea_18)"><path fill="#AF2A2A" d="M6682 3482l195 0 11 11 0 123-76 25-56 31-14 16-60 0zM6828 3601l-10-5-48 22 18 17 14 0 20-12z"/><path fill="#BA3A38" d="M6682 3640l0-158 190 0 6 12 10 4 0 41-90 50-46 13-14 16z"/><path fill="#C54B46" d="M6682 3566l0-84 161 0-10 16-40 34 10 26-11 11-40 11-10-4-10-16z"/></g>
+</g>
+<use href="#medula_osea_30" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_32" fill="#A42526"/><g clip-path="url(#medula_osea_31)">
+<g filter="url(#medula_osea_18)"><path fill="#B22D2C" d="M6132 3892l186 0 0 129-70 26-37 21-7 10-72 0zM6248 3988l-31 14-2 10 13 4 10-3 11-15z"/><path fill="#BB3B39" d="M6132 4032l0-140 186 0 0 53-50 25-20 2-66 39z"/><path fill="#C44A45" d="M6132 3959l0-67 128 0-12 16-40 26zM6236 3952l-1 10-27 20-10 0-3-20 13-16 14-1z"/></g>
+</g>
+<use href="#medula_osea_32" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_34" fill="#982021"/><g clip-path="url(#medula_osea_33)">
+<g filter="url(#medula_osea_18)"><path fill="#AC2829" d="M6262 4052l196 0 7 16 13 5 0 124-66 22 4-31-4-10-63 40 3 6 30 14-55 40-6 10-45 0-14-13z"/><path fill="#B93937" d="M6262 4228l0-176 192 0 8 19 16 7 0 42-50 30-20 3-42 35z"/><path fill="#C54C47" d="M6262 4155l0-103 169 0-43 56-4 24-16 17-30 13-30-12z"/></g>
+</g>
+<use href="#medula_osea_34" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_36" fill="#9C2223"/><g clip-path="url(#medula_osea_35)">
+<g filter="url(#medula_osea_18)"><path fill="#AF2A2A" d="M6372 3685l206-3 0 141-68 19-48 30-12 16-78 0zM6512 3792l-10-1-40 27-5 10 11 5 14-3 22-18z"/><path fill="#BA3B38" d="M6372 3844l0-152 8-10 198 0 0 58-50 28-26 6-80 49z"/><path fill="#C54C47" d="M6372 3770l0-75 13-13 137 0-39 46 7 30-32 25-21 5-9-28z"/></g>
+</g>
+<use href="#medula_osea_36" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_38" fill="#A02324"/><g clip-path="url(#medula_osea_37)">
+<g filter="url(#medula_osea_18)"><path fill="#B12B2B" d="M6272 3792l196 0 0 129-76 25-39 22-8 10-73 0zM6412 3902l-4-6-46 14-4 8 14 10 26-4 10-6z"/><path fill="#BB3C39" d="M6272 3935l0-143 196 0 0 51-84 45-42 13-14 13z"/><path fill="#C54C47" d="M6272 3858l0-66 140 0-10 16-40 30 20 10 6 10-20 20-20 6-10-3-3-13 12-20z"/></g>
+</g>
+<use href="#medula_osea_38" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_40" fill="#A02324"/><g clip-path="url(#medula_osea_39)">
+<g filter="url(#medula_osea_18)"><path fill="#B02B2B" d="M5882 4102l186 0 0 136-75 30-50 30-7 10-54 0zM6007 4218l-9-2-31 16-3 10 14 10 20-5 9-15z"/><path fill="#BA3A38" d="M5882 4258l0-156 186 2 0 62z"/><path fill="#C44A45" d="M5882 4186l0-84 146 0-10 16-42 34 9 26-14 14-29 8-14-23z"/></g>
+</g>
+<use href="#medula_osea_40" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_42" fill="#961F21"/><g clip-path="url(#medula_osea_41)">
+<g filter="url(#medula_osea_18)"><path fill="#AB2828" d="M6202 4430l20-18 216 0 0 139-80 24-56 33-18 20-82 0zM6374 4538l-12-6-60 22-6 8 22 12 34-3 19-19z"/><path fill="#B93836" d="M6202 4591l0-158 12-5 7-16 217 0 0 63-50 27-20-1-33 27-57 17-16 19z"/><path fill="#C54C47" d="M6202 4511l0-74 16-8 7-17 160 0-33 46-2 20-8 12-47 32-26 6-11-19z"/></g>
+</g>
+<use href="#medula_osea_42" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_44" fill="#971F21"/><g clip-path="url(#medula_osea_43)">
+<g filter="url(#medula_osea_18)"><path fill="#AC2829" d="M6202 3581l10-5 8-14 8 0 192 0 10 20 18 11 0 123-56 12-4-20-6-5-74 19-1 10 23 20-62 36-7 10-25 0-10-20-24-12z"/><path fill="#BA3A37" d="M6202 3737l0-154 13-5 8-16 193 0 8 20 24 18 0 25-56 36-20 5-20 24-34 10-36-2-14 19z"/><path fill="#C64D48" d="M6202 3657l0-70 16-6 9-19 161 0-39 56-9 30-18 13-34 10-36-13z"/></g>
+</g>
+<use href="#medula_osea_44" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_46" fill="#A42526"/><g clip-path="url(#medula_osea_45)">
+<g filter="url(#medula_osea_18)"><path fill="#B22D2D" d="M6072 4182l174 0 12 12 0 125-70 20-39 19-8 10-69 0zM6193 4288l-11-3-19 7-12 10 1 6 10 3 16-4 13-9z"/><path fill="#BB3B39" d="M6072 4324l0-142 171 0 5 13 10 4 0 34-52 29z"/><path fill="#C44A45" d="M6072 4251l0-69 133 0-12 16-46 30zM6171 4248l4 10-11 10-22 8-9-4 2-14 13-15 10-3z"/></g>
+</g>
+<use href="#medula_osea_46" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_48" fill="#A02324"/><g clip-path="url(#medula_osea_47)">
+<g filter="url(#medula_osea_18)"><path fill="#B12B2B" d="M6022 4582l196 0 0 129-66 19-36 22-11 16-83 0zM6151 4678l-3-5-13 5-37 24 30 2z"/><path fill="#BB3B39" d="M6022 4724l0-142 196 0 0 46-46 24-20 3-84 50z"/><path fill="#C54C47" d="M6022 4645l0-63 126 0-16 20-40 26zM6138 4638l0 10-46 27-9-3 5-24 10-10 20-8z"/></g>
+</g>
+<use href="#medula_osea_48" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_50" fill="#951F20"/><g clip-path="url(#medula_osea_49)">
+<g filter="url(#medula_osea_18)"><path fill="#AB2828" d="M6142 3982l226 0 0 142-60 16 3-28-3-10-6 0-24 18-44 18 8 13 22 11-52 36-7 10-48 0-4-10-11-6z"/><path fill="#B93937" d="M6142 4152l0-170 226 0 0 62-46 27-20 0-40 35-50 10-14 17z"/><path fill="#C64D48" d="M6142 4076l0-94 178 0-34 46-5 30-19 16-44 13-30-12z"/></g>
+</g>
+<use href="#medula_osea_50" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_52" fill="#9C2223"/><g clip-path="url(#medula_osea_51)">
+<g filter="url(#medula_osea_18)"><path fill="#AF2A2A" d="M5912 3752l206 0 0 134-70 22-41 24-11 16-84 0zM6048 3856l-10 0-40 26-2 10 16 5 16-7 17-22z"/><path fill="#BA3A38" d="M5912 3909l0-157 206 0 0 57-50 26-20-1-86 54z"/><path fill="#C54B46" d="M5912 3835l0-83 151 0-41 46 13 14 1 10-44 30-14 1-10-27z"/></g>
+</g>
+<use href="#medula_osea_52" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_54" fill="#9B2122"/><g clip-path="url(#medula_osea_53)">
+<g filter="url(#medula_osea_18)"><path fill="#AE2929" d="M6432 3922l216 0 0 132-80 18-43 20-14 16-79 0zM6582 4022l-10-1-50 18-7 9 13 9 24-1 23-14z"/><path fill="#BA3A38" d="M6432 4067l0-145 216 0 0 48-96 46-54 16-16 17z"/><path fill="#C54C47" d="M6432 3995l0-73 153 0-9 16-30 24 17 26-8 10-53 16-10-3-10-21z"/></g>
+</g>
+<use href="#medula_osea_54" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_56" fill="#A02324"/><g clip-path="url(#medula_osea_55)">
+<g filter="url(#medula_osea_18)"><path fill="#B12B2B" d="M5962 4632l186 0 0 129-70 28-41 23-13 16-62 0zM6082 4735l-38 23-5 10 13 9 16-6 16-23z"/><path fill="#BB3B39" d="M5962 4779l0-147 186 0 0 52-48 28-22 5-70 44z"/><path fill="#C54B46" d="M5962 4710l0-78 134 0-49 50 15 9 5 11-25 23-14 6-10-3 0-32z"/></g>
+</g>
+<use href="#medula_osea_56" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_58" fill="#931E20"/><g clip-path="url(#medula_osea_57)">
+<g filter="url(#medula_osea_18)"><path fill="#A92728" d="M5932 3860l14-8 16-20 206 0 0 156-56 18-4-38-36 29-44 11 4 10 23 20-46 30-6 10-56 0-15-16z"/><path fill="#B93836" d="M5932 4034l0-171 18-11 12-20 206 0 0 72-46 30-20-3-24 35-15 12-55 11-15 19z"/><path fill="#C64C47" d="M5932 3951l0-84 20-12 14-23 156 0-36 56-15 34-41 36-28 8-20-16z"/></g>
+</g>
+<use href="#medula_osea_58" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_60" fill="#A02324"/><g clip-path="url(#medula_osea_59)">
+<g filter="url(#medula_osea_18)"><path fill="#B12C2B" d="M6022 4392l186 0 0 128-72 28-42 24-14 16-58 0zM6142 4493l-41 25 4 10 13 2 20-10 8-12z"/><path fill="#BB3B39" d="M6022 4532l0-140 186 0 0 54-46 24-20 4-74 42z"/><path fill="#C54B46" d="M6022 4463l0-71 134 0-11 16-47 34 24 5 9 11-4 10-19 13-16 5-10-4-3-14 9-20z"/></g>
+</g>
+<use href="#medula_osea_60" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_62" fill="#9A2122"/><g clip-path="url(#medula_osea_61)">
+<g filter="url(#medula_osea_18)"><path fill="#AD2929" d="M6852 3762l196 0 10 16 0 127-70 25 6-32-6-11-48 35 8 14 30 2-54 40-6 10-66 0z"/><path fill="#BA3937" d="M6852 3937l0-175 190 0 6 11 10 4 0 52-50 30-20-4-40 41z"/><path fill="#C54B46" d="M6852 3864l0-102 163 0-41 50-7 30-29 26-20 5-20-16z"/></g>
+</g>
+<use href="#medula_osea_62" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_64" fill="#AC2828"/><g clip-path="url(#medula_osea_63)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M6052 4292l166 0 0 107-82 33-27 16-8 10-49 0zM6158 4379l-32 13-2 10 8 5 20-5 9-14z"/><path fill="#C14641" d="M6052 4368l0-76 148 0-14 16-54 31zM6150 4348l3 10-15 14-20 10-9-4-1-10 10-14 14-11z"/></g>
+</g>
+<use href="#medula_osea_64" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_66" fill="#AB2828"/><g clip-path="url(#medula_osea_65)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M6272 4812l176 0 0 104-76 30-44 26-14 16-42 0zM6382 4899l-30 13-9 10 3 6 16 2 16-8 5-10z"/><path fill="#C24642" d="M6272 4890l0-78 138 0-12 16-50 32zM6375 4872l-1 10-32 22-11-2-1-10 12-17 16-6z"/></g>
+</g>
+<use href="#medula_osea_66" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_68" fill="#992022"/><g clip-path="url(#medula_osea_67)">
+<g filter="url(#medula_osea_18)"><path fill="#AD2929" d="M6282 4692l206 0 0 137-73 29-51 34-12 16-70 0zM6428 4805l-10 0-53 37 1 10 12 5 20-4 26-25z"/><path fill="#BA3A38" d="M6282 4860l0-168 206 0 0 60-46 27-20 2-44 34-46 24z"/><path fill="#C64D47" d="M6282 4787l0-95 160 0-38 46 4 25-20 20-40 18-20-19z"/></g>
+</g>
+<use href="#medula_osea_68" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_70" fill="#A12425"/><g clip-path="url(#medula_osea_69)">
+<g filter="url(#medula_osea_18)"><path fill="#B12C2C" d="M6412 4052l206 0 0 123-80 27-40 21-14 15-72 0zM6553 4158l-11-4-38 14-1 4 9 8 20 4 18-12z"/><path fill="#BB3C39" d="M6412 4199l0-147 206 0 0 43-90 50-40 9-16 18z"/><path fill="#C54C47" d="M6412 4114l0-62 140 0-14 19-46 28-40 11zM6476 4132l9-20 13-8 20 2 11 12-5 10-21 10-21 1z"/></g>
+</g>
+<use href="#medula_osea_70" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_72" fill="#A02324"/><g clip-path="url(#medula_osea_71)">
+<g filter="url(#medula_osea_18)"><path fill="#B12B2B" d="M7022 3597l20-15 176 0 0 129-66 27-43 24-14 16-70 0zM7158 3686l-10 1-32 21 0 10 16 6 10-3 16-19z"/><path fill="#BB3C39" d="M7022 3734l0-134 10-4 7-14 179 0 0 57-40 21-20 1-35 27-25 7-16 13z"/><path fill="#C54C47" d="M7022 3651l0-47 16-7 5-15 121 0-16 20-46 33-40 12zM7141 3638l0 14-19 19-20 7-13-6 9-21 20-16 14-3z"/></g>
+</g>
+<use href="#medula_osea_72" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_74" fill="#9B2122"/><g clip-path="url(#medula_osea_73)">
+<g filter="url(#medula_osea_18)"><path fill="#AD2929" d="M5722 4072l206 0 10 18 20 9 0 126-50 3-46 10-52 24-14 16-73 0zM5890 4192l-8-3-67 19 13 12 24 4 26-10z"/><path fill="#B93937" d="M5722 4235l0-163 202 0 8 19 26 14 0 28-86 46-74 12-16 21z"/><path fill="#C44A46" d="M5722 4162l0-90 182 0-9 16-48 44 21 24-1 6-69 11-10-2-16-14z"/></g>
+</g>
+<use href="#medula_osea_74" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_76" fill="#AA2728"/><g clip-path="url(#medula_osea_75)">
+<g filter="url(#medula_osea_18)"><path fill="#B73533" d="M5842 3622l176 0 0 98-56 21-8-23-12-1-23 15 16 20-3 6-57 30-8 10-25 0z"/><path fill="#C14642" d="M5842 3708l0-86 168 0-15 16-53 32 2 22-16 15-20 4-16-19z"/></g>
+</g>
+<use href="#medula_osea_76" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_78" fill="#9A2122"/><g clip-path="url(#medula_osea_77)">
+<g filter="url(#medula_osea_18)"><path fill="#AE2929" d="M6522 3492l216 0 0 125-80 27-63 38-14 16-59 0zM6672 3597l-4-4-26 19-26 10-4 10 20 14 26-6 12-18z"/><path fill="#BA3A38" d="M6522 3643l0-151 216 0 0 49-46 26-20-2-40 34-40 6-14 18z"/><path fill="#C64D47" d="M6522 3569l0-77 153 0-30 40 13 16 0 10-20 16-46 10-10-2-14-16z"/></g>
+</g>
+<use href="#medula_osea_78" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_80" fill="#9B2122"/><g clip-path="url(#medula_osea_79)">
+<g filter="url(#medula_osea_18)"><path fill="#AF2929" d="M5932 3546l20-14 200 0 6 13 10 4 0 117-66 17 4-21-8-12-30 13-30 2-2 7 32 26-61 34-15 16-21 0-15-20-24-14z"/><path fill="#BB3B38" d="M5932 3696l0-147 10-4 7-13 199 0 6 16 14 6 0 32-56 32-20 6-24 19-60 5-10 22z"/><path fill="#C64D48" d="M5932 3613l0-60 14-5 6-16 156 0-40 50 8 20-18 19-50 10-11-3-9-16z"/></g>
+</g>
+<use href="#medula_osea_80" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_82" fill="#A32425"/><g clip-path="url(#medula_osea_81)">
+<g filter="url(#medula_osea_18)"><path fill="#B22D2C" d="M5542 3942l176 0 0 131-62 25-32 20-7 10-75 0zM5656 4042l-14 1-24 20 4 6 20-3 14-14z"/><path fill="#BB3B39" d="M5542 4084l0-142 176 0 0 55-46 23-20 4-64 40z"/><path fill="#C44A45" d="M5542 4006l0-64 121 0-12 16-39 24zM5640 4002l3 10-10 10-21 12-11-2-1-10 8-13 20-10z"/></g>
+</g>
+<use href="#medula_osea_82" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_84" fill="#982021"/><g clip-path="url(#medula_osea_83)">
+<g filter="url(#medula_osea_18)"><path fill="#AD2929" d="M5862 4522l216 0 0 137-70 25 8-26-4-15-4-2-58 37 4 10 20 14-51 36-7 10-54 0z"/><path fill="#BA3A37" d="M5862 4691l0-169 216 0 0 58-50 31-20 1-40 36-40 9-16 15z"/><path fill="#C64D47" d="M5862 4617l0-95 162 0-35 46-4 30-33 25-24 8-20-17z"/></g>
+</g>
+<use href="#medula_osea_84" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_86" fill="#992122"/><g clip-path="url(#medula_osea_85)">
+<g filter="url(#medula_osea_18)"><path fill="#AD2929" d="M6592 3762l198 0 10 20 18 7 0 128-96 18-52 27-14 16-64 0zM6755 3892l-13-2-60 12-2 6 28 17 10 1 24-10z"/><path fill="#BA3A37" d="M6592 3929l0-167 194 0 12 24 20 9 0 32-77 45-80 16-14 20z"/><path fill="#C54C47" d="M6592 3852l1-90 177 0-51 56 0 24-9 10-48 18-10-2-10-18z"/></g>
+</g>
+<use href="#medula_osea_86" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_88" fill="#9E2223"/><g clip-path="url(#medula_osea_87)">
+<g filter="url(#medula_osea_18)"><path fill="#AF2A2A" d="M6602 3582l179 0 7 10 0 137-76 37-48 32-6 10-56 0zM6728 3708l-40 30-2 10 6 6 16 2 11-8 13-20z"/><path fill="#B93937" d="M6602 3753l0-171 174 0 12 12 0 62-46 27-20-2-30 33z"/><path fill="#C34944" d="M6602 3687l0-105 158 0-48 56-6 24-24 28-20 5-14-17z"/></g>
+</g>
+<use href="#medula_osea_88" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_90" fill="#AB2828"/><g clip-path="url(#medula_osea_89)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M6142 3642l166 0 0 99-50 19-5-28-5-4-34 30 9 20-81 48z"/><path fill="#C24742" d="M6142 3724l0-82 137 0-11 16-39 30 13 20-24 25-15-1-1-24-4-3z"/></g>
+</g>
+<use href="#medula_osea_90" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_92" fill="#9D2223"/><g clip-path="url(#medula_osea_91)">
+<g filter="url(#medula_osea_18)"><path fill="#AF2A2A" d="M5912 3982l206 0 0 131-75 29-48 30-14 16-42 0-8-16-19-8zM6060 4092l-12 0-40 26 2 10 12 5 20-7 17-18z"/><path fill="#BA3A38" d="M5912 4139l0-157 206 0 0 56-100 54-26 7-15 13z"/><path fill="#C54B46" d="M5912 4059l0-77 160 0-10 16-37 34 13 20-15 16-35 4-20-18z"/></g>
+</g>
+<use href="#medula_osea_92" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_94" fill="#A72627"/><g clip-path="url(#medula_osea_93)">
+<g filter="url(#medula_osea_18)"><path fill="#B73433" d="M5522 4062l196 0 0 105-86 24-45 21-17 16-48 0zM5654 4148l-31 4-23 16 12 12 16-1 24-17z"/><path fill="#C24743" d="M5522 4143l0-81 150 0-10 16-35 30 14 20-9 7-40 12-9-5-5-13z"/></g>
+</g>
+<use href="#medula_osea_94" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_96" fill="#A12425"/><g clip-path="url(#medula_osea_95)">
+<g filter="url(#medula_osea_18)"><path fill="#B12B2B" d="M6172 4892l186 0 0 137-73 29-35 20-8 10-70 0zM6298 5003l-36 15-5 10 11 8 20-6 12-18z"/><path fill="#BA3B38" d="M6172 5043l0-151 186 0 0 62-116 54-20 15z"/><path fill="#C44A45" d="M6172 4972l0-80 147 0-11 16-44 34 15 26-17 15-27 5-3-27z"/></g>
+</g>
+<use href="#medula_osea_96" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_98" fill="#A52626"/><g clip-path="url(#medula_osea_97)">
+<g filter="url(#medula_osea_18)"><path fill="#B32E2D" d="M6272 3942l186 0 0 120-78 30-45 26-7 10-38 0-4-10-14-5zM6395 4042l-13-1-23 17 9 8 14 2 12-10z"/><path fill="#BB3C39" d="M6272 4080l0-138 186 0 0 46z"/><path fill="#C44A45" d="M6272 4005l0-63 125 0-12 16-43 26zM6338 4022l1-14 13-13 16 0 8 7-1 10-13 11-14 5z"/></g>
+</g>
+<use href="#medula_osea_98" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_100" fill="#992022"/><g clip-path="url(#medula_osea_99)">
+<g filter="url(#medula_osea_18)"><path fill="#AE2929" d="M6882 3631l20-9 11-20 187 0 8 15 10 4 0 124-66 16-5-3 8-26-7-5-75 21 5 10 43 14-50 30-13 16-76 0z"/><path fill="#BA3B38" d="M6882 3774l0-140 24-12 10-20 179 0 7 17 16 8 0 34-56 33-20 5-22 19-68 17-14 17z"/><path fill="#C64E48" d="M6882 3689l0-51 26-12 12-24 136 0-34 47 3 19-5 14-32 26-36 9-6-5-4-21z"/></g>
+</g>
+<use href="#medula_osea_100" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_102" fill="#A92728"/><g clip-path="url(#medula_osea_101)">
+<g filter="url(#medula_osea_18)"><path fill="#B73534" d="M5822 4452l176 0 0 92-60 24 4-20-4-8-10-2-34 14 2 10 22 16-57 30-8 10-31 0z"/><path fill="#C24742" d="M5822 4530l0-78 150 0-10 13-44 27 5 26-11 10-30 7-14-19z"/></g>
+</g>
+<use href="#medula_osea_102" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_104" fill="#A32525"/><g clip-path="url(#medula_osea_103)">
+<g filter="url(#medula_osea_18)"><path fill="#B22D2D" d="M5762 4222l176 0 0 126-70 24-27 16-8 10-71 0zM5876 4318l-4-5-20 9-12 10 1 6 21 0 12-10z"/><path fill="#BB3C39" d="M5762 4348l0-126 176 0 0 48z"/><path fill="#C44A46" d="M5762 4274l0-52 107 0-11 16-30 17zM5862 4278l1 10-11 8-20 9-7-3-1-10 14-15 14-4z"/></g>
+</g>
+<use href="#medula_osea_104" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_106" fill="#A22425"/><g clip-path="url(#medula_osea_105)">
+<g filter="url(#medula_osea_18)"><path fill="#B22C2C" d="M5782 4362l196 0 0 125-76 25-28 16-8 10-84 0zM5918 4461l-10-4-36 14-2 7 12 9 16-2 14-9z"/><path fill="#BB3C39" d="M5782 4503l0-141 196 0 0 45z"/><path fill="#C54B46" d="M5782 4421l0-59 130 0-14 18-40 25zM5847 4442l11-19 14-8 20 4 9 9-8 10-24 10-17 1z"/></g>
+</g>
+<use href="#medula_osea_106" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_108" fill="#A72627"/><g clip-path="url(#medula_osea_107)">
+<g filter="url(#medula_osea_18)"><path fill="#B73533" d="M5862 3902l186 0 0 102-76 31-42 27-13 16-55 0zM5986 3992l-8-1-36 20 0 11 10 9 20-1 12-12z"/><path fill="#C24743" d="M5862 3991l0-89 156 0-10 16-39 30 6 24-23 20-29 6-5-22z"/></g>
+</g>
+<use href="#medula_osea_108" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_110" fill="#A12425"/><g clip-path="url(#medula_osea_109)">
+<g filter="url(#medula_osea_18)"><path fill="#B12C2C" d="M6272 4892l186 0 0 130-76 28-47 28-7 10-56 0zM6403 5008l-5-6-37 10-7 10 18 13 20-5 12-12z"/><path fill="#BB3B39" d="M6272 5033l0-141 186 0 0 55-49 25-17 2-24 20z"/><path fill="#C54B46" d="M6272 4962l0-70 132 0-10 16-30 24 14 20-6 13-14 13-16 5-10-4-4-28z"/></g>
+</g>
+<use href="#medula_osea_110" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_112" fill="#9B2123"/><g clip-path="url(#medula_osea_111)">
+<g filter="url(#medula_osea_18)"><path fill="#AE2929" d="M6742 3602l196 0 14 24 16 8 0 122-46 15-20-23-24 14-26 6-3 10 18 20-75 45-34-33-16-6z"/><path fill="#BA3A38" d="M6742 3776l0-174 192 0 14 24 20 13 0 34-50 33-26 5-20 28-20 5-30-6-10 17z"/><path fill="#C54B46" d="M6742 3695l0-93 178 0-48 60-4 26-10 10-26 6-40-10z"/></g>
+</g>
+<use href="#medula_osea_112" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_114" fill="#9D2223"/><g clip-path="url(#medula_osea_113)">
+<g filter="url(#medula_osea_18)"><path fill="#AF2A2A" d="M6242 3432l196 0 0 135-76 39-55 42-7 10-58 0zM6372 3543l-47 45 3 12 20 4 17-12 8-14z"/><path fill="#BA3A38" d="M6242 3601l0-169 196 0 0 59-46 29-24-3-42 51z"/><path fill="#C54B46" d="M6242 3532l0-100 146 0-33 46 2 20-35 43-14 5-16-25z"/></g>
+</g>
+<use href="#medula_osea_114" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_116" fill="#A22425"/><g clip-path="url(#medula_osea_115)">
+<g filter="url(#medula_osea_18)"><path fill="#B12C2C" d="M6852 3452l186 0 0 125-73 25-44 26-7 10-62 0zM6970 3548l-8-1-27 15-3 10 16 5 10-3 12-16z"/><path fill="#BB3C39" d="M6852 3586l0-134 186 0 0 50-50 24-20 2-66 38z"/><path fill="#C54B46" d="M6852 3513l0-61 121 0-11 16-40 25zM6958 3507l0 11-10 10-26 12-9-2 1-20 14-14 14-4z"/></g>
+</g>
+<use href="#medula_osea_116" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_118" fill="#921E1F"/><g clip-path="url(#medula_osea_117)">
+<g filter="url(#medula_osea_18)"><path fill="#A92727" d="M6072 4442l246 0 0 141-76 20 11-31-5-15-76 49 10 17 14 5-54 50-46 0-8-15-16-6z"/><path fill="#B93836" d="M6072 4622l0-164 7-16 239 3 0 54-47 29-23 6-56 40-48 8-16 20z"/><path fill="#C64D48" d="M6072 4543l0-89 12-12 175 0-36 50 5 24-12 12-64 26-14-1-20-11z"/></g>
+</g>
+<use href="#medula_osea_118" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_120" fill="#AF292A"/><g clip-path="url(#medula_osea_119)">
+<g filter="url(#medula_osea_18)"><path fill="#B83634" d="M6382 4532l156 0 0 107-107 49-24 20-25 0zM6478 4621l-21 11 1 14 10 3 9-7 5-10z"/><path fill="#C04340" d="M6382 4613l0-81 156 0 0 12-67 34 6 20-25 22-11-2-3-25z"/></g>
+</g>
+<use href="#medula_osea_120" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_122" fill="#AA2728"/><g clip-path="url(#medula_osea_121)">
+<g filter="url(#medula_osea_18)"><path fill="#B73534" d="M6952 3722l166 0 0 97-66 26-67 37-15 16-18 0zM7058 3809l-10 0-24 13-2 13 16 7 14-2 9-12z"/><path fill="#C24642" d="M6952 3801l0-79 151 0-13 16-47 30 6 20-21 18-17 2-9-23z"/></g>
+</g>
+<use href="#medula_osea_122" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_124" fill="#A62626"/><g clip-path="url(#medula_osea_123)">
+<g filter="url(#medula_osea_18)"><path fill="#B32F2E" d="M6052 3762l16-10 156 0 14 15 0 116-70 28-58 31-15 16-18 0-9-15-16-4zM6139 3882l3 12 20 7 10-4 5-15-9-14z"/><path fill="#BB3C39" d="M6052 3901l0-133 13-16 155 0 8 15 10 4 0 43z"/><path fill="#C44A45" d="M6052 3829l0-60 10-4 6-13 123 0-11 16-48 36-44 18zM6148 3811l7 11-6 16-17 12-14-2-2-16 16-23z"/></g>
+</g>
+<use href="#medula_osea_124" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_126" fill="#A12424"/><g clip-path="url(#medula_osea_125)">
+<g filter="url(#medula_osea_18)"><path fill="#B12C2C" d="M5732 3512l196 0 0 124-76 25-51 31-14 16-55 0zM5862 3607l-10 0-35 25 1 10 14 7 16-5 13-22z"/><path fill="#BB3C39" d="M5732 3651l0-139 196 0 0 46-46 25-20 3-40 28z"/><path fill="#C54C47" d="M5732 3577l0-65 126 0-14 20-36 27-36 13zM5847 3568l1 10-36 24-14 0-1-14 15-24 20-4z"/></g>
+</g>
+<use href="#medula_osea_126" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_128" fill="#992022"/><g clip-path="url(#medula_osea_127)">
+<g filter="url(#medula_osea_18)"><path fill="#AD2929" d="M6412 3802l206 0 0 135-76 23 13-42-3-8-30 23-29 15-2 4 7 9 32 7-54 40-7 10-57 0z"/><path fill="#BA3937" d="M6412 3964l0-162 206 0 0 59-46 26-20 0-44 36z"/><path fill="#C54C47" d="M6412 3896l0-94 156 0-36 46 4 20-4 7-40 28-20 6-20-18z"/></g>
+</g>
+<use href="#medula_osea_128" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_130" fill="#A42526"/><g clip-path="url(#medula_osea_129)">
+<g filter="url(#medula_osea_18)"><path fill="#B22D2C" d="M6612 3402l176 0 0 134-70 30-36 22-7 10-63 0zM6728 3509l-30 14-6 7 4 8 6 3 20-6 8-13z"/><path fill="#BB3B39" d="M6612 3550l0-148 176 0 0 64-43 22-17 1-66 40z"/><path fill="#C44A45" d="M6612 3478l0-76 137 0-11 16-50 36zM6708 3464l5 14-7 10-18 11-14-1-2-16 10-19 10-5z"/></g>
+</g>
+<use href="#medula_osea_130" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_132" fill="#9D2223"/><g clip-path="url(#medula_osea_131)">
+<g filter="url(#medula_osea_18)"><path fill="#AF2A2A" d="M6122 4582l196 0 0 130-56 19 1-29-5-10-47 26 7 12 23 12-56 36-7 10-56 0z"/><path fill="#BA3A38" d="M6122 4739l0-157 196 0 0 56-40 24-26 4-28 26-32 10-14 13z"/><path fill="#C54B46" d="M6122 4666l0-84 148 0-34 40 4 26-18 18-30 10-24-17z"/></g>
+</g>
+<use href="#medula_osea_132" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_134" fill="#A42526"/><g clip-path="url(#medula_osea_133)">
+<g filter="url(#medula_osea_18)"><path fill="#B22D2D" d="M5832 3452l176 0 0 126-66 25-42 25-7 10-61 0zM5944 3548l-30 14-2 10 10 4 16-5z"/><path fill="#BB3C39" d="M5832 3586l0-134 176 0 0 55-46 21-20 1-30 21z"/><path fill="#C44A45" d="M5832 3513l0-61 119 0-12 16-41 24zM5928 3504l5 14-9 10-22 13-9-3 0-10 15-20 10-6z"/></g>
+</g>
+<use href="#medula_osea_134" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_136" fill="#A92727"/><g clip-path="url(#medula_osea_135)">
+<g filter="url(#medula_osea_18)"><path fill="#B73533" d="M6752 3752l176 0 0 101-50 19-10-21-36 7-6 4 1 10 18 16-60 34-14 16-19 0z"/><path fill="#C24642" d="M6752 3844l0-92 162 0-11 16-51 34 2 26-10 10-32 7-14-15z"/></g>
+</g>
+<use href="#medula_osea_136" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_138" fill="#9B2122"/><g clip-path="url(#medula_osea_137)">
+<g filter="url(#medula_osea_18)"><path fill="#AE2929" d="M6172 4212l213 0 7 17 26 15 0 120-76 7 11-29-5-6-36 7-47-1-4 6 50 30-59 23-17 17-63 0z"/><path fill="#BA3A38" d="M6172 4370l0-158 209 0 9 20 28 19 0 23-56 29-23 19-21 6-70 0-20 22z"/><path fill="#C54C47" d="M6172 4297l0-85 186 0-10 16-45 40 0 10 13 20-74 13-24-17z"/></g>
+</g>
+<use href="#medula_osea_138" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_140" fill="#AD2929"/><g clip-path="url(#medula_osea_139)">
+<g filter="url(#medula_osea_18)"><path fill="#B83735" d="M7032 3792l166 0 0 98-70 24 9-32-5-8-37 28 3 11 11 9-77 41z"/><path fill="#C14642" d="M7032 3860l0-68 126 0-12 16-44 26zM7128 3851l-1 7-14 14-21 9-2-13 12-17 10-6z"/></g>
+</g>
+<use href="#medula_osea_140" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_142" fill="#9F2324"/><g clip-path="url(#medula_osea_141)">
+<g filter="url(#medula_osea_18)"><path fill="#B12B2B" d="M5702 4272l196 0 0 130-70 26-44 24-14 16-68 0zM5832 4381l-4-3-36 21-7 9 3 4 14 7 16-4 12-13z"/><path fill="#BB3B39" d="M5702 4421l0-149 196 0 0 58-46 23-20 2-34 24z"/><path fill="#C54B46" d="M5702 4350l0-78 141 0-9 16-34 30 17 24-15 15-34 8-16-24z"/></g>
+</g>
+<use href="#medula_osea_142" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_144" fill="#AB2828"/><g clip-path="url(#medula_osea_143)">
+<g filter="url(#medula_osea_18)"><path fill="#B73534" d="M6022 4042l176 0 0 98-80 31-54 27-8 10-34 0zM6132 4130l-30 7-7 11 13 12 10 0 15-12z"/><path fill="#C14641" d="M6022 4119l0-77 143 0-13 16-46 30 15 20-6 10-33 7-10-22z"/></g>
+</g>
+<use href="#medula_osea_144" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_146" fill="#A12425"/><g clip-path="url(#medula_osea_145)">
+<g filter="url(#medula_osea_18)"><path fill="#B12B2B" d="M6502 3732l196 0 0 130-76 21-39 19-16 16-65 0zM6633 3832l-40 10-6 6 1 4 14 10 10-1 16-13z"/><path fill="#BB3B38" d="M6502 3869l0-137 196 0 0 48-86 42-43 10-11 16z"/><path fill="#C44A46" d="M6502 3796l0-64 135 0-11 16-35 24 23 26-6 10-40 7-9-7 3-20z"/></g>
+</g>
+<use href="#medula_osea_146" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_148" fill="#A82727"/><g clip-path="url(#medula_osea_147)">
+<g filter="url(#medula_osea_18)"><path fill="#B63432" d="M6482 3632l171 0 5 11 10 5 0 86-60 23-1-19-15-6-33 20 8 26-65 33-20-3z"/><path fill="#C14541" d="M6482 3731l0-99 162 0 1 16-54 40-5 24-12 10-22 8-20-13z"/></g>
+</g>
+<use href="#medula_osea_148" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_150" fill="#AD2929"/><g clip-path="url(#medula_osea_149)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M6522 4022l166 0 0 92-65 24 7-16-5-10-17 1-17 15 7 12 12 8-88 43z"/><path fill="#C14541" d="M6522 4098l0-76 138 0-12 15-51 31 17 20-12 14-20 4-7-14 3-12z"/></g>
+</g>
+<use href="#medula_osea_150" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_152" fill="#9F2324"/><g clip-path="url(#medula_osea_151)">
+<g filter="url(#medula_osea_18)"><path fill="#B02B2B" d="M6102 4352l196 0 0 125-70 26-33 19-12 16-81 0zM6231 4452l-13 1-34 25 14 9 14-4 16-15z"/><path fill="#BA3B38" d="M6102 4501l0-149 196 0 0 47z"/><path fill="#C44B46" d="M6102 4425l0-73 137 0-5 10-36 30 17 26-33 27-10 4-7-7 3-30z"/></g>
+</g>
+<use href="#medula_osea_152" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_154" fill="#941E20"/><g clip-path="url(#medula_osea_153)">
+<g filter="url(#medula_osea_18)"><path fill="#AA2728" d="M6062 3492l236 0 0 143-56 15-4-2 2-30-8-3-34 22-39 11 28 24-52 36-8 10-44 0-5-13-16-6z"/><path fill="#B93836" d="M6062 3664l0-172 236 0 0 65-46 26-20 4-39 31-21 4-40-2-5 2-6 20z"/><path fill="#C54C47" d="M6062 3587l0-95 187 0-38 50-2 26-11 11-66 20-11-1-13-11z"/></g>
+</g>
+<use href="#medula_osea_154" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_156" fill="#A32525"/><g clip-path="url(#medula_osea_155)">
+<g filter="url(#medula_osea_18)"><path fill="#B12C2C" d="M6772 3422l186 0 0 129-76 27-37 20-7 10-66 0zM6897 3532l-9-7-30 9-9 8 9 9 20 1 14-9z"/><path fill="#BA3B38" d="M6772 3566l0-144 186 0 0 52-53 28-66 26-17 17z"/><path fill="#C34944" d="M6772 3497l0-75 136 0-10 16-41 30-2 4 19 20-6 12-36 9-6-5-4-22z"/></g>
+</g>
+<use href="#medula_osea_156" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_158" fill="#A32425"/><g clip-path="url(#medula_osea_157)">
+<g filter="url(#medula_osea_18)"><path fill="#B22D2C" d="M5612 3962l186 0 0 125-76 29-38 22-8 10-64 0zM5732 4064l-31 14-2 10 13 10 16-3 11-17z"/><path fill="#BB3C39" d="M5612 4101l0-139 186 0 0 54z"/><path fill="#C44B46" d="M5612 4025l0-63 131 0-11 16-44 27-36 13zM5718 4021l2 11-10 10-22 9-11-3 5-23 20-9z"/></g>
+</g>
+<use href="#medula_osea_158" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_160" fill="#A32425"/><g clip-path="url(#medula_osea_159)">
+<g filter="url(#medula_osea_18)"><path fill="#B12C2C" d="M6182 3712l186 0 0 127-70 24-27 15-8 10-81 0zM6306 3812l-4-5-10 2-27 19 7 7 16 0 10-7z"/><path fill="#BA3B38" d="M6182 3852l0-140 186 0 0 53-115 47-15 16z"/><path fill="#C34944" d="M6182 3778l0-66 132 0-12 16-50 31zM6242 3788l10-24 26 2 14 12-6 10-24 8-14 1z"/></g>
+</g>
+<use href="#medula_osea_160" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_162" fill="#AB2828"/><g clip-path="url(#medula_osea_161)">
+<g filter="url(#medula_osea_18)"><path fill="#B83634" d="M5922 4452l186 0 0 90-60 22 4-16-4-8-44 8-7 10 11 9 36 1-67 34-15 16-40 0z"/><path fill="#C24742" d="M5922 4529l0-77 140 0-12 16-42 30 20 20-3 10-39 10-6-6-2-19z"/></g>
+</g>
+<use href="#medula_osea_162" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_164" fill="#992122"/><g clip-path="url(#medula_osea_163)">
+<g filter="url(#medula_osea_18)"><path fill="#AD2929" d="M6302 4252l226 0 0 142-70 15 12-27-2-12-6-1-30 16-26 7 22 23 15 3-63 34-16 16-26 0-16-24-20-6z"/><path fill="#B93937" d="M6302 4413l0-161 226 0 0 66-40 21-20 4-38 25-58-2-4 24z"/><path fill="#C54B46" d="M6302 4336l0-84 183 0-47 56 11 20-11 13-60 5-30-11z"/></g>
+</g>
+<use href="#medula_osea_164" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_166" fill="#AC2929"/><g clip-path="url(#medula_osea_165)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M7002 3662l176 0 0 93-46 19-10-19-34 5-7 8 15 24-64 35-7 11-23 0z"/><path fill="#C14541" d="M7002 3749l0-87 155 0-12 16-53 34 14 20-5 10-33 4-16-15z"/></g>
+</g>
+<use href="#medula_osea_166" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_168" fill="#A22425"/><g clip-path="url(#medula_osea_167)">
+<g filter="url(#medula_osea_18)"><path fill="#B12B2B" d="M5942 4302l176 0 0 133-66 28-40 25-6 10-64 0zM6058 4408l-33 14-5 10 12 9 16-7 11-16z"/><path fill="#BA3937" d="M5942 4451l0-149 176 0 0 62-44 24-22 3-64 41z"/><path fill="#C24843" d="M5942 4386l0-84 145 0-11 16-44 33 10 27-24 20-16 0-10-24z"/></g>
+</g>
+<use href="#medula_osea_168" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_170" fill="#AA2728"/><g clip-path="url(#medula_osea_169)">
+<g filter="url(#medula_osea_18)"><path fill="#B73533" d="M5702 3412l176 0 0 105-70 28-73 43-8 10-25 0zM5817 3518l-5-7-10 0-21 11-4 10 11 8 20 2 7-10z"/><path fill="#C14642" d="M5702 3509l0-97 176 0 0 11-70 41-3 24-17 16-20 6-16-17z"/></g>
+</g>
+<use href="#medula_osea_170" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_172" fill="#AA2728"/><g clip-path="url(#medula_osea_171)">
+<g filter="url(#medula_osea_18)"><path fill="#B73534" d="M5892 4222l196 0 0 92-46 18-14-17-50 4-2 9 23 20-1 4-54 30-14 16-28 0-10-9z"/><path fill="#C24642" d="M5892 4306l0-84 165 0-12 16-50 34 17 20-4 9-50 5-20-11z"/></g>
+</g>
+<use href="#medula_osea_172" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_174" fill="#9D2223"/><g clip-path="url(#medula_osea_173)">
+<g filter="url(#medula_osea_18)"><path fill="#AF2A2A" d="M6582 3892l206 0 0 132-76 27-52 31-13 16-43 0-6-14-16-6zM6727 4002l-9-3-40 23-1 10 15 7 10-2 23-19z"/><path fill="#BA3A38" d="M6582 4045l0-153 206 0 0 56-100 51-30 8-16 15z"/><path fill="#C54B46" d="M6582 3972l0-80 158 0-10 16-35 30 11 24-14 14-34 8-26-18z"/></g>
+</g>
+<use href="#medula_osea_174" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_176" fill="#A32525"/><g clip-path="url(#medula_osea_175)">
+<g filter="url(#medula_osea_18)"><path fill="#B22D2C" d="M6502 3402l186 0 0 125-67 25-42 26-7 10-70 0zM6618 3495l-33 17-2 10 15 4 14-8z"/><path fill="#BB3C39" d="M6502 3540l0-138 186 0 0 49-50 25-20 1-66 42z"/><path fill="#C44B46" d="M6502 3464l0-62 121 0-11 16-40 25zM6602 3454l5 14-29 22-15-2 2-16 13-14 14-7z"/></g>
+</g>
+<use href="#medula_osea_176" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_178" fill="#9A2122"/><g clip-path="url(#medula_osea_177)">
+<g filter="url(#medula_osea_18)"><path fill="#AD2929" d="M6372 3482l201 0 5 12 10 4 0 131-50 15-10-32-30 14-30 6 3 10 22 20-59 36-8 10-31 0-7-14-16-6z"/><path fill="#BA3937" d="M6372 3650l0-168 197 0 7 16 12 4 0 51-50 28-16 2-29 25-47 4-18 20z"/><path fill="#C54B46" d="M6372 3582l0-100 177 0-47 56-2 24-12 13-40 16-26-14z"/></g>
+</g>
+<use href="#medula_osea_178" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_180" fill="#A82727"/><g clip-path="url(#medula_osea_179)">
+<g filter="url(#medula_osea_18)"><path fill="#B73533" d="M6352 4412l176 0 0 104-76 29-56 33-8 10-36 0zM6469 4502l-11 0-29 20 3 16 10 4 16-5 13-19z"/><path fill="#C24742" d="M6352 4495l0-83 168 0-14 16-48 30 2 24-28 22-14 0-6-25z"/></g>
+</g>
+<use href="#medula_osea_180" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_182" fill="#AC2829"/><g clip-path="url(#medula_osea_181)">
+<g filter="url(#medula_osea_18)"><path fill="#B83634" d="M6162 3442l176 0 0 96-99 44-34 26-43 0zM6278 3527l-26 5-10 10 10 12 10-1 15-11z"/><path fill="#C14541" d="M6162 3512l0-70 151 0-15 16-60 31zM6227 3518l3-16 12-9 16 1 10 8-4 10-16 10-16 2z"/></g>
+</g>
+<use href="#medula_osea_182" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_184" fill="#AA2728"/><g clip-path="url(#medula_osea_183)">
+<g filter="url(#medula_osea_18)"><path fill="#B73534" d="M5652 4112l166 0 0 97-50 20-3-27-13-1-27 21 16 20-63 36-7 10-19 0z"/><path fill="#C24642" d="M5652 4196l0-84 151 0-12 16-45 30 7 20-15 15-26 5-10-17z"/></g>
+</g>
+<use href="#medula_osea_184" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_186" fill="#9D2223"/><g clip-path="url(#medula_osea_185)">
+<g filter="url(#medula_osea_18)"><path fill="#AF2A2A" d="M6012 3642l195 0 11 16 0 123-46 18-14-30-26 24-31 5 15 30-77 50-10-16-17-5z"/><path fill="#BA3B38" d="M6012 3807l0-165 190 0 6 11 10 4 0 45-50 35-20 1-26 33-44 5-16 16z"/><path fill="#C54C47" d="M6012 3740l0-98 161 0-41 53-4 28-26 22-24 8-20-16z"/></g>
+</g>
+<use href="#medula_osea_186" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_188" fill="#A32525"/><g clip-path="url(#medula_osea_187)">
+<g filter="url(#medula_osea_18)"><path fill="#B22D2C" d="M6412 4662l176 0 0 125-76 29-27 22-73 0zM6523 4758l-25 10-6 10 10 7 16-3 8-10z"/><path fill="#BB3B39" d="M6412 4797l0-135 176 0 0 51z"/><path fill="#C44A45" d="M6412 4723l0-61 120 0-12 16-38 22zM6508 4717l4 11-9 10-21 8-10-4-2-14 8-11 14-7z"/></g>
+</g>
+<use href="#medula_osea_188" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_190" fill="#AA2728"/><g clip-path="url(#medula_osea_189)">
+<g filter="url(#medula_osea_18)"><path fill="#B73533" d="M6432 4842l166 0 0 104-56 22-4-29-30 9-5 10 15 12 13 2-66 36-8 10-25 0z"/><path fill="#C14541" d="M6432 4930l0-88 166 0-76 56 5 20-9 8-26 5-14-15z"/></g>
+</g>
+<use href="#medula_osea_190" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_192" fill="#B12B2B"/><g clip-path="url(#medula_osea_191)">
+<g filter="url(#medula_osea_18)"><path fill="#B83735" d="M6352 3578l0-156 176 0 0 76-50 20-10-17-36 6-2 11 22 14-66 36-8 10z"/><path fill="#C0433F" d="M6352 3487l0-65 129 0-13 15-40 22zM6413 3488l5-12 14-7 21 13-5 10-30 2z"/></g>
+</g>
+<use href="#medula_osea_192" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_194" fill="#A32425"/><g clip-path="url(#medula_osea_193)">
+<g filter="url(#medula_osea_18)"><path fill="#B22D2C" d="M6732 3872l196 0 0 127-70 18-40 21-7 10-79 0zM6865 3968l-7-4-40 12-2 6 12 9 20-5 14-8z"/><path fill="#BB3B39" d="M6732 4008l0-136 196 0 0 43-72 37-58 17-16 18z"/><path fill="#C44A45" d="M6732 3926l0-54 126 0-12 16-38 22zM6791 3948l7-14 14-9 26 3 10 10-8 10-42 7z"/></g>
+</g>
+<use href="#medula_osea_194" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_196" fill="#B02B2B"/><g clip-path="url(#medula_osea_195)">
+<g filter="url(#medula_osea_18)"><path fill="#B83735" d="M5662 4232l166 0 0 81-119 59-16 16-31 0zM5768 4322l-10-10-25 10 5 10 14 5 10-2z"/><path fill="#C04440" d="M5662 4304l0-72 128 0-7 10-50 30 17 16 1 10-6 4-27 4-6-23z"/></g>
+</g>
+<use href="#medula_osea_196" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_198" fill="#AA2828"/><g clip-path="url(#medula_osea_197)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M5422 3962l166 0 0 104-80 34-49 28-7 10-30 0zM5528 4050l-32 18 3 10 9 5 14-4 10-17z"/><path fill="#C24642" d="M5422 4040l0-78 145 0-12 16-47 30 15 20-21 19-14 4-7-3 1-28z"/></g>
+</g>
+<use href="#medula_osea_198" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_200" fill="#A92727"/><g clip-path="url(#medula_osea_199)">
+<g filter="url(#medula_osea_18)"><path fill="#B73433" d="M6982 3522l186 0 0 95-50 21-10-18-16 1-26 11 10 26-68 41-26-11z"/><path fill="#C14642" d="M6982 3620l0-98 172 0-11 16-51 34-4 26-10 9-26 5-20-9z"/></g>
+</g>
+<use href="#medula_osea_200" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_202" fill="#A72627"/><g clip-path="url(#medula_osea_201)">
+<g filter="url(#medula_osea_18)"><path fill="#B63433" d="M6022 3962l186 0 0 101-120 55-26 20-40 0zM6152 4052l-4-3-40 19-3 10 13 10 14-3 19-17z"/><path fill="#C24742" d="M6022 4054l0-92 165 0-10 16-45 34 7 16-11 13-30 8-26-10z"/></g>
+</g>
+<use href="#medula_osea_202" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_204" fill="#AE2929"/><g clip-path="url(#medula_osea_203)">
+<g filter="url(#medula_osea_18)"><path fill="#B83634" d="M5942 3652l156 0 0 103-123 57-16 16-17 0zM6043 3742l-18 6-13 15 10 7 16-1 8-11z"/><path fill="#C14541" d="M5942 3730l0-78 140 0-12 16-57 34 20 16-15 20-10 4-8-4-2-28z"/></g>
+</g>
+<use href="#medula_osea_204" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_206" fill="#AD2929"/><g clip-path="url(#medula_osea_205)">
+<g filter="url(#medula_osea_18)"><path fill="#B83635" d="M6072 4862l165 0 11 12 0 81-50 21-16-18-30 8-5 6 14 20-58 36-7 10-24 0z"/><path fill="#C14642" d="M6072 4946l0-84 155 0-5 12-63 38 11 20-12 16-26 3-4-22z"/></g>
+</g>
+<use href="#medula_osea_206" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_208" fill="#AA2828"/><g clip-path="url(#medula_osea_207)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M6342 4152l186 0 0 93-111 53-24 20-51 0zM6470 4242l-12-4-27 10-8 10 15 10 20-3 10-8z"/><path fill="#C24642" d="M6342 4232l0-80 150 0-12 16-46 30 19 20-11 12-32 8-5-6 3-21z"/></g>
+</g>
+<use href="#medula_osea_208" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_210" fill="#AF2929"/><g clip-path="url(#medula_osea_209)">
+<g filter="url(#medula_osea_18)"><path fill="#B83635" d="M5612 3422l166 0 0 106-108 40-30 20-28 0zM5708 3509l-24 13 4 10 20 0 6-14z"/><path fill="#C04440" d="M5612 3495l0-73 145 0-14 16-61 32zM5673 3498l2-16 7-4 16 2 8 8-6 10-18 9z"/></g>
+</g>
+<use href="#medula_osea_210" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_212" fill="#A12425"/><g clip-path="url(#medula_osea_211)">
+<g filter="url(#medula_osea_18)"><path fill="#B12B2B" d="M6112 4102l186 0 0 130-66 28-26 18-6 10-88 0zM6235 4208l-7-3-34 23 2 4 12 5 14-5 10-10z"/><path fill="#BA3A38" d="M6112 4252l0-150 186 0 0 57-46 24-20 1-64 43z"/><path fill="#C44945" d="M6112 4177l0-75 139 0-6 10-42 36 16 20-27 30-10 3-4-6 4-34z"/></g>
+</g>
+<use href="#medula_osea_212" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_214" fill="#971F21"/><g clip-path="url(#medula_osea_213)">
+<g filter="url(#medula_osea_18)"><path fill="#AC2828" d="M5972 4122l16-10 190 0 4 12 16 7 0 131-70 16 11-30-7-10-63 30 9 13 23 11-54 36-7 10-47 0-5-13-16-6z"/><path fill="#B93937" d="M5972 4285l0-157 11-16 191 0 8 17 16 7 0 46-100 55-50 8-16 19z"/><path fill="#C54C47" d="M5972 4210l0-80 10-6 5-12 166 0-48 60 6 20-7 10-56 19-26-14z"/></g>
+</g>
+<use href="#medula_osea_214" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_216" fill="#A82627"/><g clip-path="url(#medula_osea_215)">
+<g filter="url(#medula_osea_18)"><path fill="#B73533" d="M6332 3872l176 0 0 94-60 22 8-26-4-7-10 0-36 23 12 13 26 1-53 30-15 16-44 0z"/><path fill="#C34843" d="M6332 3947l0-75 145 0-9 14-39 26 12 20-19 19-27 7-7-24z"/></g>
+</g>
+<use href="#medula_osea_216" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_218" fill="#9E2324"/><g clip-path="url(#medula_osea_217)">
+<g filter="url(#medula_osea_18)"><path fill="#B02A2A" d="M6422 4762l206 0 0 126-76 25-35 19-14 16-81 0zM6565 4872l-3-5-10-1-40 15-3 7 9 8 24 3 19-11z"/><path fill="#BB3B39" d="M6422 4911l0-149 206 0 0 48-90 48-44 14-16 16z"/><path fill="#C54C47" d="M6422 4833l0-71 148 0-10 16-30 24 13 26-22 20-29 8-6-8-4-23z"/></g>
+</g>
+<use href="#medula_osea_218" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_220" fill="#A32425"/><g clip-path="url(#medula_osea_219)">
+<g filter="url(#medula_osea_18)"><path fill="#B12C2C" d="M6832 3532l196 0 0 133-70 20-40 20-11 13-75 0zM6955 3632l-7-2-19 8-11 10 2 4 22-1z"/><path fill="#BA3B38" d="M6832 3674l0-142 196 0 0 48z"/><path fill="#C34945" d="M6832 3600l0-68 136 0-12 16-48 30zM6894 3608l8-17 16-7 14 4 10 14-34 18-10-3z"/></g>
+</g>
+<use href="#medula_osea_220" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_222" fill="#AD2929"/><g clip-path="url(#medula_osea_221)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M5462 3922l166 0 0 104-96 42-26 20-44 0zM5564 4008l-12 0-14 9-3 11 7 4 10-3 11-11z"/><path fill="#C14440" d="M5462 3996l0-74 137 0-12 16-50 30 21 14-5 10-25 15-8-5 2-27z"/></g>
+</g>
+<use href="#medula_osea_222" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_224" fill="#AD2929"/><g clip-path="url(#medula_osea_223)">
+<g filter="url(#medula_osea_18)"><path fill="#B83634" d="M7082 3722l166 0 0 106-111 50-7 10-48 0zM7184 3812l-12-1-17 17 13 6 10-3 7-9z"/><path fill="#C14541" d="M7082 3794l0-72 132 0-13 16-42 24zM7176 3788l-4 10-20 11-9-1 5-21 14-7z"/></g>
+</g>
+<use href="#medula_osea_224" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_226" fill="#A82727"/><g clip-path="url(#medula_osea_225)">
+<g filter="url(#medula_osea_18)"><path fill="#B63433" d="M5972 3442l186 0 0 100-70 28-64 32-15 16-37 0zM6104 3548l-4-10-8-3-44 13 10 13 14 6 20-5z"/><path fill="#C14642" d="M5972 3532l0-90 164 0-11 16-50 34 10 20-5 10-42 7-20-9z"/></g>
+</g>
+<use href="#medula_osea_226" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_228" fill="#A92727"/><g clip-path="url(#medula_osea_227)">
+<g filter="url(#medula_osea_18)"><path fill="#B73533" d="M6232 4522l176 0 0 95-66 26 5-31-5-5-10 3-27 22 20 20-61 36-7 10-25 0z"/><path fill="#C24642" d="M6232 4605l0-83 150 0-11 16-42 30 6 20-17 15-26 6-10-18z"/></g>
+</g>
+<use href="#medula_osea_228" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_230" fill="#B02A2A"/><g clip-path="url(#medula_osea_229)">
+<g filter="url(#medula_osea_18)"><path fill="#B83735" d="M6442 3402l156 0 0 98-114 52-17 16-25 0zM6542 3491l-23 7-4 4 3 9 20 3 8-12z"/><path fill="#C0433F" d="M6442 3479l0-77 143 0-14 16-59 32zM6501 3472l3-10 8-4 16 4 4 10-20 14-7-4z"/></g>
+</g>
+<use href="#medula_osea_230" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_232" fill="#AE2929"/><g clip-path="url(#medula_osea_231)">
+<g filter="url(#medula_osea_18)"><path fill="#B83634" d="M5712 3972l176 0 0 99-90 41-18 16-68 0zM5827 4058l-9-3-20 7-4 10 18 4 12-8z"/><path fill="#C04440" d="M5712 4051l0-79 144 0-13 16-48 30 20 14-7 14-30 6-10-21z"/></g>
+</g>
+<use href="#medula_osea_232" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_234" fill="#AC2829"/><g clip-path="url(#medula_osea_233)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M6142 3772l176 0 0 99-56 22-10-24-24 6-9 7 17 20-4 6-59 30-9 10-22 0z"/><path fill="#C14541" d="M6142 3859l0-87 170 0-15 16-59 34 6 20-12 14-24 3-16-15z"/></g>
+</g>
+<use href="#medula_osea_234" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_236" fill="#AB2828"/><g clip-path="url(#medula_osea_235)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M6272 3682l176 0 0 93-50 22-10-25-10 0-31 20 20 20-47 30-13 16-35 0z"/><path fill="#C14642" d="M6272 3766l0-84 151 0-12 16-43 30 9 20-19 21-21 3-5-25z"/></g>
+</g>
+<use href="#medula_osea_236" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_238" fill="#A92727"/><g clip-path="url(#medula_osea_237)">
+<g filter="url(#medula_osea_18)"><path fill="#B73533" d="M6202 3852l166 0 0 97-56 22-4-3 3-26-4-4-9 1-29 23 3 9 16 11-56 32-11 14-19 0z"/><path fill="#C24743" d="M6202 3933l0-81 146 0-12 16-38 24 3 26-23 19-20 3-10-21z"/></g>
+</g>
+<use href="#medula_osea_238" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_240" fill="#A92727"/><g clip-path="url(#medula_osea_239)">
+<g filter="url(#medula_osea_18)"><path fill="#B73533" d="M5812 3542l186 0 0 98-66 23 6-31-16 0-27 16 3 10 16 14-59 36-7 10-36 0z"/><path fill="#C24743" d="M5812 3632l0-90 153 0-11 16-41 30 11 20-12 14-30 7-20-15z"/></g>
+</g>
+<use href="#medula_osea_240" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_242" fill="#A42526"/><g clip-path="url(#medula_osea_241)">
+<g filter="url(#medula_osea_18)"><path fill="#B22D2C" d="M6212 4662l176 0 0 128-72 28-36 20-8 10-60 0zM6327 4762l-9-2-28 18 2 4 10 4 16-4 8-10z"/><path fill="#BB3B39" d="M6212 4799l0-137 176 0 0 56-110 46-16 14z"/><path fill="#C44945" d="M6212 4729l0-67 125 0-11 16-55 34 21 2 16 8 4 10-10 9-20 6-14-3-5-12 5-18z"/></g>
+</g>
+<use href="#medula_osea_242" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_244" fill="#A72627"/><g clip-path="url(#medula_osea_243)">
+<g filter="url(#medula_osea_18)"><path fill="#B63432" d="M5372 3902l176 0 0 101-66 27-3-2 11-16 1-10-9-8-39 24 5 9 20 11-62 34-14 16-20 0z"/><path fill="#C24642" d="M5372 3993l0-91 162 0-12 16-48 34 0 20-17 16-19 7-20-15z"/></g>
+</g>
+<use href="#medula_osea_244" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_246" fill="#B02A2A"/><g clip-path="url(#medula_osea_245)">
+<g filter="url(#medula_osea_18)"><path fill="#B83635" d="M5592 4142l166 0 0 92-60 24-2-26-8-4-22 10 1 10 21 14-66 33-11 13-19 0z"/><path fill="#C0433F" d="M5592 4222l0-80 146 0-10 13-57 33 12 20-9 10-22 3-14-17z"/></g>
+</g>
+<use href="#medula_osea_246" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_248" fill="#A92727"/><g clip-path="url(#medula_osea_247)">
+<g filter="url(#medula_osea_18)"><path fill="#B63433" d="M6372 3602l166 0 0 110-60 23 4-27-10-12-32 26 2 9 21 11-51 31-12 15-28 0z"/><path fill="#C14541" d="M6372 3695l0-93 166 0 0 13-62 37-3 20-31 30-13 0-1-23z"/></g>
+</g>
+<use href="#medula_osea_248" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_250" fill="#A92728"/><g clip-path="url(#medula_osea_249)">
+<g filter="url(#medula_osea_18)"><path fill="#B73533" d="M6312 4482l176 0 0 101-46 17-14-19-30 9-9 8 10 20-3 4-56 30-15 16-13 0z"/><path fill="#C24642" d="M6312 4573l0-91 173 0-69 50 1 20-15 15-20 5-20-14z"/></g>
+</g>
+<use href="#medula_osea_250" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_252" fill="#A92727"/><g clip-path="url(#medula_osea_251)">
+<g filter="url(#medula_osea_18)"><path fill="#B73534" d="M5972 4512l186 0 0 99-80 30-4-3 20-16 1-14-13-4-20 6-22 18 5 10 19 10-61 34-15 16-16 0z"/><path fill="#C24743" d="M5972 4597l0-85 152 0-6 10-50 40 9 20-7 10-38 16-7-6-3-17z"/></g>
+</g>
+<use href="#medula_osea_252" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_254" fill="#AD2929"/><g clip-path="url(#medula_osea_253)">
+<g filter="url(#medula_osea_18)"><path fill="#B83634" d="M5852 4042l166 0 0 90-46 19-10-22-30 8-6 11 15 20-55 30-8 10-26 0z"/><path fill="#C14541" d="M5852 4121l0-79 147 0-13 16-50 30 13 20-11 12-26 4-10-21z"/></g>
+</g>
+<use href="#medula_osea_254" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_256" fill="#A22425"/><g clip-path="url(#medula_osea_255)">
+<g filter="url(#medula_osea_18)"><path fill="#B12C2C" d="M5882 4382l186 0 0 123-75 27-27 16-8 10-76 0zM6005 4478l-7-4-28 14-10 10 2 4 10 4 16-4z"/><path fill="#BB3B39" d="M5882 4514l0-132 186 0 0 43-140 72z"/><path fill="#C44B46" d="M5882 4443l0-61 119 0-11 16-42 27zM5940 4458l3-16 15-12 20 2 10 10-6 11-24 13-10 1z"/></g>
+</g>
+<use href="#medula_osea_256" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_258" fill="#A82627"/><g clip-path="url(#medula_osea_257)">
+<g filter="url(#medula_osea_18)"><path fill="#B73533" d="M6532 3822l176 0 0 94-60 24 1-28-7-5-39 21 20 24-49 30-13 16-29 0z"/><path fill="#C24743" d="M6532 3903l0-81 147 0-11 15-39 25 5 26-16 14-26 8-14-21z"/></g>
+</g>
+<use href="#medula_osea_258" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_260" fill="#A42526"/><g clip-path="url(#medula_osea_259)">
+<g filter="url(#medula_osea_18)"><path fill="#B22D2C" d="M5472 4012l186 0 0 124-72 26-28 16-7 10-79 0zM5593 4108l-29 10-7 10 11 8 14-4 13-14z"/><path fill="#BA3B38" d="M5472 4150l0-138 186 0 0 46z"/><path fill="#C34944" d="M5472 4076l0-64 128 0-12 16-46 27zM5534 4088l3-16 11-8 20 3 10 11-5 10-15 6-16 1z"/></g>
+</g>
+<use href="#medula_osea_260" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_262" fill="#A32525"/><g clip-path="url(#medula_osea_261)">
+<g filter="url(#medula_osea_18)"><path fill="#B22D2C" d="M5912 4702l186 0 0 124-70 26-28 16-7 10-81 0zM6032 4802l-10-4-33 20 13 8 20-4z"/><path fill="#BB3C39" d="M5912 4839l0-137 186 0 0 51z"/><path fill="#C44B46" d="M5912 4763l0-61 123 0-12 16-41 24zM6017 4762l0 10-15 12-20 8-9-4 3-16 26-14z"/></g>
+</g>
+<use href="#medula_osea_262" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_264" fill="#A42526"/><g clip-path="url(#medula_osea_263)">
+<g filter="url(#medula_osea_18)"><path fill="#B22D2C" d="M6072 4662l166 0 0 135-66 30-31 21-7 10-62 0zM6178 4768l-30 20 4 11 22-7 7-14z"/><path fill="#BA3B38" d="M6072 4809l0-147 166 0 0 65-40 20-20 0-36 28z"/><path fill="#C34844" d="M6072 4738l0-76 125 0-11 16-44 32zM6162 4724l5 8-22 26-13 2-4-18 10-17 10-6z"/></g>
+</g>
+<use href="#medula_osea_264" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_266" fill="#A42526"/><g clip-path="url(#medula_osea_265)">
+<g filter="url(#medula_osea_18)"><path fill="#B22E2D" d="M6672 3692l186 0 0 114-76 31-50 31-8 10-45 0-7-7zM6792 3786l-30 12-6 10 16 11 16-2 8-15z"/><path fill="#BB3C3A" d="M6672 3827l0-135 186 0 0 45z"/><path fill="#C44B46" d="M6672 3750l0-58 120 0-12 16-38 22zM6778 3748l1 10-11 10-20 7-12-3-2-10 8-11 20-9z"/></g>
+</g>
+<use href="#medula_osea_266" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_268" fill="#AC2828"/><g clip-path="url(#medula_osea_267)">
+<g filter="url(#medula_osea_18)"><path fill="#B83634" d="M5882 4652l176 0 0 97-112 49-26 20-38 0zM5957 4752l5 10 26 5 10-7 3-12-9-9z"/><path fill="#C24642" d="M5882 4729l0-77 146 0-13 16-47 30 18 20-6 10-32 9-7-5-3-20z"/></g>
+</g>
+<use href="#medula_osea_268" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_270" fill="#AB2828"/><g clip-path="url(#medula_osea_269)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M6972 3832l166 0 0 95-67 25 14-30-3-6-10-1-28 23 4 10 16 10-64 34-15 16-13 0z"/><path fill="#C14642" d="M6972 3903l0-71 140 0-13 16-41 24 13 16 1 10-24 19-14-5 2-24-4-3z"/></g>
+</g>
+<use href="#medula_osea_270" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_272" fill="#A02324"/><g clip-path="url(#medula_osea_271)">
+<g filter="url(#medula_osea_18)"><path fill="#B12B2B" d="M5982 4222l186 0 0 131-70 25-36 20-7 10-73 0zM6104 4322l-42 19 0 11 10 4 20-7 13-11z"/><path fill="#BB3B39" d="M5982 4361l0-139 186 0 0 55-40 21-26 6-74 41z"/><path fill="#C54B46" d="M5982 4290l0-68 131 0-15 20-46 32zM6040 4308l3-16 15-18 20 1 14 13-5 10-26 14-13 3z"/></g>
+</g>
+<use href="#medula_osea_272" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_274" fill="#AA2828"/><g clip-path="url(#medula_osea_273)">
+<g filter="url(#medula_osea_18)"><path fill="#B73533" d="M6342 4002l186 0 0 100-76 28-59 32-16 16-35 0zM6462 4095l-36 7-5 10 11 13 20 0 14-17z"/><path fill="#C14541" d="M6342 4090l0-88 162 0-13 16-53 34 13 20-7 10-36 7-16-14z"/></g>
+</g>
+<use href="#medula_osea_274" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_276" fill="#AC2829"/><g clip-path="url(#medula_osea_275)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M6122 3712l166 0 0 92-50 21-9-23-11 0-26 18 10 22-54 30-16 16-10 0z"/><path fill="#C14641" d="M6122 3792l0-80 149 0-13 16-46 28 4 22-18 18-16 2-14-20z"/></g>
+</g>
+<use href="#medula_osea_276" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_278" fill="#A52526"/><g clip-path="url(#medula_osea_277)">
+<g filter="url(#medula_osea_18)"><path fill="#B32E2E" d="M5622 4042l186 0 0 129-72 27-37 20-8 10-69 0zM5738 4139l-25 13-6 16 11 2 21-22z"/><path fill="#BB3C39" d="M5622 4177l0-135 186 0 0 48-130 66z"/><path fill="#C44A45" d="M5622 4105l0-63 118 0-11 16-38 24zM5724 4102l2 10-10 10-18 8-10-4-2-14 16-13 10-3z"/></g>
+</g>
+<use href="#medula_osea_278" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_280" fill="#AB2828"/><g clip-path="url(#medula_osea_279)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M6052 3432l166 0 0 99-66 29-66 38-8 10-26 0zM6162 3521l-34 16 1 11 13 9 16-5 9-14z"/><path fill="#C14642" d="M6052 3512l0-80 146 0-12 16-53 34 17 16-2 10-13 10-17 3-10-27z"/></g>
+</g>
+<use href="#medula_osea_280" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_282" fill="#AB2828"/><g clip-path="url(#medula_osea_281)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M5872 3692l176 0 0 94-46 16-14-21-35 11-3 6 10 20-2 4-86 46z"/><path fill="#C24642" d="M5872 3774l0-82 161 0-13 16-48 30 9 20-13 14-30 3-16-16z"/></g>
+</g>
+<use href="#medula_osea_282" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_284" fill="#A22425"/><g clip-path="url(#medula_osea_283)">
+<g filter="url(#medula_osea_18)"><path fill="#B12C2B" d="M6352 4612l186 0 0 126-67 24-34 20-13 16-72 0zM6475 4712l-7-3-31 19-1 10 22 1z"/><path fill="#BA3A38" d="M6352 4755l0-143 186 0 0 49z"/><path fill="#C34944" d="M6352 4685l0-73 134 0-5 10-42 36 17 14 3 10-21 16-20 4-6-32z"/></g>
+</g>
+<use href="#medula_osea_284" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_286" fill="#AA2828"/><g clip-path="url(#medula_osea_285)">
+<g filter="url(#medula_osea_18)"><path fill="#B73534" d="M6902 3542l186 0 0 90-76 33-45 27-13 16-52 0zM7022 3624l-29 8-8 10 13 12 10 1 18-17z"/><path fill="#C24642" d="M6902 3614l0-72 146 0-15 16-55 31zM7012 3598l0 10-13 10-21 6-10-4 1-12 13-14 20-4z"/></g>
+</g>
+<use href="#medula_osea_286" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_288" fill="#A32425"/><g clip-path="url(#medula_osea_287)">
+<g filter="url(#medula_osea_18)"><path fill="#B22C2C" d="M6182 4822l186 0 0 122-76 25-35 19-8 10-67 0zM6306 4918l-4-6-40 14-1 6 11 8 20-3z"/><path fill="#BB3B39" d="M6182 4954l0-132 186 0 0 45-76 36-46 15-14 15z"/><path fill="#C44A45" d="M6182 4882l0-60 124 0-11 16-43 26zM6237 4892l4-14 11-10 26 3 13 11-5 10-28 10-16 0z"/></g>
+</g>
+<use href="#medula_osea_288" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_290" fill="#AC2829"/><g clip-path="url(#medula_osea_289)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M6572 3972l166 0 0 100-50 20-10-22-16 2-19 16 12 20-83 43z"/><path fill="#C14541" d="M6572 4061l0-89 166 0 0 8-73 42 0 26-13 11-20 3-14-16z"/></g>
+</g>
+<use href="#medula_osea_290" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_292" fill="#AF2A2A"/><g clip-path="url(#medula_osea_291)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M6702 3402l156 0 0 120-86 36-27 20-43 0z"/><path fill="#BF433F" d="M6702 3488l0-86 156 0 0 16-65 34 4 20-25 23-11-3 1-20-4-4z"/></g>
+</g>
+<use href="#medula_osea_292" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_294" fill="#AE2929"/><g clip-path="url(#medula_osea_293)">
+<g filter="url(#medula_osea_18)"><path fill="#B83735" d="M5702 4192l176 0 0 100-90 30-50 23-13 13-23 0zM5812 4272l-16 0-18 10-5 10 9 7 16-4 12-13z"/><path fill="#C14541" d="M5702 4259l0-67 123 0-12 16-35 21zM5804 4248l-4 10-32 15-7-5 11-23 20-5z"/></g>
+</g>
+<use href="#medula_osea_294" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_296" fill="#AE2929"/><g clip-path="url(#medula_osea_295)">
+<g filter="url(#medula_osea_18)"><path fill="#B73533" d="M5892 3822l156 0 0 107-156 64zM5988 3914l-24 14 4 16 14 2 8-8 3-16z"/><path fill="#BF423E" d="M5892 3895l0-73 156 0 0 11-56 27zM5972 3880l10 8 1 10-15 11-16 0-2-11 5-10z"/></g>
+</g>
+<use href="#medula_osea_296" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_298" fill="#AA2728"/><g clip-path="url(#medula_osea_297)">
+<g filter="url(#medula_osea_18)"><path fill="#B73534" d="M5822 4172l166 0 0 106-50 19-7-25-13-3-23 19 3 7 19 13-58 34-14 16-23 0z"/><path fill="#C24642" d="M5822 4262l0-90 166 0 0 9-66 41 1 20-25 23-16 2-10-20z"/></g>
+</g>
+<use href="#medula_osea_298" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_300" fill="#AB2828"/><g clip-path="url(#medula_osea_299)">
+<g filter="url(#medula_osea_18)"><path fill="#B73534" d="M5312 3862l176 0 0 97-80 34-46 25-8 10-42 0zM5422 3945l-32 13 2 10 10 6 16-7 7-9z"/><path fill="#C14642" d="M5312 3938l0-76 141 0-6 10-48 30 16 20-14 16-25 4-5-10 1-15z"/></g>
+</g>
+<use href="#medula_osea_300" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_302" fill="#AC2828"/><g clip-path="url(#medula_osea_301)">
+<g filter="url(#medula_osea_18)"><path fill="#B73634" d="M5892 3502l166 0 0 99-56 21 5-24-5-8-10 0-21 12-5 10 27 16-71 36-13 14-17 0z"/><path fill="#C14641" d="M5892 3584l0-82 153 0-13 16-48 30 9 20-21 19-17 1-7-23z"/></g>
+</g>
+<use href="#medula_osea_302" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_304" fill="#AA2828"/><g clip-path="url(#medula_osea_303)">
+<g filter="url(#medula_osea_18)"><path fill="#B73533" d="M6252 4332l166 0 0 107-110 49-25 20-31 0zM6352 4427l-20 6-9 15 9 7 16-2 9-15z"/><path fill="#C14541" d="M6252 4424l0-92 166 0 0 7-70 43-3 20-17 17-20 5-16-14z"/></g>
+</g>
+<use href="#medula_osea_304" fill="none" stroke="#6A1013" stroke-width="4"/>
+<use href="#medula_osea_306" fill="#69241C"/><g clip-path="url(#medula_osea_305)">
+<g filter="url(#medula_osea_307)"><path fill="#70271E" d="M2882 2412l76 13 124-40 146-9 17-28 33-9 194 59 146 60 285 140 165 93 137 51 173 99 355 171 105 75 202 91 95 80-17 14 59 36 135 44 6-4-25-26 255 58 151 72 173 125 136 144 0 326-41 41-445 0-350-167-1293-703-621-313-216-126-80-66-60-80-20-11z"/><path fill="#762A20" d="M2882 2477l66-6 44-24 191-9 18-26 31-7 170 50 186 71 90 56 184 83 160 92 146 58 64 43 836 422 414 160 36 3 10-23 30-1 166 59 154 110 110 128 20 10 0 318-44 44-437 0-15-16-234-101-1327-719-679-342-210-122-89-70-67-90-24-14z"/><path fill="#7D2E24" d="M3382 2478l185 64 318 170-43-10-294-128-130-66zM2882 2564l120-44 110-16 106 18 144 50 216 95 501 245 999 513 377 153 60 10-62-56-247-170 162 45 164 63 110 55 20-3 16-22 74 12 126 85 104 121 26 14 0 309-32 21-15 26-430 0-23-20-216-92-1335-724-679-343-256-151-59-56-55-87-26-15z"/><path fill="#833228" d="M2930 2618l58-35 44-6 186 37 190 68 214 96 1510 777 266 109 454 154 10-16-32-34-488-346 40 6 136 50 204 100 16 0 14-20 76 20 64 43 90 106 26 11 0 301-35 23-14 26-424 0-22-20-335-153-1296-705-624-314-243-148-61-66z"/><path fill="#8A362B" d="M2952 2645l70-41 140 51 790 395 1152 612 178 86 215 80 195 54 146 19 30-8 20-19 23-66-19-33-204-127-220-166 63 16 267 145 20 2 20-17 44 8 46 35 50 65 30 11 0 289-38 26-14 26-417 0-21-20-339-156-1221-666-700-353-232-141-59-60z"/><path fill="#903A2F" d="M2970 2668l62-44 96 31 2131 1107 198 80 269 86 92 15 60-28 54-89 76-49 0 257-40 28-14 26-412 0-20-21-347-159-1297-707-615-309-225-134-56-56zM5618 3564l44 13 66 41 113 94-39-8-157-106z"/><path fill="#973E33" d="M2989 2682l59-43 80 27 2117 1102 195 80 262 84 106 24 60-20 70-87 70-27 0 209-40 28-17 29-406 0-23-24-342-156-1298-708-614-308-224-134-46-46z"/><path fill="#9D4237" d="M3008 2702l54-47 66 20 2110 1098 193 79 261 86 116 26 70-25 64-73 66-14 0 177-42 29-17 30-400 0-21-24-351-162-1295-707-607-303-218-130-39-34z"/><path fill="#A3463A" d="M3032 2718l35-20 15-25 60 19 2096 1089 190 77 374 113 66-19 74-66 66-10 0 150-46 32-15 30-395 0-24-27-345-159-1215-668-695-346-199-120-35-30z"/><path fill="#A74B3E" d="M3067 2742l51-10 2-24 12-3 217 97 399 220 37 30-25 10 13 16 259 147 60 18 10-26 59 21 528 264 373 202 366 161 370 111 64-14 76-57 70-6 0 124-48 35-16 30-389 0-23-27-341-159-1213-673-350-180-346-161-173-106z"/><path fill="#AC5042" d="M3188 2812l84 7-2-27 8-2 87 32 111 70-24 16 77 80-42-10-163-76zM4322 3402l86 10 6-4-13-26 22 0 399 206 40 34-21 16 25 24 26 4-10-28 26 4 324 153 206 81 200 64 174 42 52-14 68-47 76-2 0 101-30 16-36 52-383 0-21-28-338-158-352-206-436-228z"/><path fill="#B05446" d="M5084 3812l74 8 6-32 17 0 271 101 336 97 60-6 80-44 80 4 0 76-30 16-39 56-376 0-21-29-247-111z"/><path fill="#B4594A" d="M5255 3902l34-20-1-30 20-1 474 140 60-3 80-38 36 14 50-2 0 49-30 15-42 62-368 0-26-34-230-106z"/><path fill="#B85D4E" d="M5465 3992l36-24-1-26 28-5 260 61 50-2 74-30 36 20 60 2 0 12-36 23-40 65-354 0-20-32z"/><path fill="#BC6252" d="M5575 4042l35-34-28-28 6-9 220 39 94-24 16 23 40 13-31 66-338 0z"/></g>
+</g>
+<use href="#medula_osea_306" fill="none" stroke="#6A271E" stroke-width="10"/>
+<use href="#medula_osea_309" fill="#610B0F"/><g clip-path="url(#medula_osea_308)">
+<g filter="url(#medula_osea_310)"><path fill="#700F13" d="M2872 2331l39-39 360 0 16 16 845 396 1216 606 304 171 246 154 90 69 0 253-100 19-9-4 2-24-9-4-70 22-30 0-45-28-65-4-240-89-91-47-79-19-82-41-26 0 104 70-30-5-56-29-134-46-90-55-200-98-126-76-54-45-86-24-64-44-90-32-80-53-130-51-160-85-86-62-104-34-250-141-156-63-60-39-84-32-76-47-93-25-91-39-76-47zM4528 3412l34 35 38 1-22-27z"/><path fill="#7F1216" d="M2872 2337l26-16 18-29 346 0 22 20 1094 520 1064 535 450 272 96 73 0 183-46 14-30-14-74 44-56 11-50-26-60-6-234-83-106-52-70-17-220-106-400-216-52-36-82-32-76-48-54-17-90-55-116-51-280-156-74-29-230-120-50-37-50-12-40-30-56-20-230-128-77-21 5 26-18 5-140-24-60-31z"/><path fill="#8E161A" d="M2872 2342l29-20 20-30 333 0 28 25 840 394 1215 607 280 154 275 173 96 74 0 128-36 15-30-3-60 57-44 20-30 3-50-25-66-5-232-87-98-50-74-14-70-47-70-22-246-135-70-30-164-91-46-36-64-18-96-59-60-18-89-60-115-48-200-106-80-53-70-23-238-124-42-32-56-14-40-31-50-18-232-131-168-67-12 3-8 25-40 11-70-15z"/><path fill="#9B1C1F" d="M2872 2346l30-20 23-34 323 0 30 28 846 398 1371 690 413 254 80 67 0 69-70 32-27 48-32 30-61 22-50-24-70-4-56-31-168-59-102-50-82-14-58-49-74-17-195-104-48-36-73-24-104-67-60-27-46-39-70-15-90-58-64-17-80-64-116-43-217-116-64-50-79-19-70-50-88-35-122-72-54-10-39-34-51-16-230-133-66-18-120-59-22 2-28 24-70 4z"/><path fill="#A72324" d="M2872 2350l30-19 27-39 312 0 8 16 873 414 1315 660 455 275 57 55 15 26-2 14-24 34-27 16-45 86-33 24-31 8-50-25-70 0-54-44-137-43-49-32-90-28-74-8-56-55-78-13-236-142-80-23-63-45-23-40-60-2-60-47-74-11-86-60-70-15-72-69-68-14-84-46-24-20-12-31-70-4-93-51-47-42-80-15-29-23-31-44-70-7-150-82-60-9-34-35-56-17-44-35-176-97-80-21-100-56-50-9-30 17-60 4z"/><path fill="#B42A29" d="M2872 2354l36-23 25-39 301 0 11 20 870 416 1303 654 455 270 41 36 15 30-11 34-25 26-15 60-29 50-27 19-20 1-44-25-60 8-19-9-13-20 8-44-6-13-80 15-86-32-34-46-60 7-50-14-70-4-50-56-86-12-91-75 1-36-8-14-76 13-60-35-72-14-58-47-30-47-66-1-60-45-74-7-80-64-77-13-69-72-85-18-70-50-25-51-80 1-90-49-50-40-79-11-23-20-28-53-94-12-31-21-29-39-141-21-29-36-62-18-80-66-24-34-54-2-66-34-70-12-104-62-66-16-34 13-46-3z"/><path fill="#C1302E" d="M2872 2358l36-22 29-44 286 0 14 26 874 424 344 176 103 67 101 43 99 57 124 47 123 60 87 59 82 31 134 82 84 35 160 92 96 80 224 97 17 24 0 30-19 30-3 46-45 44 5 40-15 7-20-22-20-6-74 20-15-19 11-50-16-21-86 11-70-32-44-42-60 6-56-17-54 4-18-9-22-38-20-15-86-6-68-71-26-57-86 6-60-31-60-6-24-16-68-80-68-2-60-46-84-9-50-69 20-34-6-12-25 6-24 26-55 5-26-35-44-34-89-16-66-60-26-40-85-3-138-87-82-9-44-74-100-13-24-20-26-43-60-3-46-17-50 4-18-41-62-13-65-61-29-59-86 5-54-24-76-11-90-59-50-7-40-20-30 6-40-7z"/><path fill="#CA3D38" d="M2872 2364l36-22 33-50 240 0 27 37 104 67 402 206-32 2-74-28 18 16 276 132 50 34 140 57 356 180 90 55 440 209 94 58 60 23 236 120 184 105 69 53 144 80 57 22 27 32 3 30-60 42-54 7-50-53-86 11-110-73-80 4-44-31-46-5-32-32-38-18-74 7-28-49-72-79-86 6-60-37-60-4-90-92-80-2-34-44-20-10-77 2-13-20-20-100-86 15-100-53-78-6-12-20-2-26 32-24 0-16-54 25-26-8-44-37-76 3-23-17-12-26 11-51-60 18-66-20-64 3-16-12-12-42-22-26-100-9-46-64-83-11-32-60-59-1-50-15-70-52-40-55-80 6-66-25-64-3-80-58-70-10-50-37-30 2-36-13z"/><path fill="#D24B45" d="M2872 2372l36-22 39-58 180 0 26 50-15 26 24 20 736 348 50 35 134 55 370 185 76 48 140 63 60 37 264 121 70 46 300 144 196 111 40 44 220 112 18 21 0 20-28 21-30 8-30-7-56-38-80 19-44-53-40-24-40-9-56 17-22-10-26-64 29-40-5-22-26 12-25 34-45 0-104-38-76-44-50-41-64 12-26-3-44-49-56-24-104-77-50 20-26-1-34-63-76-21-54-92-86 10-54-40-86-34-1-55-9-20-14-3-66 20-60-32-50 13-24-4-18-24 15-60-14-24-73 17-66-19-54 10-13-44-33-31-24-8-76 5-17-16-33-58-60 2-23-8-21-66-76-2-37-18-18-24 14-46-9-15-64 22-46-38-84 8-60-31-66 0-64-55-96-9-44-54-26-3-40-27z"/><path fill="#D95A52" d="M2905 2372l51-80 122 0 19 36-3 30 58 41 620 298 130 52 23 29-18 40 5 14 20-5 26-33 30 2 475 232 39 44-43 56 40-10 19-38 59 12 91 40 31 26 7 20-29 34 1 20 24-12 20-37 46 5 229 104 55 48 170 68 31 24 3 20-68 72-36-7-64-38-60 24-26-2-19-19-21-54-121-70-19-76-20-1-74 32-70-55-60-23-46-51-60 19-24-3-18-18-8-40-83-30-37-68-20-2-54 23-35-13-13-24 18-46-6-12-35 22-33 50-36 7-14-21 19-56-15-40-16-4-74 23-166-94-90 13-16-18-1-60 22-34-5-15-50 32-74 18-12-11 1-44-15-24-20-5-60 9-35-20-7-20 6-46-10-20-18-1-56 24-50-40-50 16-34-3-32-30 2-42-60 25-26-4-30-39 0-48-24 6-50 40-58 2-22-23-20-56-35-21zM5252 3548l39-80 11-5 70 24 45 41-45 46-40 19-40-11zM5565 3602l0 26-33 33-60 1-20 30-26 0 1-20 22-24 3-97 32 7zM5618 3672l10-9 14 2 90 54 70 23 18 16-1 14-21 15-26-1-50-46-24-9-20 7-36 32-24 2-17-30z"/><path fill="#E0695F" d="M3008 2324l30 7 5 21 64 30 32 36-96 84-31 11-20-5-16-20-10-40 4-50-19-20 17-37zM3152 2502l16-71 54 12 39 35-30 34-33 17-30-4zM3253 2568l39-70 10-4 136 57 28 27-29 34-29 13-20-11-26-45-70 35-29-12zM3508 2601l31 1 176 76 21 14 4 20-32 37-56 12-15-53-25-27-24-1-46 26-24-3-19-25zM3907 2768l-1 24-28 36-20 3-50-16-30 39-16 3-8-9 4-20 27-26 17-65 80 14zM3954 2852l21-30 24 0 69 30 44 35 70 19 18 16 1 16-29 34-30 9-13-19-21-72-26 9-40 37-34 3-25-21zM4323 2992l-55 58-30 3-17-15 7-30 40-42 30 6zM4353 3012l96 20 21 20-5 26-33 29-36-5-24-24zM4561 3128l21-6 73 16 24 20-1 20-30 34-30 1-57-71zM4525 3148l1 20-24 24-20 3-17-13 1-20 12-12zM4799 3222l9 20-36 42-34 9-25-15-2-30 31-36 26-5zM4871 3272l17-1 110 36 15 21-11 30-30 21-45-17-48-40zM5086 3388l22-5 104 31 19 14 5 20-28 38-36 8-60-53-41-19zM5058 3428l1 24-15 30-22 13-21-7-6-26 13-23 24-12zM5322 3491l40 6 26 25-11 30-29 21-30-3-19-22 3-30zM5512 3596l20 0 18 12-1 20-17 16-14 2-16-14-2-20z"/><path fill="#E88278" d="M3101 2392l12 26-14 24-47 25-26 31-30-6-17-54 23-46 50-18zM3208 2457l21 15 0 20-17 18-24 2-15-14 2-20 13-17zM3298 2545l18 7 3 20-11 18-20 4-17-12-2-14zM3412 2571l24 17-8 20-16 7-14-7-5-16zM3688 2696l20 1 9 11-5 18-14 11-16-2-8-13zM3882 2764l14 14-3 14-15 16-16 0-11-10-1-20 12-13zM4018 2882l20 2 12 14-3 20-15 11-20-1-12-16 2-18zM4418 3048l28 10 0 14-14 13-14 0-12-13zM4642 3152l19 20-9 16-20 5-13-25zM4762 3238l11 10-4 20-17 10-14-3-6-23zM5182 3427l22 1 14 14-6 22-20 12-16-4-10-14 3-20zM5358 3521l4 27-14 10-16-2-8-14 4-14z"/><path fill="#EF9D93" d="M3091 2402l5 20-14 18-64 28-16-10-6-30 22-31 40-10z"/></g>
+<path fill="#5E0A0E" fill-opacity="0.34" filter="url(#medula_osea_311)" d="M4420 3235l-8 17-19 9-23-3-14-14 0-18 14-13 23-4 19 9zM3369 2656l-8 16-18 8-21-3-14-13 0-17 14-13 21-3 18 8zM4735 3285l-7 17-20 9-23-3-15-14 0-18 15-14 23-3 20 9zM5314 3447l-7 16-19 9-21-3-13-13 0-17 13-13 21-3 19 8zM5476 3816l-8 18-20 9-23-3-15-15 0-19 15-14 23-3 20 9zM3641 2614l-8 18-20 9-23-3-15-15 0-18 15-14 23-3 20 9zM3630 2798l-6 14-16 7-18-2-12-12 0-14 12-12 18-2 16 7zM4618 3275l-7 16-18 8-20-3-13-13 0-16 13-12 20-3 18 8zM3419 2729l-7 14-16 7-18-2-12-12 0-14 12-12 18-2 16 7zM4192 2895l-6 12-14 7-16-3-11-10 0-13 11-10 16-2 14 6zM5742 3733l-6 14-17 7-18-2-12-12 0-15 12-11 18-3 17 8zM3495 2635l-5 11-13 6-15-2-9-9 0-12 9-9 15-2 13 6zM3229 2666l-6 14-17 7-18-2-12-12 0-15 12-11 18-3 17 7zM4354 3230l-6 14-16 7-17-3-11-11 0-14 11-11 17-2 16 7zM3884 2814l-7 15-16 7-19-2-13-12 0-15 13-12 19-3 16 8zM4322 3026l-6 13-15 6-16-2-11-10 0-14 11-10 16-2 15 6zM5083 3465l-7 15-17 7-20-2-12-12 0-16 12-12 20-3 17 8zM5032 3574l-8 17-20 9-23-3-14-14 0-18 14-14 23-4 20 10zM5223 3504l-8 16-18 9-21-3-14-13 0-17 14-14 21-3 18 9zM5518 3765l-6 12-14 7-16-2-10-10 0-13 10-10 16-2 14 6zM4451 3119l-6 13-14 7-17-3-11-10 0-14 11-10 17-3 14 7zM4793 3421l-5 11-13 6-14-2-10-9 0-12 10-9 14-2 13 6zM3613 2861l-6 15-18 8-19-3-13-12 0-16 13-13 19-2 18 8zM3077 2413l-8 18-20 9-23-3-15-15 0-18 15-14 23-4 20 10zM3524 2677l-5 11-12 5-14-2-9-8 0-12 9-9 14-2 12 6zM4113 2872l-5 12-13 6-15-2-10-10 0-12 10-10 15-2 13 7zM4574 3151l-6 13-14 6-16-2-11-10 0-13 11-10 16-3 14 7zM3481 2575l-8 17-19 9-21-3-15-14 0-18 15-13 21-3 19 9zM3535 2796l-7 17-19 9-22-3-14-14 0-17 14-14 22-3 19 9zM5143 3623l-6 14-16 7-18-3-11-11 0-14 11-11 18-3 16 7zM4135 3059l-6 13-15 7-18-2-11-11 0-14 11-11 18-3 15 7zM5626 3668l-8 15-18 9-20-3-14-13 0-17 14-12 20-3 18 8zM3791 2965l-5 11-12 6-15-2-9-9 0-12 9-8 15-2 12 5zM3847 2975l-5 11-13 6-14-2-9-9 0-12 9-9 14-2 13 6zM4133 3141l-8 17-19 9-22-4-14-13 0-18 14-13 22-3 19 9zM5568 3824l-5 11-12 6-15-2-9-9 0-12 9-9 15-2 12 6zM3934 2809l-5 12-15 7-17-2-10-10 0-14 10-10 17-3 15 7zM4227 3192l-6 14-16 7-17-3-12-11 0-14 12-11 17-3 16 7zM5652 3758l-6 14-16 7-19-2-11-12 0-14 11-12 19-2 16 7zM4454 3039l-7 15-17 8-20-3-12-12 0-16 12-13 20-2 17 8zM4335 2964l-5 12-14 7-17-2-10-11 0-13 10-10 17-2 14 6zM4146 2931l-4 10-12 6-14-2-9-9 0-11 9-9 14-2 12 6zM5427 3598l-8 17-19 9-22-4-14-13 0-18 14-14 22-3 19 9zM3812 2775l-5 10-12 6-14-2-9-9 0-11 9-9 14-2 12 6z"/>
+<path fill="#FFB9A6" fill-opacity="0.42" filter="url(#medula_osea_312)" d="M3184 2447l-6 13-16 8-18-3-11-11 0-14 11-12 18-2 16 7zM3937 2874l-7 15-18 9-20-3-14-13 0-17 14-12 20-3 18 8zM4103 2965l-7 16-19 9-21-3-14-13 0-18 14-13 21-3 19 8zM3998 3007l-7 16-17 8-20-3-14-13 0-16 14-12 20-3 17 8zM4448 3285l-5 11-12 5-14-2-8-8 0-11 8-9 14-2 12 6zM5244 3629l-7 17-20 8-21-3-15-13 0-18 15-14 21-3 20 9zM4704 3392l-8 17-20 10-23-4-15-14 0-19 15-14 23-3 20 9zM3456 2674l-8 17-20 9-23-3-14-14 0-19 14-14 23-3 20 9zM4664 3152l-8 18-21 10-23-4-15-14 0-19 15-15 23-3 21 9zM4062 3095l-7 16-18 9-20-3-14-13 0-17 14-13 20-3 18 9zM5868 3800l-6 13-16 7-17-2-11-11 0-14 11-11 17-2 16 7zM5344 3575l-7 15-17 8-20-3-13-12 0-16 13-12 20-2 17 8zM5182 3424l-6 12-14 7-16-2-11-11 0-13 11-10 16-2 14 6zM4956 3289l-5 10-12 6-13-2-9-9 0-11 9-8 13-2 12 5zM4319 3138l-6 14-15 7-18-3-11-11 0-14 11-11 18-2 15 7zM4840 3290l-7 17-19 8-21-3-14-13 0-17 14-13 21-3 19 8zM5154 3375l-7 16-18 8-20-3-13-12 0-17 13-12 20-3 18 8zM4555 3223l-7 14-17 8-18-3-13-12 0-15 13-12 18-3 17 8zM3678 2756l-5 11-13 5-14-2-9-9 0-11 9-9 14-2 13 6zM4870 3443l-8 17-19 9-22-3-15-14 0-18 15-14 22-3 19 9zM5299 3646l-6 13-15 7-17-2-12-11 0-14 12-11 17-2 15 7zM4931 3451l-5 12-14 6-16-2-10-10 0-13 10-9 16-3 14 7zM3016 2549l-5 10-12 6-14-2-9-9 0-11 9-9 14-2 12 6zM4864 3358l-5 13-14 6-17-2-10-10 0-13 10-10 17-3 14 7zM3143 2401l-5 12-13 6-16-2-10-10 0-12 10-10 16-2 13 6zM3933 2966l-7 16-19 9-21-3-13-13 0-17 13-13 21-3 19 8zM4983 3517l-8 18-20 9-22-3-15-14 0-19 15-14 22-3 20 9zM3713 2803l-6 13-15 7-18-2-11-11 0-14 11-11 18-2 15 7zM5758 3829l-6 13-15 7-17-2-11-11 0-14 11-10 17-3 15 7zM4440 3188l-5 12-13 6-15-2-9-10 0-12 9-9 15-2 13 6zM4995 3404l-7 16-19 9-21-3-14-13 0-17 14-13 21-3 19 8zM5554 3686l-6 14-17 8-19-3-13-12 0-15 13-12 19-3 17 8zM5114 3565l-5 13-14 6-16-2-11-10 0-13 11-10 16-2 14 6zM3730 2692l-8 18-21 9-23-3-15-15 0-19 15-14 23-3 21 9zM3703 2873l-6 13-15 7-17-3-11-10 0-14 11-10 17-3 15 7zM4374 3138l-6 13-16 8-18-3-11-11 0-14 11-11 18-3 16 7zM4463 3247l-5 11-12 5-14-2-9-8 0-12 9-9 14-1 12 5zM3419 2556l-6 14-16 7-18-2-12-11 0-15 12-11 18-3 16 8zM3852 2876l-5 11-13 6-14-2-10-9 0-12 10-9 14-2 13 6zM3316 2573l-7 15-18 8-19-3-14-12 0-16 14-13 19-3 18 8zM5696 3823l-4 10-12 6-14-2-9-9 0-11 9-8 14-2 12 5zM5020 3481l-6 12-13 6-15-2-10-10 0-12 10-10 15-2 13 6zM5692 3696l-8 16-18 9-21-3-13-13 0-17 13-13 21-3 18 9zM3878 2925l-6 11-13 6-15-2-10-9 0-12 10-10 15-2 13 6z"/>
+<path fill="none" stroke="#7A0C10" stroke-width="20" stroke-opacity="0.75" stroke-linecap="round" d="M3137 2547l327 103 80 31 79 36 82 48 79 57 156 123 80 58 83 50 88 40 92 32 188 58 92 32 89 39 84 48 80 55 157 118 80 55 84 49 87 42 90 37 366 133"/>
+<path fill="none" stroke="#7A0C10" stroke-width="12" stroke-opacity="0.7" stroke-linecap="round" d="M3623 2717l80 91 34 45 19 35 32 69M4103 3053l116 4 53-3 37-8 70-22M4652 3254l81 88 34 43 21 33 33 66M5137 3579l115 4 54-2 37-8 69-23"/>
+</g>
+<use href="#medula_osea_309" fill="none" stroke="#560A0D" stroke-width="11"/>
+</g>
+</svg>

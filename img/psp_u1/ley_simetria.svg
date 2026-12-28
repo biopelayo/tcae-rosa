@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<!-- Tres parejas enfrentadas, con la misma separación entre las seis piezas -->
+<defs>
+
+</defs>
+<path d="M105.0,130 H47.0 V470 H105.0" fill="none" stroke="#56489B" stroke-width="26" stroke-linejoin="miter"/>
+<path d="M159.8,130 H217.8 V470 H159.8" fill="none" stroke="#56489B" stroke-width="26" stroke-linejoin="miter"/>
+<path d="M359.6,130 C331.85,130 322.6,152 322.6,192 V244.0 C322.6,280.0 311.5,300.0 285.6,300.0 C311.5,300.0 322.6,320.0 322.6,356.0 V408 C322.6,448 331.85,470 359.6,470" fill="none" stroke="#56489B" stroke-width="26" stroke-linejoin="miter"/>
+<path d="M414.4,130 C442.15,130 451.4,152 451.4,192 V244.0 C451.4,280.0 462.5,300.0 488.4,300.0 C462.5,300.0 451.4,320.0 451.4,356.0 V408 C451.4,448 442.15,470 414.4,470" fill="none" stroke="#56489B" stroke-width="26" stroke-linejoin="miter"/>
+<path d="M618.2,130 C535.7,228 535.7,372 618.2,470" fill="none" stroke="#56489B" stroke-width="26" stroke-linejoin="miter"/>
+<path d="M691.0,130 C773.5,228 773.5,372 691.0,470" fill="none" stroke="#56489B" stroke-width="26" stroke-linejoin="miter"/>
+</svg>

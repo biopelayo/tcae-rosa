@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="#24323A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- la misma pirámide con la franja 1 (contando desde la base) en su color; las demás, en gris -->
+  <path d="M18 284 L382 284 L353.1 241.5 L46.9 241.5 Z" fill="#FFB5DA" stroke-width="3"/>
+  <path d="M80.3 241.5 V284" stroke-width="2.5"/>
+  <path d="M128.2 241.5 V284" stroke-width="2.5"/>
+  <path d="M176.1 241.5 V284" stroke-width="2.5"/>
+  <path d="M223.9 241.5 V284" stroke-width="2.5"/>
+  <path d="M271.8 241.5 V284" stroke-width="2.5"/>
+  <path d="M319.7 241.5 V284" stroke-width="2.5"/>
+  <path d="M46.9 241.5 L353.1 241.5 L324.2 198.9 L75.8 198.9 Z" fill="#EEF2F1" stroke-width="3"/>
+  <path d="M116.8 198.9 V241.5" stroke-width="2.5"/>
+  <path d="M172.3 198.9 V241.5" stroke-width="2.5"/>
+  <path d="M227.7 198.9 V241.5" stroke-width="2.5"/>
+  <path d="M283.2 198.9 V241.5" stroke-width="2.5"/>
+  <path d="M75.8 198.9 L324.2 198.9 L295.3 156.4 L104.7 156.4 Z" fill="#EEF2F1" stroke-width="3"/>
+  <path d="M163.4 156.4 V198.9" stroke-width="2.5"/>
+  <path d="M236.6 156.4 V198.9" stroke-width="2.5"/>
+  <path d="M104.7 156.4 L295.3 156.4 L266.4 113.8 L133.6 113.8 Z" fill="#EEF2F1" stroke-width="3"/>
+  <path d="M173 113.8 V156.4" stroke-width="2.5"/>
+  <path d="M227 113.8 V156.4" stroke-width="2.5"/>
+  <path d="M133.6 113.8 L266.4 113.8 L237.6 71.3 L162.4 71.3 Z" fill="#EEF2F1" stroke-width="3"/>
+  <path d="M200 71.3 V113.8" stroke-width="2.5"/>
+  <path d="M162.4 71.3 L237.6 71.3 L200 16 Z" fill="#EEF2F1" stroke-width="3"/>
+</svg>

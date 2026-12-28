@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="#24323A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- radios que salen del centro, uno por cada hora del reloj -->
+  <g stroke-width="1.8">
+    <path d="M200 107.2 L200 13.9"/>
+    <path d="M227.2 112.9 L286.4 32.2"/>
+    <path d="M247.1 128.6 L349.6 82"/>
+    <path d="M254.4 150 L372.8 150"/>
+    <path d="M247.1 171.4 L349.6 218"/>
+    <path d="M227.2 187.1 L286.4 267.8"/>
+    <path d="M200 192.8 L200 286.1"/>
+    <path d="M172.8 187.1 L113.6 267.8"/>
+    <path d="M152.9 171.4 L50.4 218"/>
+    <path d="M145.6 150 L27.2 150"/>
+    <path d="M152.9 128.6 L50.4 82"/>
+    <path d="M172.8 112.9 L113.6 32.2"/>
+  </g>
+  <!-- tres anillos poligonales concéntricos -->
+  <path d="M200 94.6 L235.2 102 L261 122.3 L270.4 150 L261 177.7 L235.2 198 L200 205.4 L164.8 198 L139 177.7 L129.6 150 L139 122.3 L164.8 102 Z" stroke-width="2.5"/>
+  <path d="M200 59.3 L257.6 71.4 L299.8 104.6 L315.2 150 L299.8 195.4 L257.6 228.6 L200 240.7 L142.4 228.6 L100.2 195.4 L84.8 150 L100.2 104.6 L142.4 71.4 Z" stroke-width="2.5"/>
+  <path d="M200 24 L280 40.9 L338.6 87 L360 150 L338.6 213 L280 259.1 L200 276 L120 259.1 L61.4 213 L40 150 L61.4 87 L120 40.9 Z" stroke-width="2.5"/>
+  <!-- paciente encamado con gotero, en el centro -->
+  <g transform="translate(153.1 122.6) scale(0.46)" stroke-width="5.435">
+    <!-- gotero: pie, palo, dos ganchos y bolsa -->
+    <path d="M6 119 H30 M18 119 V10"/>
+    <path d="M6 17 V13 Q6 8 11 8 H25 Q30 8 30 13 V17"/>
+    <rect x="23" y="17" width="14" height="24" rx="4" fill="#CFE3F5"/>
+    <!-- cama: cabecero, piecero, bastidor y ruedas -->
+    <rect x="44" y="28" width="8" height="79" rx="3" fill="#EEF2F1"/>
+    <rect x="188" y="62" width="8" height="45" rx="3" fill="#EEF2F1"/>
+    <rect x="52" y="92" width="136" height="9" fill="#C9D3D0"/>
+    <circle cx="48" cy="113" r="6" fill="#EEF2F1"/>
+    <circle cx="192" cy="113" r="6" fill="#EEF2F1"/>
+    <!-- colchón con el respaldo levantado -->
+    <path d="M57 45 L104 92 H188 V78 H109.8 L66.9 35.1 Z" fill="#D8F3DC"/>
+    <!-- paciente: cuerpo tapado y cabeza -->
+    <path d="M91.7 50 L112.7 71 H178" stroke-width="24.870"/>
+    <path d="M91.7 50 L112.7 71 H178" stroke="#52B788" stroke-width="14.000"/>
+    <circle cx="84" cy="38" r="10" fill="#FFFFFF"/>
+    <!-- brazo sobre la cama y tubo del gotero, que llega al brazo -->
+    <path d="M96 57 L103 74 L126 77" stroke-width="16.870"/>
+    <path d="M96 57 L103 74 L126 77" stroke="#FFFFFF" stroke-width="6"/>
+    <path d="M30 41 V56 C30 74 58 82 74 80 C86 79 94 78 104 75" stroke-width="4.348"/>
+    <circle cx="104" cy="75" r="6.957" fill="#24323A" stroke="none"/>
+  </g>
+  <!-- trece puestos: 2 en el anillo interior, 5 en el medio y 6 en el exterior -->
+  <rect x="244" y="112.8" width="34" height="19" rx="6" fill="#FFE94D" stroke-width="2.5"/>
+  <rect x="112.6" y="140.5" width="34" height="19" rx="6" fill="#FFE94D" stroke-width="2.5"/>
+  <rect x="183" y="49.8" width="34" height="19" rx="6" fill="#A9D67F" stroke-width="2.5"/>
+  <rect x="282.8" y="185.9" width="34" height="19" rx="6" fill="#A9D67F" stroke-width="2.5"/>
+  <rect x="183" y="231.2" width="34" height="19" rx="6" fill="#A9D67F" stroke-width="2.5"/>
+  <rect x="83.2" y="185.9" width="34" height="19" rx="6" fill="#A9D67F" stroke-width="2.5"/>
+  <rect x="83.2" y="95.1" width="34" height="19" rx="6" fill="#A9D67F" stroke-width="2.5"/>
+  <rect x="263" y="31.4" width="34" height="19" rx="6" fill="#62C0B2" stroke-width="2.5"/>
+  <rect x="321.6" y="77.5" width="34" height="19" rx="6" fill="#62C0B2" stroke-width="2.5"/>
+  <rect x="343" y="140.5" width="34" height="19" rx="6" fill="#62C0B2" stroke-width="2.5"/>
+  <rect x="263" y="249.6" width="34" height="19" rx="6" fill="#62C0B2" stroke-width="2.5"/>
+  <rect x="103" y="249.6" width="34" height="19" rx="6" fill="#62C0B2" stroke-width="2.5"/>
+  <rect x="103" y="31.4" width="34" height="19" rx="6" fill="#62C0B2" stroke-width="2.5"/>
+</svg>

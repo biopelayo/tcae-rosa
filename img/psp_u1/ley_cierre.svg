@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<!-- Círculo y triángulo con trozos que faltan -->
+<defs>
+
+</defs>
+<path d="M235.7,152.6 A156,156 0 0 1 352.5,282.3" fill="none" stroke="#56489B" stroke-width="26"/>
+<path d="M349.4,341.7 A156,156 0 0 1 208.9,459.6" fill="none" stroke="#56489B" stroke-width="26"/>
+<path d="M134.5,446.5 A156,156 0 0 1 43.5,325.7" fill="none" stroke="#56489B" stroke-width="26"/>
+<path d="M49.6,255.8 A156,156 0 0 1 170.9,150.4" fill="none" stroke="#56489B" stroke-width="26"/>
+<path d="M527.1,254.0 L584.0,146.0 L631.4,236.0" fill="none" stroke="#56489B" stroke-width="26" stroke-linejoin="miter"/>
+<path d="M685.1,338.0 L742.0,446.0 L609.3,446.0" fill="none" stroke="#56489B" stroke-width="26" stroke-linejoin="miter"/>
+<path d="M520.8,446.0 L426.0,446.0 L479.7,344.0" fill="none" stroke="#56489B" stroke-width="26" stroke-linejoin="miter"/>
+</svg>
