@@ -401,81 +401,36 @@ button {
 
 /* ---------- Inicio ---------- */
 
-.saludo {
-  padding: calc(22px + env(safe-area-inset-top)) 0 18px;
+.banda.portada {
+  padding: calc(24px + env(safe-area-inset-top)) 0 24px;
 }
 
-.saludo .columna {
+.portada .columna {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 16px;
 }
 
-/* La rosa ocupa el centro de su lienzo: se amplía y se recorta para que llene la casilla. */
-.rosa {
-  position: relative;
+.marca {
   flex: none;
-  width: 68px;
-  height: 68px;
-  overflow: hidden;
+  width: 64px;
+  height: 64px;
 }
 
-.rosa img {
-  position: absolute;
-  top: -33.6%;
-  left: -37.7%;
-  width: 175.3%;
-  max-width: none;
-  height: 175.3%;
-}
-
-.saludo h1 {
+.portada h1 {
   font-size: var(--t-1);
+  line-height: 1.1;
   letter-spacing: -0.02em;
 }
 
-.saludo-sub {
-  color: var(--texto-2);
+.portada-sub {
+  margin-top: 4px;
+  color: #FFFFFF;
 }
 
-.marcador {
+.guia {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  border: 1.5px solid var(--linea);
-  border-radius: var(--radio-g);
-}
-
-/* Icono y cifra en una línea y el rótulo debajo, a todo el ancho de su mitad: así no se parte ni en 320 px. */
-.marcador-dato {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  align-items: center;
-  gap: 2px 8px;
-  padding: 12px 14px;
-  line-height: 1.2;
-}
-
-.marcador-dato + .marcador-dato {
-  box-shadow: inset 1px 0 0 var(--linea);
-}
-
-.marcador-dato .icono {
-  width: 26px;
-  height: 26px;
-  color: var(--mod);
-}
-
-.marcador-dato strong {
-  font-size: var(--t-2);
-  font-weight: 800;
-  line-height: 1.1;
-  font-variant-numeric: tabular-nums;
-}
-
-.marcador-texto {
-  grid-column: 1 / -1;
-  font-size: var(--t-meta);
-  color: var(--texto-2);
+  margin-top: 18px;
 }
 
 .seguir {
@@ -1836,7 +1791,7 @@ a.accion:active {
     box-shadow: -1px 0 0 var(--linea), 1px 0 0 var(--linea);
   }
 
-  .saludo {
+  .banda.portada {
     padding-top: 36px;
   }
 }

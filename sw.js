@@ -1,7 +1,7 @@
 // sw.js: service worker de TCAE · Repaso.
 //
 // Tres cachés:
-//   armazón  HTML, CSS, JS, manifiesto, iconos y la identidad (rosa y emblemas). Primero la caché.
+//   armazón  HTML, CSS, JS, manifiesto, iconos y la identidad (marca y emblemas). Primero la caché.
 //            Se renueva al cambiar VERSION.
 //   datos    datos/*.json e img/*. Se sirve lo guardado y se revalida por detrás.
 //   docs     PDF de docs/. Solo se guardan cuando se abren; con conexión se pide siempre el último.
@@ -11,7 +11,7 @@
 // Todo lo que esté en ARMAZON tiene que existir: si falta un fichero, el service worker no se instala
 // (construir_sitio.py lo comprueba).
 
-const VERSION = 'v5';
+const VERSION = 'v6';
 
 const CACHE_ARMAZON = `tcae-armazon-${VERSION}`;
 const CACHE_DATOS = 'tcae-datos';
@@ -31,7 +31,7 @@ const ARMAZON = [
   'iconos/icono-512.png',
   'iconos/icono-maskable-512.png',
   'iconos/apple-touch-icon.png',
-  'identidad/rosa.svg',
+  'identidad/marca.svg',
   'identidad/emblema_hig.svg',
   'identidad/emblema_tbe.svg',
   'identidad/emblema_tao.svg',

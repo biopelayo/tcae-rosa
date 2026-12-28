@@ -16,7 +16,6 @@ import {
   cargarUnidad,
   colorDePantalla,
   cuentaDe,
-  diasDeRacha,
   el,
   emblema,
   enlaceAtras,
@@ -30,7 +29,6 @@ import {
   plural,
   porcentaje,
   posiciones,
-  practicadoHoy,
   progresoGuardado,
   raiz,
   resumen,
@@ -213,19 +211,6 @@ function formaDelExamen(modulo, cuantas) {
 // Inicio
 // ---------------------------------------------------------------------------
 
-function marcador() {
-  const dias = diasDeRacha();
-  const hoy = practicadoHoy();
-  const dato = (dibujo, numero, texto) =>
-    el('p', { class: 'marcador-dato' }, icono(dibujo), el('strong', {}, String(numero)), el('span', { class: 'marcador-texto' }, ` ${texto}`));
-  return el(
-    'div',
-    { class: 'marcador' },
-    dato('calendario', dias, dias === 1 ? 'día de racha' : 'días de racha'),
-    dato('hoy', hoy, hoy === 1 ? 'pregunta hoy' : 'preguntas hoy'),
-  );
-}
-
 function botonSeguir(indice) {
   const ultima = almacen.datos.ultima;
   const ref = ultima && indice.unidades.get(ultima.unidad);
@@ -291,24 +276,24 @@ function pantallaInicio(indice, miTurno) {
   const sinProgreso = Object.keys(almacen.datos.items).length === 0;
   const cabecera = el(
     'header',
-    { class: 'saludo' },
+    { class: 'banda portada' },
     el(
       'div',
       { class: 'columna' },
-      el('span', { class: 'rosa', 'aria-hidden': 'true' }, el('img', { src: 'identidad/rosa.svg', alt: '', width: '120', height: '120' })),
-      el('div', {}, el('h1', { tabindex: '-1', 'data-foco': true }, 'Hola, Rosa'), el('p', { class: 'saludo-sub' }, 'Tu repaso de TCAE')),
+      el('img', { class: 'marca', src: 'identidad/marca.svg', alt: '', width: '64', height: '64' }),
+      el('div', {}, el('h1', { tabindex: '-1', 'data-foco': true }, 'Repaso TCAE'), el('p', { class: 'portada-sub' }, 'Cuidados Auxiliares de Enfermería')),
     ),
   );
   const cuerpo = el(
     'main',
     { class: 'columna pantalla' },
-    marcador(),
     botonSeguir(indice),
     indice.modulos.length > 0
       ? [
-          el('h2', { class: 'seccion' }, 'Tus módulos'),
+          el('h2', { class: 'seccion' }, 'Módulos'),
           sinProgreso ? el('p', { class: 'ayuda' }, 'Elige un módulo para empezar a practicar.') : null,
           el('ul', { class: 'tarjetas' }, indice.modulos.map((modulo) => tarjetaModulo(modulo, guardado, miTurno))),
+          el('div', { class: 'guia' }, enlaceDocumento('docs/guia.pdf', 'doc', 'Cómo se usa esta app')),
         ]
       : el('p', { class: 'ayuda' }, 'Todavía no hay contenido.'),
     pieInicio(),
@@ -634,7 +619,7 @@ function bloqueBorrar() {
       el(
         'div',
         { class: 'confirmar', role: 'group', 'aria-label': 'Confirmar el borrado' },
-        el('p', {}, '¿Borrar todo tu progreso? Se olvida lo que ya te sabes, tus fallos y la racha. No se puede deshacer.'),
+        el('p', {}, '¿Borrar todo tu progreso? Se olvida lo que ya te sabes y tus fallos. No se puede deshacer.'),
         el('div', { class: 'confirmar-botones' }, cancelar, confirmar),
       ),
     );
@@ -756,7 +741,7 @@ window.addEventListener('appinstalled', () => {
 });
 
 document.addEventListener('visibilitychange', () => {
-  // Al volver a la app otro día, la racha y las preguntas de hoy se ponen al día.
+  // Al volver a la app otro día, el inicio se pone al día.
   if (!document.hidden && document.body.dataset.pantalla === 'inicio' && fechaPintada !== fechaLocal()) pintar();
 });
 
