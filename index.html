@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>TCAE · Repaso</title>
+  <meta name="description" content="Repaso de TCAE con test, imágenes y preguntas. Funciona sin conexión.">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="only light">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="TCAE">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="iconos/icono.svg" type="image/svg+xml">
+  <link rel="icon" href="iconos/icono-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="modulepreload" href="nucleo.js">
+  <link rel="modulepreload" href="sesion.js">
+  <link rel="modulepreload" href="repaso.js">
+  <script type="module" src="app.js"></script>
+</head>
+<body data-pantalla="cargando">
+  <!--
+  CONTRATO DE DISEÑO (segunda ronda)
+  TESIS: la app de repaso de Rosa. Cada módulo tiene su color y su emblema; la tarea manda y la marca
+  (la rosa, el color del módulo) vive en los detalles.
+  MUNDO: fondo blanco; el color del módulo en la banda de cabecera, los anillos y los botones; coral solo
+  en errores y avisos; verde para lo correcto; letra redondeada del sistema; ni modo oscuro ni emojis.
+  HISTORIA: abre, ve su racha y lo de hoy, sigue donde lo dejó o elige módulo y unidad, practica por tipo
+  de pregunta o hace un examen de prueba con la forma del de verdad.
+  PRIMERA PANTALLA: la rosa y el saludo, racha y preguntas de hoy, «Seguir donde lo dejaste» y una tarjeta
+  por módulo con emblema, anillo de progreso y lo que queda por aprender.
+  REGLAS: texto de 16 px o más, objetivos táctiles de 48 px o más, contraste AA, nada se dice solo con color.
+  FIN: sin revisar no está terminado. Cierra con las capturas miradas (pruebas/capturas.mjs).
+  -->
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-atras" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-adelante" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-bien" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-mal" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+    <symbol id="i-duda" viewBox="0 0 24 24"><path d="M6 12h12"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"/></symbol>
+    <symbol id="i-diapos" viewBox="0 0 24 24"><path d="M3 5h18M5 5v10h14V5M12 15v4M8.5 19.5h7M9 11.5l2.2-2.2 1.8 1.8L15.5 8.5"/></symbol>
+    <symbol id="i-libro" viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></symbol>
+    <symbol id="i-ampliar" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+    <symbol id="i-test" viewBox="0 0 24 24"><path d="M3.5 7.2l2 2L9 5.5M3.5 15.7l2 2L9 14M12.5 7.5H20.5M12.5 16H20.5"/></symbol>
+    <symbol id="i-visu" viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 16l4.5-4.5 3.5 3.5 2.5-2.5L20 18"/><circle cx="15.5" cy="9.5" r="1.4"/></symbol>
+    <symbol id="i-cortas" viewBox="0 0 24 24"><path d="M5 5h14v10.5h-7.5L7.5 19v-3.5H5zM8.5 9h7M8.5 12h4"/></symbol>
+    <symbol id="i-desarrollo" viewBox="0 0 24 24"><path d="M4 6h11M4 11h7M4 16h5M13 19.5l.7-3.3 6-6 2.6 2.6-6 6z"/></symbol>
+    <symbol id="i-examen" viewBox="0 0 24 24"><path d="M8.5 5H6v15.5h12V5h-2.5M9 3.5h6v3H9zM9 13.2l2.2 2.2 3.8-4.4"/></symbol>
+    <symbol id="i-fallos" viewBox="0 0 24 24"><path d="M5 11.5a7 7 0 0 1 12.4-3.9L19 9.5M19.5 4.5v5h-5M19 12.5a7 7 0 0 1-12.4 3.9L5 14.5M4.5 19.5v-5h5"/></symbol>
+    <symbol id="i-calendario" viewBox="0 0 24 24"><path d="M5 6h14v13.5H5zM5 10.5h14M9 4v3.5M15 4v3.5M9.2 15l1.9 1.9 3.7-3.9"/></symbol>
+    <symbol id="i-hoy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.3 12.3l2.5 2.5 4.9-5.2"/></symbol>
+  </svg>
+
+  <div id="app">
+    <p class="cargando">Cargando…</p>
+  </div>
+
+  <noscript>
+    <p class="sin-js">Esta app necesita JavaScript para funcionar. Actívalo en el navegador y vuelve a cargar la página.</p>
+  </noscript>
+</body>
+</html>

@@ -1,0 +1,1257 @@
+{
+  "version": 1,
+  "modulos": [
+    {
+      "id": "hig",
+      "nombre": "Higiene del medio hospitalario",
+      "corto": "Higiene",
+      "color": [
+        "#2D6A4F",
+        "#52B788",
+        "#95D5B2",
+        "#D8F3DC",
+        "#F1FAF4"
+      ],
+      "emblema": "identidad/emblema_hig.svg",
+      "examen": [
+        "desarrollo",
+        "cortas",
+        "visu"
+      ],
+      "simulacros": {
+        "simulacros": "docs/hig_simulacros.pdf",
+        "soluciones": "docs/hig_soluciones.pdf",
+        "ampliacion": "docs/hig_ampliacion.pdf"
+      },
+      "unidades": [
+        {
+          "id": "hig_u1",
+          "num": 1,
+          "titulo": "La unidad del paciente y la cama hospitalaria",
+          "datos": "datos/hig_u1.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 25,
+            "cortas": 55,
+            "desarrollo": 13
+          },
+          "apuntes": "docs/hig_u1_apuntes.pdf",
+          "deck": "docs/hig_u1_deck.pdf"
+        },
+        {
+          "id": "hig_u2",
+          "num": 2,
+          "titulo": "Prevención y control de infecciones",
+          "datos": "datos/hig_u2.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 10,
+            "cortas": 64,
+            "desarrollo": 13
+          },
+          "apuntes": "docs/hig_u2_apuntes.pdf",
+          "deck": "docs/hig_u2_deck.pdf"
+        },
+        {
+          "id": "hig_u3",
+          "num": 3,
+          "titulo": "Las precauciones y el aislamiento",
+          "datos": "datos/hig_u3.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 7,
+            "cortas": 79,
+            "desarrollo": 13
+          },
+          "apuntes": "docs/hig_u3_apuntes.pdf",
+          "deck": "docs/hig_u3_deck.pdf"
+        },
+        {
+          "id": "hig_u4",
+          "num": 4,
+          "titulo": "Materiales e instrumental. El carro de curas",
+          "datos": "datos/hig_u4.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 62,
+            "cortas": 55,
+            "desarrollo": 13
+          },
+          "apuntes": "docs/hig_u4_apuntes.pdf",
+          "deck": "docs/hig_u4_deck.pdf"
+        },
+        {
+          "id": "hig_u5",
+          "num": 5,
+          "titulo": "Limpieza. Procedimientos relacionados",
+          "datos": "datos/hig_u5.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 7,
+            "cortas": 60,
+            "desarrollo": 11
+          },
+          "apuntes": "docs/hig_u5_apuntes.pdf",
+          "deck": "docs/hig_u5_deck.pdf"
+        },
+        {
+          "id": "hig_u6",
+          "num": 6,
+          "titulo": "Desinfección. Procedimientos relacionados",
+          "datos": "datos/hig_u6.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 7,
+            "cortas": 55,
+            "desarrollo": 10
+          },
+          "apuntes": "docs/hig_u6_apuntes.pdf",
+          "deck": "docs/hig_u6_deck.pdf"
+        },
+        {
+          "id": "hig_u7",
+          "num": 7,
+          "titulo": "Esterilización. Procedimientos relacionados",
+          "datos": "datos/hig_u7.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 18,
+            "cortas": 74,
+            "desarrollo": 10
+          },
+          "apuntes": "docs/hig_u7_apuntes.pdf",
+          "deck": "docs/hig_u7_deck.pdf"
+        },
+        {
+          "id": "hig_u8",
+          "num": 8,
+          "titulo": "Central de esterilización",
+          "datos": "datos/hig_u8.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 8,
+            "cortas": 75,
+            "desarrollo": 11
+          },
+          "apuntes": "docs/hig_u8_apuntes.pdf",
+          "deck": "docs/hig_u8_deck.pdf"
+        },
+        {
+          "id": "hig_u9",
+          "num": 9,
+          "titulo": "Muestras biológicas: recogida y transporte",
+          "datos": "datos/hig_u9.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 16,
+            "cortas": 71,
+            "desarrollo": 12
+          },
+          "apuntes": "docs/hig_u9_apuntes.pdf",
+          "deck": "docs/hig_u9_deck.pdf"
+        },
+        {
+          "id": "hig_u10",
+          "num": 10,
+          "titulo": "Los residuos sanitarios y su gestión",
+          "datos": "datos/hig_u10.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 30,
+            "cortas": 72,
+            "desarrollo": 10
+          },
+          "apuntes": "docs/hig_u10_apuntes.pdf",
+          "deck": "docs/hig_u10_deck.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tbe",
+      "nombre": "Técnicas básicas de enfermería",
+      "corto": "Técnicas básicas",
+      "color": [
+        "#2F5D8C",
+        "#6C9BD1",
+        "#A9C6E8",
+        "#DCE8F5",
+        "#F3F7FC"
+      ],
+      "emblema": "identidad/emblema_tbe.svg",
+      "examen": [
+        "desarrollo",
+        "cortas",
+        "visu"
+      ],
+      "simulacros": {
+        "simulacros": "docs/tbe_simulacros.pdf",
+        "soluciones": "docs/tbe_soluciones.pdf"
+      },
+      "unidades": [
+        {
+          "id": "tbe_u1",
+          "num": 1,
+          "titulo": "El técnico en cuidados auxiliares de enfermería",
+          "datos": "datos/tbe_u1.json",
+          "cuenta": {
+            "test": 68,
+            "visu": 9,
+            "cortas": 66,
+            "desarrollo": 13
+          },
+          "apuntes": "docs/tbe_u1_apuntes.pdf",
+          "deck": "docs/tbe_u1_deck.pdf"
+        },
+        {
+          "id": "tbe_u2",
+          "num": 2,
+          "titulo": "Aproximación a la biología humana",
+          "datos": "datos/tbe_u2.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 54,
+            "cortas": 63,
+            "desarrollo": 13
+          },
+          "apuntes": "docs/tbe_u2_apuntes.pdf",
+          "deck": "docs/tbe_u2_deck.pdf"
+        },
+        {
+          "id": "tbe_u3",
+          "num": 3,
+          "titulo": "La piel y sus cuidados",
+          "datos": "datos/tbe_u3.json",
+          "cuenta": {
+            "test": 91,
+            "visu": 29,
+            "cortas": 71,
+            "desarrollo": 16
+          },
+          "apuntes": "docs/tbe_u3_apuntes.pdf",
+          "deck": "docs/tbe_u3_deck.pdf"
+        },
+        {
+          "id": "tbe_u4",
+          "num": 4,
+          "titulo": "El aparato locomotor y la movilización",
+          "datos": "datos/tbe_u4.json",
+          "cuenta": {
+            "test": 91,
+            "visu": 74,
+            "cortas": 96,
+            "desarrollo": 17
+          },
+          "apuntes": "docs/tbe_u4_apuntes.pdf",
+          "deck": "docs/tbe_u4_deck.pdf"
+        },
+        {
+          "id": "tbe_u5",
+          "num": 5,
+          "titulo": "Las úlceras cutáneas crónicas",
+          "datos": "datos/tbe_u5.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 23,
+            "cortas": 74,
+            "desarrollo": 10
+          },
+          "apuntes": "docs/tbe_u5_apuntes.pdf",
+          "deck": "docs/tbe_u5_deck.pdf"
+        },
+        {
+          "id": "tbe_u6",
+          "num": 6,
+          "titulo": "El aparato cardiovascular",
+          "datos": "datos/tbe_u6.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 43,
+            "cortas": 66,
+            "desarrollo": 10
+          },
+          "apuntes": "docs/tbe_u6_apuntes.pdf",
+          "deck": "docs/tbe_u6_deck.pdf"
+        },
+        {
+          "id": "tbe_u7",
+          "num": 7,
+          "titulo": "Las constantes vitales",
+          "datos": "datos/tbe_u7.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 27,
+            "cortas": 75,
+            "desarrollo": 10
+          },
+          "apuntes": "docs/tbe_u7_apuntes.pdf",
+          "deck": "docs/tbe_u7_deck.pdf"
+        },
+        {
+          "id": "tbe_u8",
+          "num": 8,
+          "titulo": "El registro del TCAE y la gráfica del paciente",
+          "datos": "datos/tbe_u8.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 11,
+            "cortas": 66,
+            "desarrollo": 10
+          },
+          "apuntes": "docs/tbe_u8_apuntes.pdf",
+          "deck": "docs/tbe_u8_deck.pdf"
+        },
+        {
+          "id": "tbe_u9",
+          "num": 9,
+          "titulo": "Sistema neuroendocrino y órganos de los sentidos",
+          "datos": "datos/tbe_u9.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 29,
+            "cortas": 75,
+            "desarrollo": 10
+          },
+          "apuntes": "docs/tbe_u9_apuntes.pdf",
+          "deck": "docs/tbe_u9_deck.pdf"
+        },
+        {
+          "id": "tbe_u10",
+          "num": 10,
+          "titulo": "El aparato respiratorio",
+          "datos": "datos/tbe_u10.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 32,
+            "cortas": 66,
+            "desarrollo": 10
+          },
+          "apuntes": "docs/tbe_u10_apuntes.pdf",
+          "deck": "docs/tbe_u10_deck.pdf"
+        },
+        {
+          "id": "tbe_u11",
+          "num": 11,
+          "titulo": "Cuidados del aparato respiratorio",
+          "datos": "datos/tbe_u11.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 32,
+            "cortas": 75,
+            "desarrollo": 12
+          },
+          "apuntes": "docs/tbe_u11_apuntes.pdf",
+          "deck": "docs/tbe_u11_deck.pdf"
+        },
+        {
+          "id": "tbe_u12",
+          "num": 12,
+          "titulo": "El aparato digestivo",
+          "datos": "datos/tbe_u12.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 48,
+            "cortas": 75,
+            "desarrollo": 10
+          },
+          "apuntes": "docs/tbe_u12_apuntes.pdf",
+          "deck": "docs/tbe_u12_deck.pdf"
+        },
+        {
+          "id": "tbe_u13",
+          "num": 13,
+          "titulo": "Alimentación y dietética",
+          "datos": "datos/tbe_u13.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 11,
+            "cortas": 75,
+            "desarrollo": 11
+          },
+          "apuntes": "docs/tbe_u13_apuntes.pdf",
+          "deck": "docs/tbe_u13_deck.pdf"
+        },
+        {
+          "id": "tbe_u14",
+          "num": 14,
+          "titulo": "Alimentación y eliminación del paciente",
+          "datos": "datos/tbe_u14.json",
+          "cuenta": {
+            "test": 81,
+            "visu": 25,
+            "cortas": 97,
+            "desarrollo": 13
+          },
+          "apuntes": "docs/tbe_u14_apuntes.pdf",
+          "deck": "docs/tbe_u14_deck.pdf"
+        },
+        {
+          "id": "tbe_u15",
+          "num": 15,
+          "titulo": "El sistema inmunitario",
+          "datos": "datos/tbe_u15.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 20,
+            "cortas": 70,
+            "desarrollo": 10
+          },
+          "apuntes": "docs/tbe_u15_apuntes.pdf",
+          "deck": "docs/tbe_u15_deck.pdf"
+        },
+        {
+          "id": "tbe_u16",
+          "num": 16,
+          "titulo": "El aparato urinario. Cuidados relacionados",
+          "datos": "datos/tbe_u16.json",
+          "cuenta": {
+            "test": 78,
+            "visu": 25,
+            "cortas": 96,
+            "desarrollo": 13
+          },
+          "apuntes": "docs/tbe_u16_apuntes.pdf",
+          "deck": "docs/tbe_u16_deck.pdf"
+        },
+        {
+          "id": "tbe_u17",
+          "num": 17,
+          "titulo": "El aparato reproductor. Embarazo y parto",
+          "datos": "datos/tbe_u17.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 35,
+            "cortas": 75,
+            "desarrollo": 10
+          },
+          "apuntes": "docs/tbe_u17_apuntes.pdf",
+          "deck": "docs/tbe_u17_deck.pdf"
+        },
+        {
+          "id": "tbe_u18",
+          "num": 18,
+          "titulo": "El recién nacido y sus cuidados",
+          "datos": "datos/tbe_u18.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 23,
+            "cortas": 74,
+            "desarrollo": 12
+          },
+          "apuntes": "docs/tbe_u18_apuntes.pdf",
+          "deck": "docs/tbe_u18_deck.pdf"
+        },
+        {
+          "id": "tbe_u19",
+          "num": 19,
+          "titulo": "Exploración del paciente y pruebas diagnósticas",
+          "datos": "datos/tbe_u19.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 34,
+            "cortas": 72,
+            "desarrollo": 10
+          },
+          "apuntes": "docs/tbe_u19_apuntes.pdf",
+          "deck": "docs/tbe_u19_deck.pdf"
+        },
+        {
+          "id": "tbe_u20",
+          "num": 20,
+          "titulo": "El paciente quirúrgico y los drenajes",
+          "datos": "datos/tbe_u20.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 15,
+            "cortas": 75,
+            "desarrollo": 10
+          },
+          "apuntes": "docs/tbe_u20_apuntes.pdf",
+          "deck": "docs/tbe_u20_deck.pdf"
+        },
+        {
+          "id": "tbe_u21",
+          "num": 21,
+          "titulo": "Farmacoterapia y administración de fármacos",
+          "datos": "datos/tbe_u21.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 36,
+            "cortas": 75,
+            "desarrollo": 11
+          },
+          "apuntes": "docs/tbe_u21_apuntes.pdf",
+          "deck": "docs/tbe_u21_deck.pdf"
+        },
+        {
+          "id": "tbe_u22",
+          "num": 22,
+          "titulo": "Paciente crítico y terminal. Cuidados post mórtem",
+          "datos": "datos/tbe_u22.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 13,
+            "cortas": 72,
+            "desarrollo": 11
+          },
+          "apuntes": "docs/tbe_u22_apuntes.pdf",
+          "deck": "docs/tbe_u22_deck.pdf"
+        },
+        {
+          "id": "tbe_u23",
+          "num": 23,
+          "titulo": "Asistencia de urgencia. Los primeros auxilios (I)",
+          "datos": "datos/tbe_u23.json",
+          "cuenta": {
+            "test": 70,
+            "visu": 19,
+            "cortas": 72,
+            "desarrollo": 11
+          },
+          "apuntes": "docs/tbe_u23_apuntes.pdf",
+          "deck": "docs/tbe_u23_deck.pdf"
+        },
+        {
+          "id": "tbe_u24",
+          "num": 24,
+          "titulo": "Asistencia de urgencia. Los primeros auxilios (II)",
+          "datos": "datos/tbe_u24.json",
+          "cuenta": {
+            "test": 71,
+            "visu": 30,
+            "cortas": 95,
+            "desarrollo": 13
+          },
+          "apuntes": "docs/tbe_u24_apuntes.pdf",
+          "deck": "docs/tbe_u24_deck.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tao",
+      "nombre": "Técnicas de ayuda odontológica y estomatológica",
+      "corto": "Odontología",
+      "color": [
+        "#1F7A80",
+        "#5FB3B8",
+        "#9FD3D6",
+        "#D6EFF0",
+        "#F2FAFA"
+      ],
+      "emblema": "identidad/emblema_tao.svg",
+      "examen": [
+        "desarrollo"
+      ],
+      "simulacros": {
+        "simulacros": "docs/tao_simulacros.pdf",
+        "soluciones": "docs/tao_soluciones.pdf"
+      },
+      "unidades": [
+        {
+          "id": "tao_u1",
+          "num": 1,
+          "titulo": "La clínica dental: personas, equipo y materiales",
+          "datos": "datos/tao_u1.json",
+          "cuenta": {
+            "test": 55,
+            "visu": 9,
+            "cortas": 47,
+            "desarrollo": 15
+          },
+          "apuntes": "docs/tao_u1_apuntes.pdf",
+          "deck": "docs/tao_u1_deck.pdf"
+        },
+        {
+          "id": "tao_u2",
+          "num": 2,
+          "titulo": "Anatomía de la boca: dientes, huesos, nervios y glándulas",
+          "datos": "datos/tao_u2.json",
+          "cuenta": {
+            "test": 55,
+            "visu": 13,
+            "cortas": 53,
+            "desarrollo": 16
+          },
+          "apuntes": "docs/tao_u2_apuntes.pdf",
+          "deck": "docs/tao_u2_deck.pdf"
+        },
+        {
+          "id": "tao_u3",
+          "num": 3,
+          "titulo": "Procedimientos generales de trabajo",
+          "datos": "datos/tao_u3.json",
+          "cuenta": {
+            "test": 71,
+            "visu": 27,
+            "cortas": 52,
+            "desarrollo": 20
+          },
+          "apuntes": "docs/tao_u3_apuntes.pdf",
+          "deck": "docs/tao_u3_deck.pdf"
+        },
+        {
+          "id": "tao_u4",
+          "num": 4,
+          "titulo": "La exploración clínica: historia, nomenclatura y odontograma",
+          "datos": "datos/tao_u4.json",
+          "cuenta": {
+            "test": 55,
+            "visu": 17,
+            "cortas": 41,
+            "desarrollo": 15
+          },
+          "apuntes": "docs/tao_u4_apuntes.pdf",
+          "deck": "docs/tao_u4_deck.pdf"
+        },
+        {
+          "id": "tao_u5",
+          "num": 5,
+          "titulo": "La radiología bucal: placas, técnicas, revelado y protección",
+          "datos": "datos/tao_u5.json",
+          "cuenta": {
+            "test": 55,
+            "visu": 19,
+            "cortas": 57,
+            "desarrollo": 12
+          },
+          "apuntes": "docs/tao_u5_apuntes.pdf",
+          "deck": "docs/tao_u5_deck.pdf"
+        },
+        {
+          "id": "tao_u6",
+          "num": 6,
+          "titulo": "Odontología conservadora y endodoncia",
+          "datos": "datos/tao_u6.json",
+          "cuenta": {
+            "test": 71,
+            "visu": 42,
+            "cortas": 52,
+            "desarrollo": 12
+          },
+          "apuntes": "docs/tao_u6_apuntes.pdf",
+          "deck": "docs/tao_u6_deck.pdf"
+        },
+        {
+          "id": "tao_u7",
+          "num": 7,
+          "titulo": "Medicina oral, periodoncia y cirugía bucal",
+          "datos": "datos/tao_u7.json",
+          "cuenta": {
+            "test": 71,
+            "visu": 31,
+            "cortas": 73,
+            "desarrollo": 15
+          },
+          "apuntes": "docs/tao_u7_apuntes.pdf",
+          "deck": "docs/tao_u7_deck.pdf"
+        },
+        {
+          "id": "tao_u8",
+          "num": 8,
+          "titulo": "Prótesis dental y ortodoncia",
+          "datos": "datos/tao_u8.json",
+          "cuenta": {
+            "test": 57,
+            "visu": 39,
+            "cortas": 64,
+            "desarrollo": 13
+          },
+          "apuntes": "docs/tao_u8_apuntes.pdf",
+          "deck": "docs/tao_u8_deck.pdf"
+        },
+        {
+          "id": "tao_u9",
+          "num": 9,
+          "titulo": "Promoción de la salud bucodental",
+          "datos": "datos/tao_u9.json",
+          "cuenta": {
+            "test": 58,
+            "visu": 11,
+            "cortas": 57,
+            "desarrollo": 12
+          },
+          "apuntes": "docs/tao_u9_apuntes.pdf",
+          "deck": "docs/tao_u9_deck.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ret",
+      "nombre": "Relaciones en el equipo de trabajo",
+      "corto": "Relaciones",
+      "color": [
+        "#8F5F00",
+        "#D9A441",
+        "#EBC983",
+        "#F6E7C4",
+        "#FCF7EA"
+      ],
+      "emblema": "identidad/emblema_ret.svg",
+      "examen": [
+        "test"
+      ],
+      "simulacros": {
+        "simulacros": "docs/ret_simulacros.pdf",
+        "soluciones": "docs/ret_soluciones.pdf",
+        "ampliacion": "docs/ret_ampliacion.pdf"
+      },
+      "unidades": [
+        {
+          "id": "ret_u1",
+          "num": 1,
+          "titulo": "La organización y la configuración del trabajo",
+          "datos": "datos/ret_u1.json",
+          "cuenta": {
+            "test": 100,
+            "visu": 3,
+            "cortas": 30,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ret_u1_apuntes.pdf",
+          "deck": "docs/ret_u1_deck.pdf"
+        },
+        {
+          "id": "ret_u2",
+          "num": 2,
+          "titulo": "La comunicación en la empresa",
+          "datos": "datos/ret_u2.json",
+          "cuenta": {
+            "test": 121,
+            "visu": 5,
+            "cortas": 39,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ret_u2_apuntes.pdf",
+          "deck": "docs/ret_u2_deck.pdf"
+        },
+        {
+          "id": "ret_u3",
+          "num": 3,
+          "titulo": "La motivación laboral",
+          "datos": "datos/ret_u3.json",
+          "cuenta": {
+            "test": 100,
+            "visu": 3,
+            "cortas": 31,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ret_u3_apuntes.pdf",
+          "deck": "docs/ret_u3_deck.pdf"
+        },
+        {
+          "id": "ret_u4",
+          "num": 4,
+          "titulo": "Equipos de trabajo",
+          "datos": "datos/ret_u4.json",
+          "cuenta": {
+            "test": 100,
+            "visu": 0,
+            "cortas": 30,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ret_u4_apuntes.pdf",
+          "deck": "docs/ret_u4_deck.pdf"
+        },
+        {
+          "id": "ret_u5",
+          "num": 5,
+          "titulo": "Reuniones. Concepto y elementos básicos",
+          "datos": "datos/ret_u5.json",
+          "cuenta": {
+            "test": 112,
+            "visu": 9,
+            "cortas": 43,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ret_u5_apuntes.pdf",
+          "deck": "docs/ret_u5_deck.pdf"
+        },
+        {
+          "id": "ret_u6",
+          "num": 6,
+          "titulo": "Fundamento y contenido de la negociación",
+          "datos": "datos/ret_u6.json",
+          "cuenta": {
+            "test": 115,
+            "visu": 0,
+            "cortas": 36,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ret_u6_apuntes.pdf",
+          "deck": "docs/ret_u6_deck.pdf"
+        },
+        {
+          "id": "ret_u7",
+          "num": 7,
+          "titulo": "El proceso de toma de decisiones",
+          "datos": "datos/ret_u7.json",
+          "cuenta": {
+            "test": 114,
+            "visu": 0,
+            "cortas": 38,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ret_u7_apuntes.pdf",
+          "deck": "docs/ret_u7_deck.pdf"
+        },
+        {
+          "id": "ret_u8",
+          "num": 8,
+          "titulo": "Los conflictos en la empresa",
+          "datos": "datos/ret_u8.json",
+          "cuenta": {
+            "test": 110,
+            "visu": 0,
+            "cortas": 35,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ret_u8_apuntes.pdf",
+          "deck": "docs/ret_u8_deck.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ipe",
+      "nombre": "Itinerario personal para la empleabilidad",
+      "corto": "Empleabilidad",
+      "color": [
+        "#8A2E66",
+        "#C97BAD",
+        "#E0AFCF",
+        "#F3D9EA",
+        "#FCF3F9"
+      ],
+      "emblema": "identidad/emblema_ipe.svg",
+      "examen": [
+        "test"
+      ],
+      "simulacros": {
+        "simulacros": "docs/ipe_simulacros.pdf",
+        "soluciones": "docs/ipe_soluciones.pdf"
+      },
+      "unidades": [
+        {
+          "id": "ipe_u1",
+          "num": 1,
+          "titulo": "La prevención de riesgos: conceptos básicos",
+          "datos": "datos/ipe_u1.json",
+          "cuenta": {
+            "test": 100,
+            "visu": 0,
+            "cortas": 32,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ipe_u1_apuntes.pdf",
+          "deck": "docs/ipe_u1_deck.pdf"
+        },
+        {
+          "id": "ipe_u2",
+          "num": 2,
+          "titulo": "Factores de riesgo y su prevención",
+          "datos": "datos/ipe_u2.json",
+          "cuenta": {
+            "test": 134,
+            "visu": 53,
+            "cortas": 39,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ipe_u2_apuntes.pdf",
+          "deck": "docs/ipe_u2_deck.pdf"
+        },
+        {
+          "id": "ipe_u3",
+          "num": 3,
+          "titulo": "Gestión de la prevención y primeros auxilios",
+          "datos": "datos/ipe_u3.json",
+          "cuenta": {
+            "test": 114,
+            "visu": 7,
+            "cortas": 35,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ipe_u3_apuntes.pdf",
+          "deck": "docs/ipe_u3_deck.pdf"
+        },
+        {
+          "id": "ipe_u4",
+          "num": 4,
+          "titulo": "Derechos y deberes laborales",
+          "datos": "datos/ipe_u4.json",
+          "cuenta": {
+            "test": 124,
+            "visu": 0,
+            "cortas": 42,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ipe_u4_apuntes.pdf",
+          "deck": "docs/ipe_u4_deck.pdf"
+        },
+        {
+          "id": "ipe_u5",
+          "num": 5,
+          "titulo": "El contrato de trabajo",
+          "datos": "datos/ipe_u5.json",
+          "cuenta": {
+            "test": 130,
+            "visu": 0,
+            "cortas": 40,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ipe_u5_apuntes.pdf",
+          "deck": "docs/ipe_u5_deck.pdf"
+        },
+        {
+          "id": "ipe_u6",
+          "num": 6,
+          "titulo": "El salario y la Seguridad Social",
+          "datos": "datos/ipe_u6.json",
+          "cuenta": {
+            "test": 134,
+            "visu": 0,
+            "cortas": 52,
+            "desarrollo": 5
+          },
+          "apuntes": "docs/ipe_u6_apuntes.pdf",
+          "deck": "docs/ipe_u6_deck.pdf"
+        },
+        {
+          "id": "ipe_u7",
+          "num": 7,
+          "titulo": "Mi sector profesional",
+          "datos": "datos/ipe_u7.json",
+          "cuenta": {
+            "test": 100,
+            "visu": 0,
+            "cortas": 31,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ipe_u7_apuntes.pdf",
+          "deck": "docs/ipe_u7_deck.pdf"
+        },
+        {
+          "id": "ipe_u8",
+          "num": 8,
+          "titulo": "Autoconocimiento profesional y plan de acción",
+          "datos": "datos/ipe_u8.json",
+          "cuenta": {
+            "test": 107,
+            "visu": 0,
+            "cortas": 36,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ipe_u8_apuntes.pdf",
+          "deck": "docs/ipe_u8_deck.pdf"
+        },
+        {
+          "id": "ipe_u9",
+          "num": 9,
+          "titulo": "Empleabilidad y entorno personal de aprendizaje",
+          "datos": "datos/ipe_u9.json",
+          "cuenta": {
+            "test": 100,
+            "visu": 0,
+            "cortas": 36,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/ipe_u9_apuntes.pdf",
+          "deck": "docs/ipe_u9_deck.pdf"
+        }
+      ]
+    },
+    {
+      "id": "oas",
+      "nombre": "Operaciones administrativas y documentación sanitaria",
+      "corto": "Documentación",
+      "color": [
+        "#45556B",
+        "#8296AF",
+        "#B7C4D4",
+        "#E1E7EE",
+        "#F5F7FA"
+      ],
+      "emblema": "identidad/emblema_oas.svg",
+      "examen": [
+        "test"
+      ],
+      "simulacros": {
+        "simulacros": "docs/oas_simulacros.pdf",
+        "soluciones": "docs/oas_soluciones.pdf"
+      },
+      "unidades": [
+        {
+          "id": "oas_u1",
+          "num": 1,
+          "titulo": "La salud y los indicadores de salud",
+          "datos": "datos/oas_u1.json",
+          "cuenta": {
+            "test": 100,
+            "visu": 0,
+            "cortas": 30,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/oas_u1_apuntes.pdf",
+          "deck": "docs/oas_u1_deck.pdf"
+        },
+        {
+          "id": "oas_u2",
+          "num": 2,
+          "titulo": "El sistema sanitario español",
+          "datos": "datos/oas_u2.json",
+          "cuenta": {
+            "test": 100,
+            "visu": 0,
+            "cortas": 30,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/oas_u2_apuntes.pdf",
+          "deck": "docs/oas_u2_deck.pdf"
+        },
+        {
+          "id": "oas_u3",
+          "num": 3,
+          "titulo": "Atención primaria y especializada: el centro de salud y el hospital",
+          "datos": "datos/oas_u3.json",
+          "cuenta": {
+            "test": 103,
+            "visu": 0,
+            "cortas": 34,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/oas_u3_apuntes.pdf",
+          "deck": "docs/oas_u3_deck.pdf"
+        },
+        {
+          "id": "oas_u4",
+          "num": 4,
+          "titulo": "La enfermería, el TCAE y el proceso de atención de enfermería",
+          "datos": "datos/oas_u4.json",
+          "cuenta": {
+            "test": 100,
+            "visu": 0,
+            "cortas": 30,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/oas_u4_apuntes.pdf",
+          "deck": "docs/oas_u4_deck.pdf"
+        },
+        {
+          "id": "oas_u5",
+          "num": 5,
+          "titulo": "La documentación clínica y el archivo",
+          "datos": "datos/oas_u5.json",
+          "cuenta": {
+            "test": 105,
+            "visu": 0,
+            "cortas": 33,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/oas_u5_apuntes.pdf",
+          "deck": "docs/oas_u5_deck.pdf"
+        },
+        {
+          "id": "oas_u6",
+          "num": 6,
+          "titulo": "La documentación no clínica",
+          "datos": "datos/oas_u6.json",
+          "cuenta": {
+            "test": 100,
+            "visu": 0,
+            "cortas": 30,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/oas_u6_apuntes.pdf",
+          "deck": "docs/oas_u6_deck.pdf"
+        },
+        {
+          "id": "oas_u7",
+          "num": 7,
+          "titulo": "El almacén sanitario: existencias e inventarios",
+          "datos": "datos/oas_u7.json",
+          "cuenta": {
+            "test": 105,
+            "visu": 29,
+            "cortas": 30,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/oas_u7_apuntes.pdf",
+          "deck": "docs/oas_u7_deck.pdf"
+        },
+        {
+          "id": "oas_u8",
+          "num": 8,
+          "titulo": "La compraventa y la informática del centro sanitario",
+          "datos": "datos/oas_u8.json",
+          "cuenta": {
+            "test": 100,
+            "visu": 0,
+            "cortas": 30,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/oas_u8_apuntes.pdf",
+          "deck": "docs/oas_u8_deck.pdf"
+        }
+      ]
+    },
+    {
+      "id": "psp",
+      "nombre": "Promoción de la salud y apoyo psicológico al paciente",
+      "corto": "Apoyo psicológico",
+      "color": [
+        "#56489B",
+        "#9285CC",
+        "#C2B9E4",
+        "#E6E1F5",
+        "#F7F5FC"
+      ],
+      "emblema": "identidad/emblema_psp.svg",
+      "examen": [
+        "test"
+      ],
+      "simulacros": {
+        "simulacros": "docs/psp_simulacros.pdf",
+        "soluciones": "docs/psp_soluciones.pdf"
+      },
+      "unidades": [
+        {
+          "id": "psp_u1",
+          "num": 1,
+          "titulo": "Psicología general: qué es y cómo funciona la mente",
+          "datos": "datos/psp_u1.json",
+          "cuenta": {
+            "test": 108,
+            "visu": 6,
+            "cortas": 34,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/psp_u1_apuntes.pdf",
+          "deck": "docs/psp_u1_deck.pdf"
+        },
+        {
+          "id": "psp_u2",
+          "num": 2,
+          "titulo": "La personalidad, el temperamento y los mecanismos de defensa",
+          "datos": "datos/psp_u2.json",
+          "cuenta": {
+            "test": 110,
+            "visu": 4,
+            "cortas": 40,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/psp_u2_apuntes.pdf",
+          "deck": "docs/psp_u2_deck.pdf"
+        },
+        {
+          "id": "psp_u3",
+          "num": 3,
+          "titulo": "El desarrollo evolutivo: del nacimiento a los seis años",
+          "datos": "datos/psp_u3.json",
+          "cuenta": {
+            "test": 103,
+            "visu": 6,
+            "cortas": 33,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/psp_u3_apuntes.pdf",
+          "deck": "docs/psp_u3_deck.pdf"
+        },
+        {
+          "id": "psp_u4",
+          "num": 4,
+          "titulo": "De los seis años a la vejez",
+          "datos": "datos/psp_u4.json",
+          "cuenta": {
+            "test": 105,
+            "visu": 0,
+            "cortas": 30,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/psp_u4_apuntes.pdf",
+          "deck": "docs/psp_u4_deck.pdf"
+        },
+        {
+          "id": "psp_u5",
+          "num": 5,
+          "titulo": "La relación con el paciente: la institución y los roles",
+          "datos": "datos/psp_u5.json",
+          "cuenta": {
+            "test": 103,
+            "visu": 6,
+            "cortas": 36,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/psp_u5_apuntes.pdf",
+          "deck": "docs/psp_u5_deck.pdf"
+        },
+        {
+          "id": "psp_u6",
+          "num": 6,
+          "titulo": "La comunicación y la relación de ayuda",
+          "datos": "datos/psp_u6.json",
+          "cuenta": {
+            "test": 104,
+            "visu": 3,
+            "cortas": 34,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/psp_u6_apuntes.pdf",
+          "deck": "docs/psp_u6_deck.pdf"
+        },
+        {
+          "id": "psp_u7",
+          "num": 7,
+          "titulo": "La ansiedad, el estrés y la angustia",
+          "datos": "datos/psp_u7.json",
+          "cuenta": {
+            "test": 103,
+            "visu": 0,
+            "cortas": 36,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/psp_u7_apuntes.pdf",
+          "deck": "docs/psp_u7_deck.pdf"
+        },
+        {
+          "id": "psp_u8",
+          "num": 8,
+          "titulo": "El paciente oncológico, con sida y con enfermedad crónica",
+          "datos": "datos/psp_u8.json",
+          "cuenta": {
+            "test": 106,
+            "visu": 6,
+            "cortas": 34,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/psp_u8_apuntes.pdf",
+          "deck": "docs/psp_u8_deck.pdf"
+        },
+        {
+          "id": "psp_u9",
+          "num": 9,
+          "titulo": "El paciente geriátrico, el paciente terminal y el duelo",
+          "datos": "datos/psp_u9.json",
+          "cuenta": {
+            "test": 110,
+            "visu": 0,
+            "cortas": 34,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/psp_u9_apuntes.pdf",
+          "deck": "docs/psp_u9_deck.pdf"
+        },
+        {
+          "id": "psp_u10",
+          "num": 10,
+          "titulo": "La educación para la salud",
+          "datos": "datos/psp_u10.json",
+          "cuenta": {
+            "test": 103,
+            "visu": 6,
+            "cortas": 32,
+            "desarrollo": 4
+          },
+          "apuntes": "docs/psp_u10_apuntes.pdf",
+          "deck": "docs/psp_u10_deck.pdf"
+        }
+      ]
+    }
+  ]
+}
